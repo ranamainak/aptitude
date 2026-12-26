@@ -1,0 +1,90 @@
+name: Daily Question Engine (Bhajjoray Azure LLM)
+
+on:
+  schedule:
+    # Runs once every day at 02:00 UTC (07:30 IST)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+    inputs:
+      levels:
+        description: "Difficulties to generate ('all' or comma-separated)"
+        required: false
+        default: "all"
+      count:
+        description: "Target unique questions per difficulty pack"
+        required: false
+        default: "250"
+      skip_llm:
+        description: "Skip Azure container LLM call and rebuild from evergreen + recent scripts"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate-daily-packs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run engine unit tests
+        run: python -m unittest discover -s question-engine/tests -v
+
+      - name: Generate daily question packs
+        env:
+          BHAJJORAY_LLM_BASE_URL: ${{ secrets.BHAJJORAY_LLM_BASE_URL }}
+          BHAJJORAY_LLM_API_KEY: ${{ secrets.BHAJJORAY_LLM_API_KEY }}
+          BHAJJORAY_LLM_MODEL: ${{ secrets.BHAJJORAY_LLM_MODEL }}
+          BHAJJORAY_LLM_API_TYPE: ${{ secrets.BHAJJORAY_LLM_API_TYPE }}
+          BHAJJORAY_LLM_API_VERSION: ${{ secrets.BHAJJORAY_LLM_API_VERSION }}
+          BHAJJORAY_LLM_CUSTOM_HEADERS: ${{ secrets.BHAJJORAY_LLM_CUSTOM_HEADERS }}
+          BHAJJORAY_LLM_JUDGE_ENABLED: ${{ vars.BHAJJORAY_LLM_JUDGE_ENABLED || 'true' }}
+        run: |
+          OFFLINE_FLAG=""
+          if [ "${{ inputs.skip_llm }}" = "true" ]; then
+            OFFLINE_FLAG="--offline"
+          fi
+          python question-engine/run_daily.py \
+            --levels "${{ inputs.levels || 'all' }}" \
+            --count "${{ inputs.count || '250' }}" \
+            --output-dir . \
+            --scripts-dir question-engine/generated_scripts \
+            --history-file question-engine/history.json \
+            $OFFLINE_FLAG
+
+      - name: Verify generated JSON packs
+        run: |
+          python -c '
+          import json, pathlib
+          m = json.loads(pathlib.Path("v2/manifest.json").read_text(encoding="utf-8"))
+          assert m["schema_version"] == 2
+          for lvl, info in m["levels"].items():
+              p = json.loads(pathlib.Path(info["path"]).read_text(encoding="utf-8"))
+              assert p["count"] == len(p["questions"]) and p["count"] >= 10
+              for q in p["questions"]:
+                  assert len(q["options"]) == 4 and len(set(q["options"])) == 4
+                  assert 0 <= q["correct_index"] <= 3
+          print("Verified", len(m["levels"]), "difficulty packs for batch", m["batch_id"])
+          '
+
+      - name: Commit & push updated packs
+        run: |
+          git config user.name "bhajjoray-question-bot"
+          git config user.email "aptitudetest@bhajjoray.com"
+          git add v2/ hard_questions.json expert_questions.json question-engine/generated_scripts/ question-engine/history.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(questions): daily pack update $(date -u +%Y-%m-%d)"
+            git push
+          fi

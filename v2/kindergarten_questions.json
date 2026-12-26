@@ -1,0 +1,4010 @@
+{
+  "schema_version": 2,
+  "batch_id": "2026-12-26-56df00",
+  "date": "2026-12-26",
+  "difficulty": "kindergarten",
+  "display_name": "Kindergarten",
+  "count": 250,
+  "questions": [
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🏈:\n\n🏈  🐡  🐡  🐟  🐳  🏈  🏈",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of 🏈 is 3.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_7647d13e7a5b"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🐶  →  🦴\n🎂  →  ___ ?",
+      "options": [
+        "🌅",
+        "🕯️",
+        "📮",
+        "🪺"
+      ],
+      "correct_index": 1,
+      "explanation": "Dogs chew bones. In the same way, Birthday cakes have candles.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_688b78c8402c"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🐦:\n\n🍩  🍦  🐦  🐦  🍿",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "7"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of 🐦 is 2.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_813f80c3dc2a"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🌍:\n\n🌍  🐜  🪲  🪲  🌍  🌍  🌍",
+      "options": [
+        "4",
+        "2",
+        "10",
+        "3"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of 🌍 is 4.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_1b4f933a729a"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🔔  →  🔔 🔔 🔔 ]\n[ 📚  →  ___ ]",
+      "options": [
+        "📚 🔔 📚",
+        "📚",
+        "📚 📚",
+        "📚 📚 📚"
+      ],
+      "correct_index": 3,
+      "explanation": "The top row makes 3 copies, so 📚 becomes 📚 📚 📚.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_9c345a2d151c"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABC Repeat",
+      "question": "What comes next?\n\n🪲  🦂  🦋  🪲  🦂  ___",
+      "options": [
+        "🦂",
+        "🪲",
+        "🦋",
+        "🐝"
+      ],
+      "correct_index": 2,
+      "explanation": "The pattern repeats (🪲, 🦂, 🦋), so 🦋 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_29c4a9060d08"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🐭   🐙   🐶   🐹",
+      "options": [
+        "🐙",
+        "🐭",
+        "🐹",
+        "🐶"
+      ],
+      "correct_index": 0,
+      "explanation": "Three items are animals, while 🐙 belongs to sea creatures.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_4a5004672402"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Shape Naming",
+      "question": "Look closely! Which shape matches 🔺?",
+      "options": [
+        "Pentagon",
+        "Diamond",
+        "Triangle",
+        "Square"
+      ],
+      "correct_index": 2,
+      "explanation": "🔺 is a Triangle (3 straight sides).",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_cfc160235425"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AAB Repeat",
+      "question": "What comes next?\n\n🐦  🐦  🐣  🐦  🐦  ___",
+      "options": [
+        "🐣",
+        "🐧",
+        "🦆",
+        "🐦"
+      ],
+      "correct_index": 0,
+      "explanation": "The pattern repeats (🐦, 🐦, 🐣), so 🐣 completes it.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_7e00a7d0e589"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 6 items:\n🥪 🥪 🥪 🥪 🥪 🥪\n\n1 are taken away. How many are left?",
+      "options": [
+        "5",
+        "10",
+        "6",
+        "1"
+      ],
+      "correct_index": 0,
+      "explanation": "6 − 1 = 5 🥪 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_fa2771f57730"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "📚  →  🏫\n🎂  →  ___ ?",
+      "options": [
+        "🕯️",
+        "🖌️",
+        "🤴",
+        "🕶️"
+      ],
+      "correct_index": 0,
+      "explanation": "Books belong in school. In the same way, Birthday cakes have candles.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_fb274e10dee0"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: ⚾ ⚾ ⚾ ⚾ ⚾ ⚾\nB: ⚾ ⚾ ⚾ ⚾ ⚾",
+      "options": [
+        "Group B",
+        "Group A",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 6 and Group B has 5, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_8a4284320cd0"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🪁   📷   ⌚   🐙",
+      "options": [
+        "🐙",
+        "⌚",
+        "📷",
+        "🪁"
+      ],
+      "correct_index": 0,
+      "explanation": "Three items are objects, while 🐙 belongs to sea creatures.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_ccb70170b4f0"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🏈   🎱   🎾   🏸   🏉\n\nWhich item is 4th from the RIGHT?",
+      "options": [
+        "🎱",
+        "🎾",
+        "🏸",
+        "🏈"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting 4 spot(s) from the right leads directly to 🎱.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_b0037beb7929"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🌠  →  🌠 🌠 ]\n[ 🌌 🌌  →  ___ ]",
+      "options": [
+        "🌌",
+        "🌌 🌌 🌌 🌌",
+        "🌌 🌌 🌌",
+        "🌌 🌌"
+      ],
+      "correct_index": 2,
+      "explanation": "The top row adds 1 more icon, so 2 🌌 becomes 3 🌌.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_97adf77298a7"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🦗   🕷️   🪲   🍉",
+      "options": [
+        "🪲",
+        "🕷️",
+        "🍉",
+        "🦗"
+      ],
+      "correct_index": 2,
+      "explanation": "Three items are insects, while 🍉 belongs to fruits.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_2c29f78a532b"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🌙   🌈   🌸   ❄️   ☁️\n\nWhich item is 1st from the LEFT?",
+      "options": [
+        "🌸",
+        "❄️",
+        "🌈",
+        "🌙"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 1 spot(s) from the left leads directly to 🌙.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_b8fa89ab920d"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🐹  🐹  🐹  🐹",
+      "options": [
+        "8",
+        "7",
+        "4",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting one by one, there are 4 🐹 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_7b177bcb213e"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🐦  →  🪺\n🎵  →  ___ ?",
+      "options": [
+        "🎋",
+        "📮",
+        "🎧",
+        "🛌"
+      ],
+      "correct_index": 2,
+      "explanation": "Birds live in nests. In the same way, Headphones play music.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_dd849d4cad0b"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AB Repeat",
+      "question": "What comes next?\n\n🍎  🍒  🍎  🍒  🍎  ___",
+      "options": [
+        "🍎",
+        "🥝",
+        "🍒",
+        "🍇"
+      ],
+      "correct_index": 2,
+      "explanation": "The pattern alternates 🍎 then 🍒, so 🍒 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_eb9e793c0f98"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Corners",
+      "question": "Count the corners on this Hexagon:\n\n⬡",
+      "options": [
+        "4",
+        "7",
+        "8",
+        "6"
+      ],
+      "correct_index": 3,
+      "explanation": "A Hexagon has 6 corners (and 6 straight sides).",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_265292256707"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🐼   🔷   🦊   🐱",
+      "options": [
+        "🔷",
+        "🐱",
+        "🦊",
+        "🐼"
+      ],
+      "correct_index": 0,
+      "explanation": "Three items are animals, while 🔷 belongs to shapes.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3b42a9998611"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🌙:\n\n🌙  🍊  🍊  🌙  🍍  🍊",
+      "options": [
+        "3",
+        "2",
+        "7",
+        "8"
+      ],
+      "correct_index": 1,
+      "explanation": "Ignore the other icons. The exact count of 🌙 is 2.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_becc1b1416ac"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Shape Naming",
+      "question": "What shape is this?\n\n⬟",
+      "options": [
+        "Pentagon",
+        "Hexagon",
+        "Square",
+        "Circle"
+      ],
+      "correct_index": 0,
+      "explanation": "⬟ is a Pentagon (5 straight sides).",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_699fba1b70be"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🦂 🦗  →  🦗 🦂 ]\n[ 🐝 🐜  →  ___ ]",
+      "options": [
+        "🐜 🐜",
+        "🐜 🐝",
+        "🐝 🐜",
+        "🐝 🐝"
+      ],
+      "correct_index": 1,
+      "explanation": "The top row swaps the two icons, so 🐝 🐜 becomes 🐜 🐝.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_6bc0a35f16bd"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABC Repeat",
+      "question": "What comes next?\n\n🍄  🌈  🍁  🍄  🌈  ___",
+      "options": [
+        "🍁",
+        "🍄",
+        "☀️",
+        "🌈"
+      ],
+      "correct_index": 0,
+      "explanation": "The pattern repeats (🍄, 🌈, 🍁), so 🍁 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_a6337d00b0b9"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🪵  →  🔥\n🎨  →  ___ ?",
+      "options": [
+        "💧",
+        "🌊",
+        "🕶️",
+        "🖌️"
+      ],
+      "correct_index": 3,
+      "explanation": "Firewood fuels a campfire. In the same way, Painters use brushes.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7a94f8e2f57d"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🐝  →  🌻\n🚗  →  ___ ?",
+      "options": [
+        "🧤",
+        "⛽",
+        "🍌",
+        "🕶️"
+      ],
+      "correct_index": 1,
+      "explanation": "Bees visit flowers. In the same way, Cars need fuel.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_572b00c0eb15"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🛰️  🛰️  🛰️  🛰️  🛰️  🛰️  🛰️  🛰️",
+      "options": [
+        "5",
+        "11",
+        "7",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting one by one, there are 8 🛰️ icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_51b6b72472d0"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🌸 🌸 🌸 🌸 🌸\nB: 🌸 🌸 🌸 🌸 🌸 🌸 🌸 🌸 🌸",
+      "options": [
+        "Cannot tell",
+        "Group A",
+        "Group B",
+        "Both equal"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 5 and Group B has 9, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_bcd8a775d7d1"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🐛  →  🐛 🐛 ]\n[ 🐞 🐞  →  ___ ]",
+      "options": [
+        "🐞 🐞",
+        "🐞 🐞 🐞",
+        "🐞",
+        "🐞 🐞 🐞 🐞"
+      ],
+      "correct_index": 1,
+      "explanation": "The top row adds 1 more icon, so 2 🐞 becomes 3 🐞.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_f7c63d933249"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Shape Naming",
+      "question": "Name this shape:\n\n⬡",
+      "options": [
+        "Hexagon",
+        "Diamond",
+        "Pentagon",
+        "Square"
+      ],
+      "correct_index": 0,
+      "explanation": "⬡ is a Hexagon (6 straight sides).",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_627e394dd9c0"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Visual Associations",
+      "question": "What goes best with ✋?",
+      "options": [
+        "🔥",
+        "🕸️",
+        "🌅",
+        "🧤"
+      ],
+      "correct_index": 3,
+      "explanation": "Gloves go on hands.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_a41e72e31072"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABB Repeat",
+      "question": "What comes next?\n\n🍪  🍿  🍿  🍪  🍿  ___",
+      "options": [
+        "🎂",
+        "🍕",
+        "🍿",
+        "🍪"
+      ],
+      "correct_index": 2,
+      "explanation": "The pattern repeats (🍪, 🍿, 🍿), so the next icon is 🍿.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_36b49ab28582"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🏸 🎱  →  🎱 🏸 ]\n[ 🏈 ⚽  →  ___ ]",
+      "options": [
+        "🏈 ⚽",
+        "🏈 🏈",
+        "⚽ ⚽",
+        "⚽ 🏈"
+      ],
+      "correct_index": 3,
+      "explanation": "The top row swaps the two icons, so 🏈 ⚽ becomes ⚽ 🏈.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_4b831c60d17a"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🌵 🌵 🌵 🌵 🌵\nB: 🌵 🌵",
+      "options": [
+        "Cannot tell",
+        "Both equal",
+        "Group B",
+        "Group A"
+      ],
+      "correct_index": 2,
+      "explanation": "Group A has 5 and Group B has 2, so Group B has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_d4f0c2dbd2bf"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🚗   🚑   🚌   🚕   🚒\n\nWhich item is 4th from the LEFT?",
+      "options": [
+        "🚕",
+        "🚗",
+        "🚑",
+        "🚌"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting 4 spot(s) from the left leads directly to 🚕.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_6b598c0eda29"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🟥  🟥  🟥  🟥  🟥  🟥  🟥  🟥  🟥",
+      "options": [
+        "6",
+        "9",
+        "7",
+        "11"
+      ],
+      "correct_index": 1,
+      "explanation": "Counting one by one, there are 9 🟥 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_89ab72271ad0"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🐳   🐙   🐠   🐟   🐚\n\nWhich item is 4th from the RIGHT?",
+      "options": [
+        "🐠",
+        "🐳",
+        "🐟",
+        "🐙"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 4 spot(s) from the right leads directly to 🐙.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_537474a4e7e5"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n💡   🎈   📚   🎉   🎁\n\nWhich item is 4th from the LEFT?",
+      "options": [
+        "💡",
+        "📚",
+        "🎉",
+        "🎈"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting 4 spot(s) from the left leads directly to 🎉.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_18ed26d2af94"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🏉 🏉   +   🏉 🏉 🏉 🏉 🏉   =   ?",
+      "options": [
+        "3",
+        "8",
+        "7",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "2 🏉 plus 5 🏉 equals 7 🏉.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_1920ac43704b"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "✋  →  🧤\n🔐  →  ___ ?",
+      "options": [
+        "🎧",
+        "🔑",
+        "🪥",
+        "🎋"
+      ],
+      "correct_index": 1,
+      "explanation": "Gloves go on hands. In the same way, Keys open locks.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3a36f5994455"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🦚   ⚽   🦆   🦢",
+      "options": [
+        "🦢",
+        "🦚",
+        "🦆",
+        "⚽"
+      ],
+      "correct_index": 3,
+      "explanation": "Three items are birds, while ⚽ belongs to sports items.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7f61fa1dc1ce"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "✋  →  🧤\n🐟  →  ___ ?",
+      "options": [
+        "💧",
+        "🎋",
+        "🕸️",
+        "🌊"
+      ],
+      "correct_index": 3,
+      "explanation": "Gloves go on hands. In the same way, Fish live in water.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_8e1cb3788b6c"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🌙 🌙 🌙   +   🌙 🌙 🌙 🌙 🌙   =   ?",
+      "options": [
+        "2",
+        "7",
+        "9",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "3 🌙 plus 5 🌙 equals 8 🌙.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_b55006b9a0ac"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "⏰  →  🌅\n🐟  →  ___ ?",
+      "options": [
+        "🎋",
+        "👟",
+        "🔥",
+        "🌊"
+      ],
+      "correct_index": 3,
+      "explanation": "Alarms wake you up in the morning. In the same way, Fish live in water.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_e29aeed056a4"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🛰️ 🛰️ 🛰️ 🛰️ 🛰️   +   🛰️ 🛰️ 🛰️ 🛰️   =   ?",
+      "options": [
+        "1",
+        "9",
+        "8",
+        "10"
+      ],
+      "correct_index": 1,
+      "explanation": "5 🛰️ plus 4 🛰️ equals 9 🛰️.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_0bac4c4127a4"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🔶   🔷   🔺   ⬜   🟢\n\nWhich item is 4th from the RIGHT?",
+      "options": [
+        "⬜",
+        "🔷",
+        "🔶",
+        "🔺"
+      ],
+      "correct_index": 1,
+      "explanation": "Counting 4 spot(s) from the right leads directly to 🔷.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_6ece0b6208f6"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🍇   🚜   🍌   🍉",
+      "options": [
+        "🍌",
+        "🍇",
+        "🚜",
+        "🍉"
+      ],
+      "correct_index": 2,
+      "explanation": "Three items are fruits, while 🚜 belongs to vehicles.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_552a65950f6b"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🐙:\n\n🎉  🎉  🐙  🎉  🎉  🎉  🐙",
+      "options": [
+        "2",
+        "5",
+        "4",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of 🐙 is 2.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_946caf90bdd4"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🌙  →  🛌\n🧵  →  ___ ?",
+      "options": [
+        "🔑",
+        "🥅",
+        "🍌",
+        "🪡"
+      ],
+      "correct_index": 3,
+      "explanation": "Nighttime is for sleep. In the same way, Thread goes through a needle.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7c7a674f4676"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🛰️   🥭   🍊   🍒",
+      "options": [
+        "🍒",
+        "🥭",
+        "🛰️",
+        "🍊"
+      ],
+      "correct_index": 2,
+      "explanation": "Three items are fruits, while 🛰️ belongs to space items.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_562172a56d4e"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🔐  →  🔑\n🌙  →  ___ ?",
+      "options": [
+        "🛌",
+        "🔥",
+        "🍼",
+        "🪺"
+      ],
+      "correct_index": 0,
+      "explanation": "Keys open locks. In the same way, Nighttime is for sleep.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_8ccb01d91534"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the ⬛:\n\n⬛  🏐  ⬛  ⚾  ⚾  ⬛  ⬛  ⬛",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "2"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of ⬛ is 5.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_194227bce719"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🐝 🐝 🐝 🐝 🐝 🐝\nB: 🐝 🐝 🐝 🐝 🐝",
+      "options": [
+        "Group A",
+        "Both equal",
+        "Cannot tell",
+        "Group B"
+      ],
+      "correct_index": 0,
+      "explanation": "Group A has 6 and Group B has 5, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_93c94f7537dd"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABB Repeat",
+      "question": "What comes next?\n\n🐌  🐜  🐜  🐌  🐜  ___",
+      "options": [
+        "🐛",
+        "🐞",
+        "🐜",
+        "🐌"
+      ],
+      "correct_index": 2,
+      "explanation": "The pattern repeats (🐌, 🐜, 🐜), so the next icon is 🐜.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_1f1336d86da9"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🛰️   ☄️   🧑‍🚀   🐣",
+      "options": [
+        "☄️",
+        "🐣",
+        "🛰️",
+        "🧑‍🚀"
+      ],
+      "correct_index": 1,
+      "explanation": "Three items are space items, while 🐣 belongs to birds.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_94185cda6b55"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🐞   🪲   🐛   🐝   🦋\n\nWhich item is 4th from the RIGHT?",
+      "options": [
+        "🐛",
+        "🐝",
+        "🪲",
+        "🐞"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting 4 spot(s) from the right leads directly to 🪲.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_bf1dafd1fa1c"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🏀 🏀 🏀 🏀 🏀   +   🏀 🏀 🏀 🏀   =   ?",
+      "options": [
+        "8",
+        "10",
+        "1",
+        "9"
+      ],
+      "correct_index": 3,
+      "explanation": "5 🏀 plus 4 🏀 equals 9 🏀.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_5371a269f0c4"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🔶   +   🔶   =   ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "1 🔶 plus 1 🔶 equals 2 🔶.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_204a2f95b497"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 8 items:\n🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓\n\n2 are taken away. How many are left?",
+      "options": [
+        "6",
+        "2",
+        "8",
+        "7"
+      ],
+      "correct_index": 0,
+      "explanation": "8 − 2 = 6 🍓 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_ab9eec85ca1c"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🦋 🦋   +   🦋 🦋   =   ?",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "2 🦋 plus 2 🦋 equals 4 🦋.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_25ed8922b83f"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🐝 🐝 🐝 🐝\nB: 🐝 🐝",
+      "options": [
+        "Both equal",
+        "Group B",
+        "Group A",
+        "Cannot tell"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 4 and Group B has 2, so Group B has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3ec9a83f9f56"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 8 items:\n🥭 🥭 🥭 🥭 🥭 🥭 🥭 🥭\n\n2 are given to a friend. How many are left?",
+      "options": [
+        "2",
+        "6",
+        "8",
+        "7"
+      ],
+      "correct_index": 1,
+      "explanation": "8 − 2 = 6 🥭 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7bb09a42aa34"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Sides",
+      "question": "Count the straight sides of ⬡ (Hexagon):",
+      "options": [
+        "5",
+        "2",
+        "7",
+        "6"
+      ],
+      "correct_index": 3,
+      "explanation": "A Hexagon has 6 straight sides.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_9429dc4a8b0f"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🐦  →  🪺\n🐭  →  ___ ?",
+      "options": [
+        "🧀",
+        "🍌",
+        "🌻",
+        "🤴"
+      ],
+      "correct_index": 0,
+      "explanation": "Birds live in nests. In the same way, Mice love cheese.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_506e01db203f"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🌍   🦉   🪐   🌠",
+      "options": [
+        "🦉",
+        "🌍",
+        "🌠",
+        "🪐"
+      ],
+      "correct_index": 0,
+      "explanation": "Three items are space items, while 🦉 belongs to birds.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3b667de68a30"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n⚾   🐦   🎱   🏉",
+      "options": [
+        "🏉",
+        "⚾",
+        "🎱",
+        "🐦"
+      ],
+      "correct_index": 3,
+      "explanation": "Three items are sports items, while 🐦 belongs to birds.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_00a619a30918"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🌭  →  🌭 🌭 ]\n[ 🎂  →  ___ ]",
+      "options": [
+        "🎂 🎂 🎂",
+        "🎂 🎂",
+        "🎂",
+        "🌭 🎂"
+      ],
+      "correct_index": 1,
+      "explanation": "The top row doubles 🌭 into 🌭 🌭, so 🎂 doubles into 🎂 🎂.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_841d64537031"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🔔 🔔 🔔\nB: 🔔 🔔",
+      "options": [
+        "Both equal",
+        "Group B",
+        "Cannot tell",
+        "Group A"
+      ],
+      "correct_index": 3,
+      "explanation": "Group A has 3 and Group B has 2, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_aa7c22fd7a02"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Sides",
+      "question": "Count the straight sides of ⬟ (Pentagon):",
+      "options": [
+        "6",
+        "5",
+        "2",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "A Pentagon has 5 straight sides.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_71d4ecd0b665"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🌙 🌙\nB: 🌙 🌙 🌙 🌙 🌙",
+      "options": [
+        "Group A",
+        "Both equal",
+        "Group B",
+        "Cannot tell"
+      ],
+      "correct_index": 2,
+      "explanation": "Group A has 2 and Group B has 5, so Group B has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_66611ac0b0a7"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🌵  →  🌵 🌵 ]\n[ ☁️  →  ___ ]",
+      "options": [
+        "☁️ ☁️ ☁️",
+        "☁️",
+        "☁️ ☁️",
+        "🌵 ☁️"
+      ],
+      "correct_index": 2,
+      "explanation": "The top row doubles 🌵 into 🌵 🌵, so ☁️ doubles into ☁️ ☁️.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_a7ecdd016f25"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AB Repeat",
+      "question": "What comes next?\n\n🥝  🥭  🥝  🥭  🥝  ___",
+      "options": [
+        "🥝",
+        "🥭",
+        "🍊",
+        "🍎"
+      ],
+      "correct_index": 1,
+      "explanation": "The pattern alternates 🥝 then 🥭, so 🥭 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_d17708a0af22"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🍄   ☁️   🦢   🌧️",
+      "options": [
+        "🦢",
+        "🌧️",
+        "🍄",
+        "☁️"
+      ],
+      "correct_index": 0,
+      "explanation": "Three items are nature items, while 🦢 belongs to birds.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_12b71c8f8b64"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🍕   🌮   🎂   🍿   🍩\n\nWhich item is 1st from the LEFT?",
+      "options": [
+        "🌮",
+        "🎂",
+        "🍿",
+        "🍕"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 1 spot(s) from the left leads directly to 🍕.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_d6e0323069b0"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABC Repeat",
+      "question": "What comes next?\n\n🧑‍🚀  🛰️  🌌  🧑‍🚀  🛰️  ___",
+      "options": [
+        "🔭",
+        "🛰️",
+        "🧑‍🚀",
+        "🌌"
+      ],
+      "correct_index": 3,
+      "explanation": "The pattern repeats (🧑‍🚀, 🛰️, 🌌), so 🌌 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_973d9a1316fd"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🐳 🐳 🐳 🐳 🐳\nB: 🐳 🐳 🐳 🐳",
+      "options": [
+        "Cannot tell",
+        "Both equal",
+        "Group B",
+        "Group A"
+      ],
+      "correct_index": 3,
+      "explanation": "Group A has 5 and Group B has 4, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_1120aeca6759"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🍁   ☁️   🌙   ☀️   🌵\n\nWhich item is 2nd from the RIGHT?",
+      "options": [
+        "☀️",
+        "🍁",
+        "🌙",
+        "☁️"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting 2 spot(s) from the right leads directly to ☀️.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_b955d979f924"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🚲 🚲 🚲 🚲 🚲\nB: 🚲 🚲 🚲 🚲 🚲 🚲 🚲",
+      "options": [
+        "Both equal",
+        "Cannot tell",
+        "Group A",
+        "Group B"
+      ],
+      "correct_index": 2,
+      "explanation": "Group A has 5 and Group B has 7, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_1bf8aa8d5896"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Find the Shape",
+      "question": "Which picture shows a Circle?",
+      "options": [
+        "⬡",
+        "🔺",
+        "🟥",
+        "🟢"
+      ],
+      "correct_index": 3,
+      "explanation": "The Circle is shown by 🟢.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_9c5cde1e62f4"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🌭:\n\n🐚  🐠  🌭  🐚  🐳  🌭  🌭  🐠",
+      "options": [
+        "4",
+        "3",
+        "0",
+        "7"
+      ],
+      "correct_index": 1,
+      "explanation": "Ignore the other icons. The exact count of 🌭 is 3.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_11a96e4e90cf"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🦆:\n\n⚾  🏓  🦆  🦆  🏓",
+      "options": [
+        "7",
+        "1",
+        "2",
+        "5"
+      ],
+      "correct_index": 2,
+      "explanation": "Ignore the other icons. The exact count of 🦆 is 2.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_6c7317710542"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AAB Repeat",
+      "question": "What comes next?\n\n🍦  🍦  🍿  🍦  🍦  ___",
+      "options": [
+        "🍿",
+        "🍦",
+        "🌭",
+        "🥪"
+      ],
+      "correct_index": 0,
+      "explanation": "The pattern repeats (🍦, 🍦, 🍿), so 🍿 completes it.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_25ba1eadef16"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🟥 🟥 🟥\nB: 🟥 🟥 🟥 🟥 🟥 🟥 🟥",
+      "options": [
+        "Both equal",
+        "Group A",
+        "Group B",
+        "Cannot tell"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 3 and Group B has 7, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_6863e6888edd"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🌮 🌮 🌮 🌮 🌮 🌮 🌮 🌮\nB: 🌮 🌮 🌮 🌮 🌮",
+      "options": [
+        "Both equal",
+        "Group A",
+        "Group B",
+        "Cannot tell"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 8 and Group B has 5, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_102512de03ce"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🥝 🥝 🥝 🥝 🥝\nB: 🥝 🥝 🥝 🥝 🥝 🥝",
+      "options": [
+        "Group B",
+        "Cannot tell",
+        "Both equal",
+        "Group A"
+      ],
+      "correct_index": 0,
+      "explanation": "Group A has 5 and Group B has 6, so Group B has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_5fc69a59442a"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🐭  →  🧀\n🐶  →  ___ ?",
+      "options": [
+        "☂️",
+        "🦴",
+        "🕶️",
+        "🌊"
+      ],
+      "correct_index": 1,
+      "explanation": "Mice love cheese. In the same way, Dogs chew bones.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_eb1b640586d4"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🍕   🍪   ⬜   🌮",
+      "options": [
+        "🍪",
+        "🌮",
+        "🍕",
+        "⬜"
+      ],
+      "correct_index": 3,
+      "explanation": "Three items are foods, while ⬜ belongs to shapes.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_a6517ab99a68"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n⬛ ⬛ ⬛   +   ⬛ ⬛   =   ?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "3 ⬛ plus 2 ⬛ equals 5 ⬛.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_a8d6b6ea8449"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🍁 🍁 🍁 🍁\nB: 🍁 🍁 🍁 🍁 🍁 🍁 🍁",
+      "options": [
+        "Both equal",
+        "Group B",
+        "Group A",
+        "Cannot tell"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 4 and Group B has 7, so Group B has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_4c8a83e7d687"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🐼  🐼  🐼  🐼  🐼  🐼  🐼  🐼  🐼",
+      "options": [
+        "7",
+        "10",
+        "9",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting one by one, there are 9 🐼 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_136151ea61aa"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🏉   🎾   🎁   🏓",
+      "options": [
+        "🎾",
+        "🏓",
+        "🎁",
+        "🏉"
+      ],
+      "correct_index": 2,
+      "explanation": "Three items are sports items, while 🎁 belongs to objects.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_82af2a4a2ecd"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🐻 🐻 🐻 🐻   +   🐻 🐻   =   ?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "2"
+      ],
+      "correct_index": 2,
+      "explanation": "4 🐻 plus 2 🐻 equals 6 🐻.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_d4193cfa92c8"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the ☀️:\n\n☀️  🐙  🐳  ☀️  ☀️  🦞  ☀️  🐙  ☀️  🐳",
+      "options": [
+        "6",
+        "1",
+        "5",
+        "3"
+      ],
+      "correct_index": 2,
+      "explanation": "Ignore the other icons. The exact count of ☀️ is 5.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_e79db367b978"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🔺   🟥   🟢   ⬛   🔵\n\nWhich item is 3rd from the LEFT?",
+      "options": [
+        "🔺",
+        "⬛",
+        "🟥",
+        "🟢"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 3 spot(s) from the left leads directly to 🟢.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_027bd3d0dacd"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🎈   🦉   🐦   🦜",
+      "options": [
+        "🐦",
+        "🦜",
+        "🎈",
+        "🦉"
+      ],
+      "correct_index": 2,
+      "explanation": "Three items are birds, while 🎈 belongs to objects.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7f696b6af8ee"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 7 items:\n🎁 🎁 🎁 🎁 🎁 🎁 🎁\n\n5 are taken away. How many are left?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "7"
+      ],
+      "correct_index": 1,
+      "explanation": "7 − 5 = 2 🎁 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_d7b9def09ce7"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AB Repeat",
+      "question": "What comes next?\n\n🎉  📷  🎉  📷  🎉  ___",
+      "options": [
+        "🧸",
+        "🎉",
+        "🎁",
+        "📷"
+      ],
+      "correct_index": 3,
+      "explanation": "The pattern alternates 🎉 then 📷, so 📷 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_125d732babfe"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: ☁️ ☁️ ☁️ ☁️ ☁️ ☁️ ☁️ ☁️\nB: ☁️ ☁️ ☁️ ☁️ ☁️",
+      "options": [
+        "Cannot tell",
+        "Group B",
+        "Group A",
+        "Both equal"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 8 and Group B has 5, so Group B has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_465123bad786"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🎉 🎉 🎉 🎉 🎉 🎉 🎉\nB: 🎉 🎉 🎉 🎉",
+      "options": [
+        "Group B",
+        "Cannot tell",
+        "Both equal",
+        "Group A"
+      ],
+      "correct_index": 3,
+      "explanation": "Group A has 7 and Group B has 4, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_d8a38410ca05"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🎉:\n\n🎉  🦞  🐙  🎉  🎉  🐙  🐙  🎉",
+      "options": [
+        "4",
+        "7",
+        "1",
+        "10"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of 🎉 is 4.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_75cfda8de031"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Shape Naming",
+      "question": "Look closely! Which shape matches ⬟?",
+      "options": [
+        "Diamond",
+        "Pentagon",
+        "Triangle",
+        "Hexagon"
+      ],
+      "correct_index": 1,
+      "explanation": "⬟ is a Pentagon (5 straight sides).",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_151a36d13ef3"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🔭   🧑‍🚀   🌍   🛸   ☄️\n\nWhich item is 2nd from the LEFT?",
+      "options": [
+        "🔭",
+        "🛸",
+        "🌍",
+        "🧑‍🚀"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 2 spot(s) from the left leads directly to 🧑‍🚀.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3315a1826eb2"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Shape Naming",
+      "question": "What shape is this?\n\n⬡",
+      "options": [
+        "Pentagon",
+        "Circle",
+        "Square",
+        "Hexagon"
+      ],
+      "correct_index": 3,
+      "explanation": "⬡ is a Hexagon (6 straight sides).",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_a848644eac48"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🦗 🦗 🦗 🦗\nB: 🦗 🦗 🦗",
+      "options": [
+        "Group B",
+        "Both equal",
+        "Cannot tell",
+        "Group A"
+      ],
+      "correct_index": 3,
+      "explanation": "Group A has 4 and Group B has 3, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_f0fbc9562f70"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🦆  🦆  🦆  🦆  🦆  🦆  🦆",
+      "options": [
+        "8",
+        "3",
+        "7",
+        "10"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting one by one, there are 7 🦆 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_6590630e7ef8"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🦜  →  🦜 🦜 ]\n[ 🐧 🐧  →  ___ ]",
+      "options": [
+        "🐧 🐧 🐧 🐧",
+        "🐧",
+        "🐧 🐧",
+        "🐧 🐧 🐧"
+      ],
+      "correct_index": 3,
+      "explanation": "The top row adds 1 more icon, so 2 🐧 becomes 3 🐧.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_515af173df4e"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 8 items:\n🐷 🐷 🐷 🐷 🐷 🐷 🐷 🐷\n\n6 are hidden. How many are left?",
+      "options": [
+        "8",
+        "3",
+        "6",
+        "2"
+      ],
+      "correct_index": 3,
+      "explanation": "8 − 6 = 2 🐷 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3f8cae3ff281"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🚗   🚜   🚕   🚲   🚌\n\nWhich item is 3rd from the LEFT?",
+      "options": [
+        "🚗",
+        "🚜",
+        "🚕",
+        "🚲"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting 3 spot(s) from the left leads directly to 🚕.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_d0c4cd2d101a"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the ⚽:\n\n⚽  ⚽  🛰️  🌠  🛰️  🛰️  🛰️",
+      "options": [
+        "8",
+        "6",
+        "2",
+        "3"
+      ],
+      "correct_index": 2,
+      "explanation": "Ignore the other icons. The exact count of ⚽ is 2.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_6631de661bf4"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🦀 🦀 🦀 🦀\nB: 🦀 🦀 🦀",
+      "options": [
+        "Group B",
+        "Cannot tell",
+        "Group A",
+        "Both equal"
+      ],
+      "correct_index": 0,
+      "explanation": "Group A has 4 and Group B has 3, so Group B has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_e470bc0638ee"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🌍   🛸   ☄️   🧑‍🚀   🌕\n\nWhich item is 3rd from the RIGHT?",
+      "options": [
+        "🛸",
+        "🧑‍🚀",
+        "☄️",
+        "🌍"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting 3 spot(s) from the right leads directly to ☄️.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_30cd5f6cc83c"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🌵   🌈   🍄   🌧️   ❄️\n\nWhich item is 1st from the RIGHT?",
+      "options": [
+        "🌵",
+        "❄️",
+        "🌈",
+        "🍄"
+      ],
+      "correct_index": 1,
+      "explanation": "Counting 1 spot(s) from the right leads directly to ❄️.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_cd0290125133"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 7 items:\n🐹 🐹 🐹 🐹 🐹 🐹 🐹\n\n3 are given to a friend. How many are left?",
+      "options": [
+        "7",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct_index": 2,
+      "explanation": "7 − 3 = 4 🐹 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_03b600280749"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🚗  →  ⛽\n🌧️  →  ___ ?",
+      "options": [
+        "🧣",
+        "📮",
+        "☂️",
+        "🌊"
+      ],
+      "correct_index": 2,
+      "explanation": "Cars need fuel. In the same way, Umbrellas keep you dry in rain.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_0ca650e79535"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Corners",
+      "question": "Count the corners on this Pentagon:\n\n⬟",
+      "options": [
+        "7",
+        "8",
+        "5",
+        "1"
+      ],
+      "correct_index": 2,
+      "explanation": "A Pentagon has 5 corners (and 5 straight sides).",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_58f9eaeda750"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Corners",
+      "question": "How many corners does a Pentagon (⬟) have?",
+      "options": [
+        "5",
+        "6",
+        "3",
+        "1"
+      ],
+      "correct_index": 0,
+      "explanation": "A Pentagon has 5 corners (and 5 straight sides).",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_c6f6dafd9eaa"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Find the Shape",
+      "question": "Tap the Hexagon!",
+      "options": [
+        "🔷",
+        "🔺",
+        "⬡",
+        "🟢"
+      ],
+      "correct_index": 2,
+      "explanation": "The Hexagon is shown by ⬡.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_7c7f521b2f76"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🐻:\n\n🐻  🦚  🦚  🐻  🐧  🐧  🐻  🦚",
+      "options": [
+        "0",
+        "3",
+        "6",
+        "9"
+      ],
+      "correct_index": 1,
+      "explanation": "Ignore the other icons. The exact count of 🐻 is 3.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_0cbaebe4dd99"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🐼   🐱   🦊   🐹   🐷\n\nWhich item is 2nd from the RIGHT?",
+      "options": [
+        "🐱",
+        "🦊",
+        "🐹",
+        "🐼"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting 2 spot(s) from the right leads directly to 🐹.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_b6e7dca79ae9"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🦈   🐬   🐡   🦀   🦞\n\nWhich item is 2nd from the LEFT?",
+      "options": [
+        "🦈",
+        "🦀",
+        "🐬",
+        "🐡"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting 2 spot(s) from the left leads directly to 🐬.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_6fa913ce643b"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🌧️:\n\n🌧️  🌧️  ☄️  🌌  🌧️  🧑‍🚀",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of 🌧️ is 3.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_7ebd33a45126"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🪲:\n\n🪲  🪲  🎾  🎾  🪲  🎾  🏓",
+      "options": [
+        "6",
+        "7",
+        "4",
+        "3"
+      ],
+      "correct_index": 3,
+      "explanation": "Ignore the other icons. The exact count of 🪲 is 3.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_1d97317bc52a"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Shape Naming",
+      "question": "Look closely! Which shape matches 🟥?",
+      "options": [
+        "Circle",
+        "Square",
+        "Pentagon",
+        "Diamond"
+      ],
+      "correct_index": 1,
+      "explanation": "🟥 is a Square (4 straight sides).",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_d1dacfec50f4"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🔭:\n\n🐷  🔭  🐱  🔭  🔭  🔭  🐷  🔭",
+      "options": [
+        "9",
+        "5",
+        "3",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "Ignore the other icons. The exact count of 🔭 is 5.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_738d305de404"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🐠 🐠\nB: 🐠 🐠 🐠 🐠",
+      "options": [
+        "Group B",
+        "Both equal",
+        "Cannot tell",
+        "Group A"
+      ],
+      "correct_index": 3,
+      "explanation": "Group A has 2 and Group B has 4, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_de9e64977e5c"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Corners",
+      "question": "Count the corners on this Triangle:\n\n🔺",
+      "options": [
+        "8",
+        "3",
+        "1",
+        "7"
+      ],
+      "correct_index": 1,
+      "explanation": "A Triangle has 3 corners (and 3 straight sides).",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_921182db8678"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🦗   🦋   🐌   🚑",
+      "options": [
+        "🚑",
+        "🦋",
+        "🐌",
+        "🦗"
+      ],
+      "correct_index": 0,
+      "explanation": "Three items are insects, while 🚑 belongs to vehicles.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_cf8fd06d174f"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AB Repeat",
+      "question": "What comes next?\n\n⚽  🏀  ⚽  🏀  ⚽  ___",
+      "options": [
+        "⚽",
+        "🎱",
+        "🏀",
+        "🎾"
+      ],
+      "correct_index": 2,
+      "explanation": "The pattern alternates ⚽ then 🏀, so 🏀 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_8895a5e93f4d"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🐔   🐣   🦉   🦆   🐧\n\nWhich item is 4th from the RIGHT?",
+      "options": [
+        "🐣",
+        "🐔",
+        "🦆",
+        "🦉"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting 4 spot(s) from the right leads directly to 🐣.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_e56016ad353e"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🦞   🐙   🐚   🐬   🐟\n\nWhich item is 2nd from the LEFT?",
+      "options": [
+        "🐚",
+        "🐬",
+        "🦞",
+        "🐙"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 2 spot(s) from the left leads directly to 🐙.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_dfcc269322b5"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🍄   🌈   🌙   ❄️   🍁\n\nWhich item is 4th from the LEFT?",
+      "options": [
+        "🍄",
+        "🌈",
+        "❄️",
+        "🌙"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting 4 spot(s) from the left leads directly to ❄️.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_bbb00ef6a3c9"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 7 items:\n🍔 🍔 🍔 🍔 🍔 🍔 🍔\n\n5 are given to a friend. How many are left?",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "2"
+      ],
+      "correct_index": 3,
+      "explanation": "7 − 5 = 2 🍔 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_e7af3a62e031"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "✋  →  🧤\n🐶  →  ___ ?",
+      "options": [
+        "🤴",
+        "🍼",
+        "🦴",
+        "🧣"
+      ],
+      "correct_index": 2,
+      "explanation": "Gloves go on hands. In the same way, Dogs chew bones.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_47528afedf73"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🐼  →  🎋\n👑  →  ___ ?",
+      "options": [
+        "🤴",
+        "🕸️",
+        "🔑",
+        "🕶️"
+      ],
+      "correct_index": 0,
+      "explanation": "Pandas eat bamboo. In the same way, A king wears a crown.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_13109637dcc4"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🍌 🍌 🍌 🍌\nB: 🍌 🍌 🍌 🍌 🍌 🍌",
+      "options": [
+        "Group A",
+        "Group B",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 4 and Group B has 6, so Group B has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_efb2b7cc4276"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🦞   🐳   🐡   ⬛",
+      "options": [
+        "🐡",
+        "🦞",
+        "⬛",
+        "🐳"
+      ],
+      "correct_index": 2,
+      "explanation": "Three items are sea creatures, while ⬛ belongs to shapes.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_4421c36576ec"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 9 items:\n🍕 🍕 🍕 🍕 🍕 🍕 🍕 🍕 🍕\n\n6 are taken away. How many are left?",
+      "options": [
+        "6",
+        "9",
+        "4",
+        "3"
+      ],
+      "correct_index": 3,
+      "explanation": "9 − 6 = 3 🍕 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_a0d708c6a084"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🦞   🐚   🐜   🦈",
+      "options": [
+        "🦞",
+        "🦈",
+        "🐚",
+        "🐜"
+      ],
+      "correct_index": 3,
+      "explanation": "Three items are sea creatures, while 🐜 belongs to insects.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_d001ff9765b1"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🚲 🚲 🚲 🚲 🚲\nB: 🚲 🚲 🚲 🚲",
+      "options": [
+        "Cannot tell",
+        "Both equal",
+        "Group B",
+        "Group A"
+      ],
+      "correct_index": 2,
+      "explanation": "Group A has 5 and Group B has 4, so Group B has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_8ce762b5369c"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Sides",
+      "question": "How many straight sides does a Diamond (🔷) have?",
+      "options": [
+        "2",
+        "5",
+        "1",
+        "4"
+      ],
+      "correct_index": 3,
+      "explanation": "A Diamond has 4 straight sides.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3d6222004f23"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🕷️ 🐛  →  🐛 🕷️ ]\n[ 🪲 🐜  →  ___ ]",
+      "options": [
+        "🐜 🐜",
+        "🐜 🪲",
+        "🪲 🐜",
+        "🪲 🪲"
+      ],
+      "correct_index": 1,
+      "explanation": "The top row swaps the two icons, so 🪲 🐜 becomes 🐜 🪲.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_61f3042d7f51"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🌈   🌙   💡   🌸",
+      "options": [
+        "🌸",
+        "🌙",
+        "💡",
+        "🌈"
+      ],
+      "correct_index": 2,
+      "explanation": "Three items are nature items, while 💡 belongs to objects.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_6960e5f6fd39"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n❄️   🌧️   ⚾   🍄",
+      "options": [
+        "🌧️",
+        "⚾",
+        "❄️",
+        "🍄"
+      ],
+      "correct_index": 1,
+      "explanation": "Three items are nature items, while ⚾ belongs to sports items.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_05f4295d0ffc"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Visual Associations",
+      "question": "What goes best with 🐶?",
+      "options": [
+        "🧀",
+        "🌊",
+        "🦴",
+        "☂️"
+      ],
+      "correct_index": 2,
+      "explanation": "Dogs chew bones.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_7a7e57b29d6c"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 5 items:\n🔔 🔔 🔔 🔔 🔔\n\n1 are given to a friend. How many are left?",
+      "options": [
+        "5",
+        "0",
+        "1",
+        "4"
+      ],
+      "correct_index": 3,
+      "explanation": "5 − 1 = 4 🔔 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_736eef2857c6"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Visual Associations",
+      "question": "What goes best with 🕷️?",
+      "options": [
+        "👟",
+        "🍼",
+        "🤴",
+        "🕸️"
+      ],
+      "correct_index": 3,
+      "explanation": "Spiders spin webs.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_8221fa98d8ec"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🦚 🦚 🦚 🦚 🦚 🦚\nB: 🦚 🦚",
+      "options": [
+        "Group B",
+        "Group A",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 6 and Group B has 2, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_a234964892ca"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🍎 🍎   +   🍎 🍎 🍎   =   ?",
+      "options": [
+        "6",
+        "5",
+        "1",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "2 🍎 plus 3 🍎 equals 5 🍎.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_1bd8668abed8"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABB Repeat",
+      "question": "What comes next?\n\n🌸  🍄  🍄  🌸  🍄  ___",
+      "options": [
+        "🍁",
+        "🍄",
+        "🌵",
+        "🌸"
+      ],
+      "correct_index": 1,
+      "explanation": "The pattern repeats (🌸, 🍄, 🍄), so the next icon is 🍄.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_ba271d76f08c"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🍍  🍍  🍍  🍍  🍍  🍍  🍍",
+      "options": [
+        "7",
+        "5",
+        "3",
+        "9"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting one by one, there are 7 🍍 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_c4e41487c57a"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🐹  →  🐹 🐹 ]\n[ 🦊  →  ___ ]",
+      "options": [
+        "🦊 🦊",
+        "🦊",
+        "🐹 🦊",
+        "🦊 🦊 🦊"
+      ],
+      "correct_index": 0,
+      "explanation": "The top row doubles 🐹 into 🐹 🐹, so 🦊 doubles into 🦊 🦊.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_cd1d9139e78c"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🐠   🐙   🍌   🦈",
+      "options": [
+        "🦈",
+        "🍌",
+        "🐠",
+        "🐙"
+      ],
+      "correct_index": 1,
+      "explanation": "Three items are sea creatures, while 🍌 belongs to fruits.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_6869d7872080"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🍉  🍉  🍉  🍉  🍉  🍉  🍉  🍉",
+      "options": [
+        "7",
+        "10",
+        "9",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting one by one, there are 8 🍉 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_18a04a5d48b2"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🎈  →  🎈 🎈 ]\n[ 🧸  →  ___ ]",
+      "options": [
+        "🎈 🧸",
+        "🧸",
+        "🧸 🧸 🧸",
+        "🧸 🧸"
+      ],
+      "correct_index": 3,
+      "explanation": "The top row doubles 🎈 into 🎈 🎈, so 🧸 doubles into 🧸 🧸.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_80dee54bdf16"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🌧️  →  ☂️\n🚗  →  ___ ?",
+      "options": [
+        "🌅",
+        "⛽",
+        "🦴",
+        "🎧"
+      ],
+      "correct_index": 1,
+      "explanation": "Umbrellas keep you dry in rain. In the same way, Cars need fuel.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_629828d4a3a9"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Visual Associations",
+      "question": "What goes best with 🌱?",
+      "options": [
+        "🍼",
+        "🌻",
+        "🧤",
+        "💧"
+      ],
+      "correct_index": 3,
+      "explanation": "Plants need water to grow.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_395ea1686e47"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🐬 🐬 🐬\nB: 🐬 🐬 🐬 🐬 🐬 🐬",
+      "options": [
+        "Group B",
+        "Cannot tell",
+        "Group A",
+        "Both equal"
+      ],
+      "correct_index": 2,
+      "explanation": "Group A has 3 and Group B has 6, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_4d60cc819205"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Find the Shape",
+      "question": "Find the Square shape:",
+      "options": [
+        "🔷",
+        "🟢",
+        "⬡",
+        "🟥"
+      ],
+      "correct_index": 3,
+      "explanation": "The Square is shown by 🟥.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_8e597304b86f"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🎉   💡   ⌚   🪁   🔔\n\nWhich item is 1st from the LEFT?",
+      "options": [
+        "🎉",
+        "💡",
+        "⌚",
+        "🪁"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting 1 spot(s) from the left leads directly to 🎉.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3db193fe2596"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🏈  →  🏈 🏈 ]\n[ ⚾  →  ___ ]",
+      "options": [
+        "🏈 ⚾",
+        "⚾ ⚾",
+        "⚾ ⚾ ⚾",
+        "⚾"
+      ],
+      "correct_index": 1,
+      "explanation": "The top row doubles 🏈 into 🏈 🏈, so ⚾ doubles into ⚾ ⚾.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_4f6373d784eb"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🌈 🌈 🌈\nB: 🌈 🌈 🌈 🌈 🌈 🌈",
+      "options": [
+        "Cannot tell",
+        "Both equal",
+        "Group A",
+        "Group B"
+      ],
+      "correct_index": 2,
+      "explanation": "Group A has 3 and Group B has 6, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_739c0817ccee"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 8 items:\n⌚ ⌚ ⌚ ⌚ ⌚ ⌚ ⌚ ⌚\n\n4 are taken away. How many are left?",
+      "options": [
+        "4",
+        "8",
+        "6",
+        "5"
+      ],
+      "correct_index": 0,
+      "explanation": "8 − 4 = 4 ⌚ left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_cf76b2b5e247"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AB Repeat",
+      "question": "What comes next?\n\n🔭  🌠  🔭  🌠  🔭  ___",
+      "options": [
+        "🛸",
+        "🧑‍🚀",
+        "🌠",
+        "🔭"
+      ],
+      "correct_index": 2,
+      "explanation": "The pattern alternates 🔭 then 🌠, so 🌠 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_9c0b8273a7de"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🎵  →  🎧\n🐦  →  ___ ?",
+      "options": [
+        "🛌",
+        "🎋",
+        "🌊",
+        "🪺"
+      ],
+      "correct_index": 3,
+      "explanation": "Headphones play music. In the same way, Birds live in nests.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7ac3c437e0da"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🦂:\n\n☀️  🦂  🦂  🍄  🦂  🍄",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "Ignore the other icons. The exact count of 🦂 is 3.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_ee680137384d"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🪲  🪲  🪲  🪲  🪲  🪲  🪲  🪲",
+      "options": [
+        "8",
+        "4",
+        "11",
+        "9"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting one by one, there are 8 🪲 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_3f0a29e1e673"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Sides",
+      "question": "Count the straight sides of 🔺 (Triangle):",
+      "options": [
+        "5",
+        "3",
+        "1",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "A Triangle has 3 straight sides.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_86f90d8a5687"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 8 items:\n⌚ ⌚ ⌚ ⌚ ⌚ ⌚ ⌚ ⌚\n\n4 are hidden. How many are left?",
+      "options": [
+        "4",
+        "7",
+        "5",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "8 − 4 = 4 ⌚ left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7c501523f7a0"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🐌  🐌  🐌  🐌  🐌",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "11"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting one by one, there are 5 🐌 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_fe80a3cfdd78"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🐧 🐧 🐧\nB: 🐧 🐧",
+      "options": [
+        "Group A",
+        "Group B",
+        "Cannot tell",
+        "Both equal"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 3 and Group B has 2, so Group B has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_57fab563191b"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Find the Shape",
+      "question": "Which picture shows a Square?",
+      "options": [
+        "🔺",
+        "⬡",
+        "⬟",
+        "🟥"
+      ],
+      "correct_index": 3,
+      "explanation": "The Square is shown by 🟥.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_223e33a6f7e8"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🥭:\n\n🚕  🚀  🚕  🥭  🚀  🥭  🥭  🥭  🥭",
+      "options": [
+        "5",
+        "9",
+        "7",
+        "4"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of 🥭 is 5.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_42b6cec983f4"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n⚾   🏸   🔭   🏓",
+      "options": [
+        "🏸",
+        "🔭",
+        "🏓",
+        "⚾"
+      ],
+      "correct_index": 1,
+      "explanation": "Three items are sports items, while 🔭 belongs to space items.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3b07395784cf"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🦋  🦋  🦋  🦋  🦋  🦋  🦋  🦋",
+      "options": [
+        "8",
+        "4",
+        "12",
+        "7"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting one by one, there are 8 🦋 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_ae0c2702d253"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Find the Shape",
+      "question": "Tap the Square!",
+      "options": [
+        "🔷",
+        "🟥",
+        "⬡",
+        "🔺"
+      ],
+      "correct_index": 1,
+      "explanation": "The Square is shown by 🟥.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_0f2ec986fab2"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🚜 🚜\nB: 🚜 🚜 🚜 🚜 🚜 🚜",
+      "options": [
+        "Group A",
+        "Group B",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correct_index": 0,
+      "explanation": "Group A has 2 and Group B has 6, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_5831482fbbfb"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🚜   🎾   ⚽   🏀",
+      "options": [
+        "🚜",
+        "⚽",
+        "🏀",
+        "🎾"
+      ],
+      "correct_index": 0,
+      "explanation": "Three items are sports items, while 🚜 belongs to vehicles.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_948e0aff0ead"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🕷️   🏐   🦂   🐜",
+      "options": [
+        "🦂",
+        "🕷️",
+        "🐜",
+        "🏐"
+      ],
+      "correct_index": 3,
+      "explanation": "Three items are insects, while 🏐 belongs to sports items.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_62117b5bfaab"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n☄️ ☄️ ☄️ ☄️ ☄️   +   ☄️ ☄️ ☄️   =   ?",
+      "options": [
+        "7",
+        "2",
+        "8",
+        "9"
+      ],
+      "correct_index": 2,
+      "explanation": "5 ☄️ plus 3 ☄️ equals 8 ☄️.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_9f73aebf526b"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 8 items:\n🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪\n\n4 are given to a friend. How many are left?",
+      "options": [
+        "8",
+        "4",
+        "10",
+        "5"
+      ],
+      "correct_index": 1,
+      "explanation": "8 − 4 = 4 🍪 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_00b7687fe57e"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🌙  →  🌙 🌙 🌙 ]\n[ 🌵  →  ___ ]",
+      "options": [
+        "🌵 🌵",
+        "🌵 🌙 🌵",
+        "🌵",
+        "🌵 🌵 🌵"
+      ],
+      "correct_index": 3,
+      "explanation": "The top row makes 3 copies, so 🌵 becomes 🌵 🌵 🌵.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_65cbaf31d6ed"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Shape Naming",
+      "question": "Look closely! Which shape matches 🔷?",
+      "options": [
+        "Circle",
+        "Diamond",
+        "Pentagon",
+        "Triangle"
+      ],
+      "correct_index": 1,
+      "explanation": "🔷 is a Diamond (4 straight sides).",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_b5aff501b5fe"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🍕:\n\n⌚  🍕  🍕  🍕  🧸  📷  📷  🧸  🍕",
+      "options": [
+        "4",
+        "10",
+        "1",
+        "6"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of 🍕 is 4.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_3c819b276e60"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🦅 🦅 🦅 🦅 🦅   +   🦅 🦅 🦅 🦅 🦅   =   ?",
+      "options": [
+        "9",
+        "13",
+        "11",
+        "10"
+      ],
+      "correct_index": 3,
+      "explanation": "5 🦅 plus 5 🦅 equals 10 🦅.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_1343646c2809"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Visual Associations",
+      "question": "What goes best with 🐱?",
+      "options": [
+        "🌅",
+        "🪡",
+        "🤴",
+        "🥛"
+      ],
+      "correct_index": 3,
+      "explanation": "Cats drink milk.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_f933480a34fb"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🍔   🍿   🌮   🍕   🍦\n\nWhich item is 3rd from the LEFT?",
+      "options": [
+        "🌮",
+        "🍕",
+        "🍿",
+        "🍔"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting 3 spot(s) from the left leads directly to 🌮.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_8ef830747dfe"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🏓   🏀   🐸   🎱",
+      "options": [
+        "🏓",
+        "🏀",
+        "🎱",
+        "🐸"
+      ],
+      "correct_index": 3,
+      "explanation": "Three items are sports items, while 🐸 belongs to animals.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_6847d334e2a6"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n⚾  ⚾  ⚾  ⚾  ⚾  ⚾",
+      "options": [
+        "12",
+        "11",
+        "6",
+        "3"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting one by one, there are 6 ⚾ icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_d5e4a0489226"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Corners",
+      "question": "How many corners does a Square (🟥) have?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "correct_index": 3,
+      "explanation": "A Square has 4 corners (and 4 straight sides).",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_5d8924636b9e"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🐠 🐠 🐠 🐠\nB: 🐠 🐠 🐠 🐠 🐠 🐠 🐠 🐠",
+      "options": [
+        "Cannot tell",
+        "Group B",
+        "Group A",
+        "Both equal"
+      ],
+      "correct_index": 2,
+      "explanation": "Group A has 4 and Group B has 8, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_1d716e7f0d9b"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 7 items:\n🍕 🍕 🍕 🍕 🍕 🍕 🍕\n\n3 are given to a friend. How many are left?",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "7"
+      ],
+      "correct_index": 0,
+      "explanation": "7 − 3 = 4 🍕 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_a149de958428"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABB Repeat",
+      "question": "What comes next?\n\n🦅  🦚  🦚  🦅  🦚  ___",
+      "options": [
+        "🦆",
+        "🐧",
+        "🦅",
+        "🦚"
+      ],
+      "correct_index": 3,
+      "explanation": "The pattern repeats (🦅, 🦚, 🦚), so the next icon is 🦚.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_b86862e35719"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🐞   🕷️   🦋   🐜   🦂\n\nWhich item is 2nd from the LEFT?",
+      "options": [
+        "🐞",
+        "🕷️",
+        "🦋",
+        "🐜"
+      ],
+      "correct_index": 1,
+      "explanation": "Counting 2 spot(s) from the left leads directly to 🕷️.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_014d2a8d9522"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🦶  →  👟\n⚽  →  ___ ?",
+      "options": [
+        "🌊",
+        "💧",
+        "🍌",
+        "🥅"
+      ],
+      "correct_index": 3,
+      "explanation": "Shoes go on feet. In the same way, Footballs are kicked into goals.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_e75c14a5f6e6"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Shape Naming",
+      "question": "What shape is this?\n\n🟢",
+      "options": [
+        "Hexagon",
+        "Square",
+        "Circle",
+        "Pentagon"
+      ],
+      "correct_index": 2,
+      "explanation": "🟢 is a Circle (0 straight sides).",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_20bc21becdb7"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n📷   🍄   ☀️   🌙",
+      "options": [
+        "🌙",
+        "☀️",
+        "📷",
+        "🍄"
+      ],
+      "correct_index": 2,
+      "explanation": "Three items are nature items, while 📷 belongs to objects.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_3605878f4696"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🌱  →  💧\n🚗  →  ___ ?",
+      "options": [
+        "⛽",
+        "🖌️",
+        "🍌",
+        "🕯️"
+      ],
+      "correct_index": 0,
+      "explanation": "Plants need water to grow. In the same way, Cars need fuel.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_9c6db27c7da8"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🚗  →  ⛽\n🐟  →  ___ ?",
+      "options": [
+        "🥕",
+        "🧣",
+        "🌊",
+        "🪥"
+      ],
+      "correct_index": 2,
+      "explanation": "Cars need fuel. In the same way, Fish live in water.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_e28cd198b304"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Corners",
+      "question": "How many corners does a Triangle (🔺) have?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "correct_index": 0,
+      "explanation": "A Triangle has 3 corners (and 3 straight sides).",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7cc42ccc5024"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Find the Shape",
+      "question": "Tap the Diamond!",
+      "options": [
+        "🔷",
+        "⬡",
+        "⬟",
+        "🟢"
+      ],
+      "correct_index": 0,
+      "explanation": "The Diamond is shown by 🔷.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_5961183764f6"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ ⌚ 🔔  →  🔔 ⌚ ]\n[ 🎁 📷  →  ___ ]",
+      "options": [
+        "🎁 🎁",
+        "📷 🎁",
+        "🎁 📷",
+        "📷 📷"
+      ],
+      "correct_index": 1,
+      "explanation": "The top row swaps the two icons, so 🎁 📷 becomes 📷 🎁.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_fb2fe821213b"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🚑 🚑 🚑   +   🚑 🚑 🚑 🚑 🚑   =   ?",
+      "options": [
+        "7",
+        "9",
+        "2",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "3 🚑 plus 5 🚑 equals 8 🚑.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_a1ef86a9e929"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🚕   🚗   🔺   🚑",
+      "options": [
+        "🚕",
+        "🔺",
+        "🚑",
+        "🚗"
+      ],
+      "correct_index": 1,
+      "explanation": "Three items are vehicles, while 🔺 belongs to shapes.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_fd5990264d79"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n☀️   🌸   🦈   🌙",
+      "options": [
+        "🌙",
+        "☀️",
+        "🌸",
+        "🦈"
+      ],
+      "correct_index": 3,
+      "explanation": "Three items are nature items, while 🦈 belongs to sea creatures.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_6668c8d1ca32"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🎾   ⚽   🏉   🏀   🏐\n\nWhich item is 1st from the RIGHT?",
+      "options": [
+        "⚽",
+        "🏉",
+        "🏐",
+        "🎾"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting 1 spot(s) from the right leads directly to 🏐.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_df0391cb8fda"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Visual Associations",
+      "question": "What goes best with ☀️?",
+      "options": [
+        "🕶️",
+        "🪥",
+        "🥚",
+        "🍌"
+      ],
+      "correct_index": 0,
+      "explanation": "Sunglasses protect eyes in sunlight.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_a9b228f7f23e"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AB Repeat",
+      "question": "What comes next?\n\n🐰  🐭  🐰  🐭  🐰  ___",
+      "options": [
+        "🐹",
+        "🐭",
+        "🐱",
+        "🐰"
+      ],
+      "correct_index": 1,
+      "explanation": "The pattern alternates 🐰 then 🐭, so 🐭 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_c420f48ff9cf"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🐟   🐚   🐬   🦞   🦀\n\nWhich item is 3rd from the RIGHT?",
+      "options": [
+        "🐟",
+        "🐬",
+        "🐚",
+        "🦞"
+      ],
+      "correct_index": 1,
+      "explanation": "Counting 3 spot(s) from the right leads directly to 🐬.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_9b6cb83dc526"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABC Repeat",
+      "question": "What comes next?\n\n🐡  🐚  🐬  🐡  🐚  ___",
+      "options": [
+        "🐡",
+        "🐬",
+        "🦞",
+        "🐚"
+      ],
+      "correct_index": 1,
+      "explanation": "The pattern repeats (🐡, 🐚, 🐬), so 🐬 comes next.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_242809331191"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🐡   🐜   🐞   🐛",
+      "options": [
+        "🐛",
+        "🐡",
+        "🐞",
+        "🐜"
+      ],
+      "correct_index": 1,
+      "explanation": "Three items are insects, while 🐡 belongs to sea creatures.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_a4e3435378d3"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Sides",
+      "question": "Count the straight sides of 🟥 (Square):",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "4"
+      ],
+      "correct_index": 3,
+      "explanation": "A Square has 4 straight sides.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_671bb9ce1f84"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Corners",
+      "question": "How many corners does a Hexagon (⬡) have?",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "6"
+      ],
+      "correct_index": 3,
+      "explanation": "A Hexagon has 6 corners (and 6 straight sides).",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_87138385e9ee"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🚓 🚓 🚓 🚓 🚓\nB: 🚓 🚓 🚓 🚓 🚓 🚓",
+      "options": [
+        "Cannot tell",
+        "Group B",
+        "Group A",
+        "Both equal"
+      ],
+      "correct_index": 2,
+      "explanation": "Group A has 5 and Group B has 6, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_48b14917b93a"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🦈   🏀   🦀   🐙",
+      "options": [
+        "🏀",
+        "🦀",
+        "🐙",
+        "🦈"
+      ],
+      "correct_index": 0,
+      "explanation": "Three items are sea creatures, while 🏀 belongs to sports items.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7860a77fca42"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Find the Shape",
+      "question": "Which picture shows a Hexagon?",
+      "options": [
+        "⬟",
+        "🔷",
+        "⬡",
+        "🟢"
+      ],
+      "correct_index": 2,
+      "explanation": "The Hexagon is shown by ⬡.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_e20f0f4419a2"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Sides",
+      "question": "Count the straight sides of 🔷 (Diamond):",
+      "options": [
+        "7",
+        "6",
+        "4",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "A Diamond has 4 straight sides.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_310f1376b338"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n📚   🎉   🪁   🎈   💡\n\nWhich item is 2nd from the LEFT?",
+      "options": [
+        "🎉",
+        "🎈",
+        "📚",
+        "🪁"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting 2 spot(s) from the left leads directly to 🎉.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_44ba6f4073ea"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n❄️ ❄️ ❄️   +   ❄️ ❄️   =   ?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correct_index": 3,
+      "explanation": "3 ❄️ plus 2 ❄️ equals 5 ❄️.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_ec16675baa0d"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Counting Corners",
+      "question": "Count the corners on this Diamond:\n\n🔷",
+      "options": [
+        "7",
+        "4",
+        "0",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "A Diamond has 4 corners (and 4 straight sides).",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_7f5cf1e9076f"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🍊   🍒   🍉   🍍   🥭\n\nWhich item is 4th from the RIGHT?",
+      "options": [
+        "🍊",
+        "🍉",
+        "🍒",
+        "🍍"
+      ],
+      "correct_index": 2,
+      "explanation": "Counting 4 spot(s) from the right leads directly to 🍒.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_8cdce5852faf"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🍦 🍦 🍦 🍦 🍦 🍦 🍦 🍦\nB: 🍦 🍦 🍦 🍦",
+      "options": [
+        "Cannot tell",
+        "Group A",
+        "Group B",
+        "Both equal"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 8 and Group B has 4, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_81cfb6faf776"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 9 items:\n🥭 🥭 🥭 🥭 🥭 🥭 🥭 🥭 🥭\n\n6 are given to a friend. How many are left?",
+      "options": [
+        "9",
+        "4",
+        "3",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "9 − 6 = 3 🥭 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_1b45ec16e3ea"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🎾   🏸   🏀   🍊",
+      "options": [
+        "🏸",
+        "🏀",
+        "🎾",
+        "🍊"
+      ],
+      "correct_index": 3,
+      "explanation": "Three items are sports items, while 🍊 belongs to fruits.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_2af7af94fd82"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🍓   🥝   🍊   🍇   🍎\n\nWhich item is 1st from the RIGHT?",
+      "options": [
+        "🍎",
+        "🍓",
+        "🥝",
+        "🍊"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting 1 spot(s) from the right leads directly to 🍎.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_464d0625bd8d"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🔺   🍓   🟣   🔶",
+      "options": [
+        "🟣",
+        "🔶",
+        "🍓",
+        "🔺"
+      ],
+      "correct_index": 2,
+      "explanation": "Three items are shapes, while 🍓 belongs to fruits.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_566936f22a42"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Visual Associations",
+      "question": "What goes best with 📚?",
+      "options": [
+        "🕸️",
+        "🍌",
+        "🏫",
+        "📮"
+      ],
+      "correct_index": 2,
+      "explanation": "Books belong in school.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_20fe594ae547"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🏉   🏸   🏐   ⚽   🏓\n\nWhich item is 3rd from the RIGHT?",
+      "options": [
+        "🏸",
+        "⚽",
+        "🏉",
+        "🏐"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 3 spot(s) from the right leads directly to 🏐.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_8507f692bad7"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 6 items:\n🧸 🧸 🧸 🧸 🧸 🧸\n\n2 are taken away. How many are left?",
+      "options": [
+        "5",
+        "6",
+        "2",
+        "4"
+      ],
+      "correct_index": 3,
+      "explanation": "6 − 2 = 4 🧸 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_4cddc4e4f806"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🦞 🦞 🦞 🦞 🦞   +   🦞 🦞   =   ?",
+      "options": [
+        "7",
+        "3",
+        "6",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "5 🦞 plus 2 🦞 equals 7 🦞.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_51eb50588e97"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🌱  →  💧\n🐭  →  ___ ?",
+      "options": [
+        "🎋",
+        "🪡",
+        "🧀",
+        "🧣"
+      ],
+      "correct_index": 2,
+      "explanation": "Plants need water to grow. In the same way, Mice love cheese.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_acffb43d0c0f"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: 🟥 🟥 🟥 🟥 🟥\nB: 🟥 🟥 🟥 🟥 🟥 🟥 🟥 🟥",
+      "options": [
+        "Both equal",
+        "Group B",
+        "Cannot tell",
+        "Group A"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 5 and Group B has 8, so Group B has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_52eb9e0cfcb4"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Objects",
+      "question": "Count the items:\n\n🚀  🚀  🚀",
+      "options": [
+        "9",
+        "3",
+        "7",
+        "2"
+      ],
+      "correct_index": 1,
+      "explanation": "Counting one by one, there are 3 🚀 icons.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_1e73e4a207e6"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🐻   🐰   🐹   🐶   🐸\n\nWhich item is 3rd from the RIGHT?",
+      "options": [
+        "🐰",
+        "🐻",
+        "🐶",
+        "🐹"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 3 spot(s) from the right leads directly to 🐹.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_ca6bae7e0766"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🎵  →  🎧\n👶  →  ___ ?",
+      "options": [
+        "📮",
+        "🍼",
+        "💧",
+        "⛽"
+      ],
+      "correct_index": 1,
+      "explanation": "Headphones play music. In the same way, Babies drink from bottles.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_bda588f8b472"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🦋 🦋 🦋 🦋 🦋\nB: 🦋 🦋 🦋 🦋 🦋 🦋",
+      "options": [
+        "Group B",
+        "Group A",
+        "Cannot tell",
+        "Both equal"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 5 and Group B has 6, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_e86c4bee4525"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🐶  →  🦴\n🐰  →  ___ ?",
+      "options": [
+        "🏫",
+        "🥕",
+        "🪺",
+        "🖌️"
+      ],
+      "correct_index": 1,
+      "explanation": "Dogs chew bones. In the same way, Rabbits eat carrots.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_0feef5cfc60c"
+    },
+    {
+      "topic": "Counting",
+      "subtopic": "Count Specific Item",
+      "question": "Count ONLY the 🔷:\n\n🦂  🦂  🔷  🦂  🔷  🔷  🔷",
+      "options": [
+        "4",
+        "10",
+        "9",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "Ignore the other icons. The exact count of 🔷 is 4.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_28a4239e63be"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Addition",
+      "question": "Add them together:\n\n🦗 🦗 🦗 🦗 🦗   +   🦗 🦗   =   ?",
+      "options": [
+        "6",
+        "7",
+        "3",
+        "8"
+      ],
+      "correct_index": 1,
+      "explanation": "5 🦗 plus 2 🦗 equals 7 🦗.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_c5e1b6256d26"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🕷️   🦂   🦗   🪲   🦋\n\nWhich item is 1st from the LEFT?",
+      "options": [
+        "🦂",
+        "🪲",
+        "🦗",
+        "🕷️"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 1 spot(s) from the left leads directly to 🕷️.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_cd9c85cd332c"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Following Directions",
+      "question": "Look at the row:\n\n🎁   🎈   🔔   📷   🎉\n\nWhich item is 4th from the LEFT?",
+      "options": [
+        "🎁",
+        "🎈",
+        "🔔",
+        "📷"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting 4 spot(s) from the left leads directly to 📷.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_139aa20a03c9"
+    },
+    {
+      "topic": "Logic",
+      "subtopic": "Picture Analogies",
+      "question": "🐟  →  🌊\n👶  →  ___ ?",
+      "options": [
+        "💧",
+        "🪡",
+        "🍼",
+        "🎧"
+      ],
+      "correct_index": 2,
+      "explanation": "Fish live in water. In the same way, Babies drink from bottles.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_e5572a8c7fd1"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "2x2 Visual Matrix",
+      "question": "Complete the 2×2 puzzle:\n\n[ 🍄  →  🍄 🍄 ]\n[ 🌸  →  ___ ]",
+      "options": [
+        "🍄 🌸",
+        "🌸 🌸 🌸",
+        "🌸 🌸",
+        "🌸"
+      ],
+      "correct_index": 2,
+      "explanation": "The top row doubles 🍄 into 🍄 🍄, so 🌸 doubles into 🌸 🌸.",
+      "estimated_seconds": 14,
+      "source": "evergreen",
+      "uid": "ki_6922689f0c3a"
+    },
+    {
+      "topic": "Early Math",
+      "subtopic": "Picture Takeaway",
+      "question": "There are 9 items:\n🍊 🍊 🍊 🍊 🍊 🍊 🍊 🍊 🍊\n\n5 are given to a friend. How many are left?",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "9"
+      ],
+      "correct_index": 2,
+      "explanation": "9 − 5 = 4 🍊 left.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_39a9d44a0fcf"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Find the Shape",
+      "question": "Find the Hexagon shape:",
+      "options": [
+        "🔷",
+        "🟥",
+        "🟢",
+        "⬡"
+      ],
+      "correct_index": 3,
+      "explanation": "The Hexagon is shown by ⬡.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_e8772e7bee2d"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has FEWER?\n\nA: 🐷 🐷 🐷 🐷\nB: 🐷 🐷 🐷 🐷 🐷",
+      "options": [
+        "Both equal",
+        "Cannot tell",
+        "Group A",
+        "Group B"
+      ],
+      "correct_index": 2,
+      "explanation": "Group A has 4 and Group B has 5, so Group A has fewer.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_52f6cdd239b1"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Find the Odd One Out:\n\n🐻   🦊   🐹   🔔",
+      "options": [
+        "🔔",
+        "🐹",
+        "🐻",
+        "🦊"
+      ],
+      "correct_index": 0,
+      "explanation": "Three items are animals, while 🔔 belongs to objects.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_6ae9900a32f5"
+    },
+    {
+      "topic": "Comparison",
+      "subtopic": "More or Less",
+      "question": "Which group has MORE?\n\nA: ☄️ ☄️ ☄️ ☄️ ☄️ ☄️ ☄️\nB: ☄️ ☄️ ☄️ ☄️",
+      "options": [
+        "Both equal",
+        "Group A",
+        "Group B",
+        "Cannot tell"
+      ],
+      "correct_index": 1,
+      "explanation": "Group A has 7 and Group B has 4, so Group A has more.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ki_ae3e7262aa37"
+    },
+    {
+      "topic": "Shapes",
+      "subtopic": "Find the Shape",
+      "question": "Find the Diamond shape:",
+      "options": [
+        "⬟",
+        "🟢",
+        "🔷",
+        "⬡"
+      ],
+      "correct_index": 2,
+      "explanation": "The Diamond is shown by 🔷.",
+      "estimated_seconds": 10,
+      "source": "evergreen",
+      "uid": "ki_f78721c4a26b"
+    }
+  ]
+}

@@ -1,0 +1,4010 @@
+{
+  "schema_version": 2,
+  "batch_id": "2026-12-26-56df00",
+  "date": "2026-12-26",
+  "difficulty": "easy",
+  "display_name": "Easy",
+  "count": 250,
+  "questions": [
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Pairs",
+      "question": "Complete the alphabet pattern:\n\nFG,  HI,  JK,  ___",
+      "options": [
+        "JL",
+        "MN",
+        "KL",
+        "LM"
+      ],
+      "correct_index": 3,
+      "explanation": "Consecutive pairs move forward in order: FG,  HI,  JK, LM.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_51b4a567e30c"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nD,  F,  H,  J,  ___",
+      "options": [
+        "J",
+        "L",
+        "K",
+        "M"
+      ],
+      "correct_index": 1,
+      "explanation": "Each letter jumps forward by 2 position(s) in the alphabet, so L comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_6e2f09bc70f5"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🦞  🦞  🐳  🦈  🦞  🦞  🐳  ___",
+      "options": [
+        "🦈",
+        "🦞",
+        "🐳",
+        "🐚"
+      ],
+      "correct_index": 0,
+      "explanation": "Repeating block is (🦞, 🦞, 🐳, 🦈), so 🦈 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_18bf4dd8ae95"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🦆   🦅   🦅\n🐔   🦉   🦉\n🐔   🐔   🐔",
+      "options": [
+        "🐔",
+        "🦅",
+        "🦉",
+        "🦆"
+      ],
+      "correct_index": 0,
+      "explanation": "🐔 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_83ef7be9c3a4"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Pairs",
+      "question": "Complete the alphabet pattern:\n\nBC,  DE,  FG,  ___",
+      "options": [
+        "FH",
+        "GH",
+        "HI",
+        "IJ"
+      ],
+      "correct_index": 2,
+      "explanation": "Consecutive pairs move forward in order: BC,  DE,  FG, HI.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_20abcdab3e32"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Rahul buys a desk lamp for ₹22 and pays with ₹40.\nHow much change should Rahul get back?",
+      "options": [
+        "₹13",
+        "₹23",
+        "₹18",
+        "₹28"
+      ],
+      "correct_index": 2,
+      "explanation": "₹40 − ₹22 = ₹18.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_4d978dbb0247"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Pairs",
+      "question": "Complete the alphabet pattern:\n\nAB,  CD,  EF,  ___",
+      "options": [
+        "GH",
+        "HI",
+        "EG",
+        "FG"
+      ],
+      "correct_index": 0,
+      "explanation": "Consecutive pairs move forward in order: AB,  CD,  EF, GH.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_0e27f7239efb"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the LEAST?\n\n🪲   🐛   🐝\n🐛   🐛   🪲\n🐌   🐛   🐌",
+      "options": [
+        "🐛",
+        "🪲",
+        "🐌",
+        "🐝"
+      ],
+      "correct_index": 3,
+      "explanation": "🐝 appears 1 time(s), which is the least in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_8e2bd7a24a1f"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🏐   🔔   🎱   🎾",
+      "options": [
+        "🎾",
+        "🏐",
+        "🎱",
+        "🔔"
+      ],
+      "correct_index": 3,
+      "explanation": "The other three are sports items, while 🔔 is from objects.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_12d640625907"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 12:15.\nWhat time is it 2 hour(s) after?",
+      "options": [
+        "4:15",
+        "2:15",
+        "2:00",
+        "3:00"
+      ],
+      "correct_index": 1,
+      "explanation": "Moving 2 hour(s) forward from 12:15 gives 2:15 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_1b597d18b440"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Days in a Month",
+      "question": "How many days are there in the month of April?",
+      "options": [
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "correct_index": 2,
+      "explanation": "April always has 30 days.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ea_f49249efe574"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 5:15.\nWhat time is it 3 hour(s) before?",
+      "options": [
+        "2:15",
+        "11:15",
+        "2:30",
+        "2:45"
+      ],
+      "correct_index": 0,
+      "explanation": "Moving 3 hour(s) backward from 5:15 gives 2:15 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_d92880cec5be"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 1:00.\nWhat time is it 3 hour(s) and 30 minutes before?",
+      "options": [
+        "10:30",
+        "9:30",
+        "7:30",
+        "9:45"
+      ],
+      "correct_index": 1,
+      "explanation": "Moving 3 hour(s) and 30 minutes backward from 1:00 gives 9:30 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_86d21e5ba59a"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Maya buys a toaster for ₹22 and pays with ₹60.\nHow much change should Maya get back?",
+      "options": [
+        "₹43",
+        "₹33",
+        "₹38",
+        "₹48"
+      ],
+      "correct_index": 2,
+      "explanation": "₹60 − ₹22 = ₹38.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_6e3fda8e6d32"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nCircle (🟢)  +  Pentagon (⬟)  =  ?",
+      "options": [
+        "3",
+        "1",
+        "9",
+        "5"
+      ],
+      "correct_index": 3,
+      "explanation": "A Circle has 0 sides and a Pentagon has 5 sides: 0 + 5 = 5.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_06d1f3ef565b"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 5:30.\nWhat time is it 4 hour(s) and 30 minutes before?",
+      "options": [
+        "2:00",
+        "12:30",
+        "1:00",
+        "10:00"
+      ],
+      "correct_index": 2,
+      "explanation": "Moving 4 hour(s) and 30 minutes backward from 5:30 gives 1:00 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_65682d8ad5be"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 32 marbles. Suresh takes out 16 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "26",
+        "16",
+        "18",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "32 − 16 = 16 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_8c98fb93ea82"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n33  29  ___  21  17",
+      "options": [
+        "26",
+        "25",
+        "29",
+        "21"
+      ],
+      "correct_index": 1,
+      "explanation": "Each number decreases by 4, so the missing value is 25.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_ae3d71a1290a"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🚒  🚒  🚲  ✈️  🚒  🚒  🚲  ___",
+      "options": [
+        "🚜",
+        "🚒",
+        "✈️",
+        "🚲"
+      ],
+      "correct_index": 2,
+      "explanation": "Repeating block is (🚒, 🚒, 🚲, ✈️), so ✈️ comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_b66454823758"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🐭   🐭   🐰\n🦊   🐰   🐱\n🐱   🐰   🐰",
+      "options": [
+        "🦊",
+        "🐭",
+        "🐰",
+        "🐱"
+      ],
+      "correct_index": 2,
+      "explanation": "🐰 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_21e6285a99cd"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🌵  🌵  🌧️  🌙  🌵  🌵  🌧️  ___",
+      "options": [
+        "🌵",
+        "❄️",
+        "🌧️",
+        "🌙"
+      ],
+      "correct_index": 3,
+      "explanation": "Repeating block is (🌵, 🌵, 🌧️, 🌙), so 🌙 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_8b3009207ec2"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nE,  F,  G,  H,  ___",
+      "options": [
+        "I",
+        "H",
+        "J",
+        "G"
+      ],
+      "correct_index": 0,
+      "explanation": "Each letter jumps forward by 1 position(s) in the alphabet, so I comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_9d740628953b"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABAC Sequence",
+      "question": "What comes next in the pattern?\n\n🍕  🍔  🍕  🍦  🍕  🍔  🍕  ___",
+      "options": [
+        "🍕",
+        "🥪",
+        "🍔",
+        "🍦"
+      ],
+      "correct_index": 3,
+      "explanation": "Every odd spot is 🍕; the even spots alternate 🍔 and 🍦.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_09a72865c234"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Forming Numbers",
+      "question": "Using the digits 1, 8, 6 once each, what is the LARGEST 3-digit number?",
+      "options": [
+        "816",
+        "186",
+        "168",
+        "861"
+      ],
+      "correct_index": 3,
+      "explanation": "Arrange the digits descending ([8, 6, 1]) to form 861.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_186e5a5cb2e5"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Days in a Month",
+      "question": "How many days are there in the month of December?",
+      "options": [
+        "29",
+        "30",
+        "28",
+        "31"
+      ],
+      "correct_index": 3,
+      "explanation": "December always has 31 days.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ea_786534e3fd24"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🌠  🌠  🧑‍🚀  🔭  🌠  🌠  🧑‍🚀  ___",
+      "options": [
+        "🔭",
+        "🧑‍🚀",
+        "🪐",
+        "🌠"
+      ],
+      "correct_index": 0,
+      "explanation": "Repeating block is (🌠, 🌠, 🧑‍🚀, 🔭), so 🔭 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_969c8f1ee682"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nCircle (🟢)  +  Diamond (🔷)  =  ?",
+      "options": [
+        "8",
+        "3",
+        "4",
+        "9"
+      ],
+      "correct_index": 2,
+      "explanation": "A Circle has 0 sides and a Diamond has 4 sides: 0 + 4 = 4.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_799ddfacfe29"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🐳   🐠   🔷   🦀",
+      "options": [
+        "🐠",
+        "🦀",
+        "🐳",
+        "🔷"
+      ],
+      "correct_index": 3,
+      "explanation": "The other three are sea creatures, while 🔷 is from shapes.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_bdd972a9ad63"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n40  37  ___  31  28",
+      "options": [
+        "35",
+        "34",
+        "31",
+        "37"
+      ],
+      "correct_index": 1,
+      "explanation": "Each number decreases by 3, so the missing value is 34.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_dc7b6abf4acb"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nT,  U,  V,  W,  ___",
+      "options": [
+        "W",
+        "V",
+        "Y",
+        "X"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter jumps forward by 1 position(s) in the alphabet, so X comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_594f09d263d7"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Isabella buys a water bottle for ₹6 and pays with ₹30.\nHow much change should Isabella get back?",
+      "options": [
+        "₹19",
+        "₹34",
+        "₹29",
+        "₹24"
+      ],
+      "correct_index": 3,
+      "explanation": "₹30 − ₹6 = ₹24.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_2755d57f2016"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Forming Numbers",
+      "question": "Using the digits 2, 1, 3 once each, what is the SMALLEST 3-digit number?",
+      "options": [
+        "123",
+        "321",
+        "312",
+        "213"
+      ],
+      "correct_index": 0,
+      "explanation": "Arrange the digits ascending ([1, 2, 3]) to form 123.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_de768147de7f"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🦈   🦈   🐡\n🦀   🦀   🐡\n🦈   🦈   🐚",
+      "options": [
+        "🦀",
+        "🦈",
+        "🐚",
+        "🐡"
+      ],
+      "correct_index": 1,
+      "explanation": "🦈 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_1aefc6b2cb7e"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many ODD numbers are in this list?\n\n33,  28,  18,  30,  25,  11,  16",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "2"
+      ],
+      "correct_index": 0,
+      "explanation": "The odd numbers are [33, 25, 11], so there are 3.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_54a43fff0733"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Analogies",
+      "question": "Chapter is to Book\nas\nScene is to ___ ?",
+      "options": [
+        "Library",
+        "Cover",
+        "Play",
+        "Author"
+      ],
+      "correct_index": 2,
+      "explanation": "A chapter is a section of a book; a scene is a section of a play.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_5f63b156e347"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🚓   🚕   🚲\n🚌   🚓   🚕\n🚕   🚕   🚌",
+      "options": [
+        "🚕",
+        "🚓",
+        "🚲",
+        "🚌"
+      ],
+      "correct_index": 0,
+      "explanation": "🚕 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_f61eecce55ef"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Place Value (IMO)",
+      "question": "What is the place value of the digit 9 in the number 931?",
+      "options": [
+        "1080",
+        "900",
+        "90",
+        "9"
+      ],
+      "correct_index": 1,
+      "explanation": "In 931, 9 is in the hundreds place, so its value is 900.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_1a2ced299591"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 6:15.\nWhat time is it 3 hour(s) and 30 minutes before?",
+      "options": [
+        "11:45",
+        "5:45",
+        "3:00",
+        "2:45"
+      ],
+      "correct_index": 3,
+      "explanation": "Moving 3 hour(s) and 30 minutes backward from 6:15 gives 2:45 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_12a679ee5a14"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nH,  J,  L,  N,  ___",
+      "options": [
+        "Q",
+        "O",
+        "P",
+        "N"
+      ],
+      "correct_index": 2,
+      "explanation": "Each letter jumps forward by 2 position(s) in the alphabet, so P comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_bd019bcd1a96"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n56  51  ___  41  36",
+      "options": [
+        "51",
+        "47",
+        "41",
+        "46"
+      ],
+      "correct_index": 3,
+      "explanation": "Each number decreases by 5, so the missing value is 46.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_c67e18b0d4f5"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Thursday, what day of the week will it be 10 days later?",
+      "options": [
+        "Saturday",
+        "Thursday",
+        "Sunday",
+        "Tuesday"
+      ],
+      "correct_index": 2,
+      "explanation": "10 mod 7 = 3 day(s) after Thursday, which is Sunday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_947f5c8fc036"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🍕   🍪   🍩   🍍",
+      "options": [
+        "🍍",
+        "🍕",
+        "🍩",
+        "🍪"
+      ],
+      "correct_index": 0,
+      "explanation": "The other three are foods, while 🍍 is from fruits.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_31b3f54f4374"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Days in a Month",
+      "question": "How many days are there in the month of August?",
+      "options": [
+        "31",
+        "29",
+        "28",
+        "30"
+      ],
+      "correct_index": 0,
+      "explanation": "August always has 31 days.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ea_c17018bb3d22"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 69 marbles. Aarav takes out 40 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "29",
+        "31",
+        "39",
+        "19"
+      ],
+      "correct_index": 0,
+      "explanation": "69 − 40 = 29 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_1c768b439f1f"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🌕  🌕  🪐  🌍  🌕  🌕  🪐  ___",
+      "options": [
+        "🪐",
+        "🌍",
+        "🌕",
+        "🌌"
+      ],
+      "correct_index": 1,
+      "explanation": "Repeating block is (🌕, 🌕, 🪐, 🌍), so 🌍 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_176665b8057f"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Addition Word Problem",
+      "question": "Hannah has 16 stickers and collects 26 more gift hamper stamps.\nHow many items does Hannah have in total?",
+      "options": [
+        "10",
+        "52",
+        "32",
+        "42"
+      ],
+      "correct_index": 3,
+      "explanation": "16 + 26 = 42.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_3bc7fbe9eb49"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Addition Word Problem",
+      "question": "Nikhil has 40 stickers and collects 15 more water bottle stamps.\nHow many items does Nikhil have in total?",
+      "options": [
+        "65",
+        "55",
+        "25",
+        "45"
+      ],
+      "correct_index": 1,
+      "explanation": "40 + 15 = 55.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_915daba92300"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Forming Numbers",
+      "question": "Using the digits 5, 9, 3 once each, what is the LARGEST 3-digit number?",
+      "options": [
+        "935",
+        "359",
+        "593",
+        "953"
+      ],
+      "correct_index": 3,
+      "explanation": "Arrange the digits descending ([9, 5, 3]) to form 953.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_b0be21158d01"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Analogies",
+      "question": "Hungry is to Eat\nas\nThirsty is to ___ ?",
+      "options": [
+        "Sleep",
+        "Speak",
+        "Drink",
+        "Walk"
+      ],
+      "correct_index": 2,
+      "explanation": "Hunger leads to eating; thirst leads to drinking.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_0b9c23cef1b9"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nN,  P,  R,  T,  ___",
+      "options": [
+        "W",
+        "U",
+        "T",
+        "V"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter jumps forward by 2 position(s) in the alphabet, so V comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_6da2a6201503"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Karan buys a camera bag for ₹10 and pays with ₹30.\nHow much change should Karan get back?",
+      "options": [
+        "₹25",
+        "₹20",
+        "₹15",
+        "₹30"
+      ],
+      "correct_index": 1,
+      "explanation": "₹30 − ₹10 = ₹20.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_9fafe12ebe60"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Forming Numbers",
+      "question": "Using the digits 6, 1, 8 once each, what is the LARGEST 3-digit number?",
+      "options": [
+        "816",
+        "168",
+        "861",
+        "618"
+      ],
+      "correct_index": 2,
+      "explanation": "Arrange the digits descending ([8, 6, 1]) to form 861.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_1ab10784f455"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Equal Sharing",
+      "question": "Vikram shares 96 lunch box items equally among 8 friends.\nHow many does each friend get?",
+      "options": [
+        "88",
+        "11",
+        "12",
+        "13"
+      ],
+      "correct_index": 2,
+      "explanation": "96 ÷ 8 = 12 each.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_6c787d182df3"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Equal Sharing",
+      "question": "Vikram shares 36 towel items equally among 6 friends.\nHow many does each friend get?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "30"
+      ],
+      "correct_index": 1,
+      "explanation": "36 ÷ 6 = 6 each.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_00c14302d2c6"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🐜   🦂   🎾   🦋",
+      "options": [
+        "🦋",
+        "🐜",
+        "🦂",
+        "🎾"
+      ],
+      "correct_index": 3,
+      "explanation": "The other three are insects, while 🎾 is from sports items.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_8dfffd3e4d87"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 30 marbles. Ji-Hoon takes out 16 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "16",
+        "14",
+        "4",
+        "24"
+      ],
+      "correct_index": 1,
+      "explanation": "30 − 16 = 14 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_834f19a7c67f"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Saturday, what day of the week will it be 5 days later?",
+      "options": [
+        "Thursday",
+        "Tuesday",
+        "Monday",
+        "Sunday"
+      ],
+      "correct_index": 0,
+      "explanation": "5 mod 7 = 5 day(s) after Saturday, which is Thursday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_af02e7e46617"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n23  27  31  ___  39",
+      "options": [
+        "39",
+        "31",
+        "35",
+        "36"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number increases by 4, so the missing value is 35.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_39467e4db1d8"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Analogies",
+      "question": "Hot is to Cold\nas\nLight is to ___ ?",
+      "options": [
+        "Fast",
+        "Dark",
+        "Wide",
+        "Bright"
+      ],
+      "correct_index": 1,
+      "explanation": "Hot and cold are opposites; light and dark are opposites.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_f475468b48d8"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🦂   🐝   🦂\n🕷️   🦗   🦗\n🕷️   🦂   🦂",
+      "options": [
+        "🐝",
+        "🦂",
+        "🦗",
+        "🕷️"
+      ],
+      "correct_index": 1,
+      "explanation": "🦂 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_242fd3581cfc"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🏐   🦚   ⚽   🎱",
+      "options": [
+        "🦚",
+        "🏐",
+        "⚽",
+        "🎱"
+      ],
+      "correct_index": 0,
+      "explanation": "The other three are sports items, while 🦚 is from birds.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_d21ef900bea8"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🍍   🍎   🥭   🚗",
+      "options": [
+        "🚗",
+        "🥭",
+        "🍍",
+        "🍎"
+      ],
+      "correct_index": 0,
+      "explanation": "The other three are fruits, while 🚗 is from vehicles.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_36aac1d5c914"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 8:15.\nWhat time is it 5 hour(s) and 30 minutes before?",
+      "options": [
+        "2:45",
+        "4:45",
+        "3:00",
+        "12:45"
+      ],
+      "correct_index": 0,
+      "explanation": "Moving 5 hour(s) and 30 minutes backward from 8:15 gives 2:45 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_b97a9e80bdac"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Addition Word Problem",
+      "question": "Leo has 18 stickers and collects 40 more board game stamps.\nHow many items does Leo have in total?",
+      "options": [
+        "48",
+        "68",
+        "22",
+        "58"
+      ],
+      "correct_index": 3,
+      "explanation": "18 + 40 = 58.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_c86da82d5a35"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 1:30.\nWhat time is it 3 hour(s) and 30 minutes after?",
+      "options": [
+        "6:00",
+        "4:45",
+        "5:00",
+        "5:45"
+      ],
+      "correct_index": 2,
+      "explanation": "Moving 3 hour(s) and 30 minutes forward from 1:30 gives 5:00 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_8159bbb5eba4"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Tuesday, what day of the week will it be 2 days later?",
+      "options": [
+        "Tuesday",
+        "Thursday",
+        "Monday",
+        "Saturday"
+      ],
+      "correct_index": 1,
+      "explanation": "2 mod 7 = 2 day(s) after Tuesday, which is Thursday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_bc9e5a4748e3"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nSquare (🟥)  +  Circle (🟢)  =  ?",
+      "options": [
+        "6",
+        "9",
+        "1",
+        "4"
+      ],
+      "correct_index": 3,
+      "explanation": "A Square has 4 sides and a Circle has 0 sides: 4 + 0 = 4.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_1e5e1e530354"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nPentagon (⬟)  +  Circle (🟢)  =  ?",
+      "options": [
+        "8",
+        "3",
+        "5",
+        "2"
+      ],
+      "correct_index": 2,
+      "explanation": "A Pentagon has 5 sides and a Circle has 0 sides: 5 + 0 = 5.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_0844438eeed9"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n38  32  26  20  ___",
+      "options": [
+        "14",
+        "20",
+        "8",
+        "15"
+      ],
+      "correct_index": 0,
+      "explanation": "Each number decreases by 6, so the missing value is 14.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_2cd6454fbd23"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Place Value (IMO)",
+      "question": "What is the place value of the digit 6 in the number 602?",
+      "options": [
+        "60",
+        "600",
+        "6",
+        "780"
+      ],
+      "correct_index": 1,
+      "explanation": "In 602, 6 is in the hundreds place, so its value is 600.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_72ca92649e7d"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many ODD numbers are in this list?\n\n13,  18,  22,  11,  2,  20,  24",
+      "options": [
+        "5",
+        "3",
+        "1",
+        "2"
+      ],
+      "correct_index": 3,
+      "explanation": "The odd numbers are [13, 11], so there are 2.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_2e669aed68ac"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n25  23  21  19  ___",
+      "options": [
+        "18",
+        "15",
+        "19",
+        "17"
+      ],
+      "correct_index": 3,
+      "explanation": "Each number decreases by 2, so the missing value is 17.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_197b267f41c3"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Hannah buys a coffee mug for ₹15 and pays with ₹50.\nHow much change should Hannah get back?",
+      "options": [
+        "₹35",
+        "₹45",
+        "₹40",
+        "₹30"
+      ],
+      "correct_index": 0,
+      "explanation": "₹50 − ₹15 = ₹35.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_e0ab22802500"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nSquare (🟥)  +  Diamond (🔷)  =  ?",
+      "options": [
+        "5",
+        "4",
+        "7",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "A Square has 4 sides and a Diamond has 4 sides: 4 + 4 = 8.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_9b1d7240372e"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n60  54  48  42  ___",
+      "options": [
+        "42",
+        "37",
+        "30",
+        "36"
+      ],
+      "correct_index": 3,
+      "explanation": "Each number decreases by 6, so the missing value is 36.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_f4a1bcd23e43"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nHexagon (⬡)  +  Pentagon (⬟)  =  ?",
+      "options": [
+        "7",
+        "15",
+        "11",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "A Hexagon has 6 sides and a Pentagon has 5 sides: 6 + 5 = 11.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_3218173a2a86"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Addition Word Problem",
+      "question": "Rohan has 19 stickers and collects 37 more blanket stamps.\nHow many items does Rohan have in total?",
+      "options": [
+        "66",
+        "56",
+        "46",
+        "18"
+      ],
+      "correct_index": 1,
+      "explanation": "19 + 37 = 56.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_5ac7e7db8ecc"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Days in a Month",
+      "question": "How many days are there in the month of January?",
+      "options": [
+        "29",
+        "30",
+        "28",
+        "31"
+      ],
+      "correct_index": 3,
+      "explanation": "January always has 31 days.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ea_5ea8819213e7"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABBC Sequence",
+      "question": "What comes next in the pattern?\n\n☁️  🌵  🌵  ☀️  ☁️  🌵  🌵  ___",
+      "options": [
+        "🌙",
+        "☀️",
+        "🌵",
+        "☁️"
+      ],
+      "correct_index": 1,
+      "explanation": "Repeating block is (☁️, 🌵, 🌵, ☀️), so ☀️ comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_665bf3003aac"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Wednesday, what day of the week will it be 10 days later?",
+      "options": [
+        "Wednesday",
+        "Tuesday",
+        "Friday",
+        "Saturday"
+      ],
+      "correct_index": 3,
+      "explanation": "10 mod 7 = 3 day(s) after Wednesday, which is Saturday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_3f88ec480b65"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Equal Sharing",
+      "question": "Simran shares 80 coffee bag items equally among 8 friends.\nHow many does each friend get?",
+      "options": [
+        "72",
+        "11",
+        "9",
+        "10"
+      ],
+      "correct_index": 3,
+      "explanation": "80 ÷ 8 = 10 each.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_df0da642fe4f"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Equal Groups",
+      "question": "🍍 There are 9 boxes with 9 items in each box.\nHow many items are there altogether?",
+      "options": [
+        "81",
+        "72",
+        "18",
+        "90"
+      ],
+      "correct_index": 0,
+      "explanation": "9 × 9 = 81 items.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_280e95242f42"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Equal Sharing",
+      "question": "Manish shares 10 thermos items equally among 5 friends.\nHow many does each friend get?",
+      "options": [
+        "5",
+        "2",
+        "1",
+        "3"
+      ],
+      "correct_index": 1,
+      "explanation": "10 ÷ 5 = 2 each.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_a4e4a49bd8b0"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🎁   🎈   🎉\n🎈   🧸   🧸\n🎈   🎈   🎁",
+      "options": [
+        "🎈",
+        "🧸",
+        "🎉",
+        "🎁"
+      ],
+      "correct_index": 0,
+      "explanation": "🎈 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_29cd45558b99"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Place Value (IMO)",
+      "question": "What is the place value of the digit 9 in the number 983?",
+      "options": [
+        "90",
+        "1260",
+        "9",
+        "900"
+      ],
+      "correct_index": 3,
+      "explanation": "In 983, 9 is in the hundreds place, so its value is 900.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_0b15c5d34b58"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Pairs",
+      "question": "Complete the alphabet pattern:\n\nNO,  PQ,  RS,  ___",
+      "options": [
+        "TU",
+        "UV",
+        "ST",
+        "RT"
+      ],
+      "correct_index": 0,
+      "explanation": "Consecutive pairs move forward in order: NO,  PQ,  RS, TU.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_6251eb2f1c24"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 8:45.\nWhat time is it 5 hour(s) after?",
+      "options": [
+        "12:45",
+        "11:45",
+        "2:45",
+        "1:45"
+      ],
+      "correct_index": 3,
+      "explanation": "Moving 5 hour(s) forward from 8:45 gives 1:45 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_698fb6c42fbb"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n3  6  9  12  ___",
+      "options": [
+        "16",
+        "12",
+        "15",
+        "18"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number increases by 3, so the missing value is 15.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_8250202c7d08"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n45  42  39  ___  33",
+      "options": [
+        "37",
+        "33",
+        "36",
+        "39"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number decreases by 3, so the missing value is 36.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_42943878bc5b"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Freya buys a toaster for €13 and pays with €30.\nHow much change should Freya get back?",
+      "options": [
+        "€27",
+        "€12",
+        "€22",
+        "€17"
+      ],
+      "correct_index": 3,
+      "explanation": "€30 − €13 = €17.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_e06aa7532abd"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n60  55  50  45  ___",
+      "options": [
+        "40",
+        "45",
+        "35",
+        "41"
+      ],
+      "correct_index": 0,
+      "explanation": "Each number decreases by 5, so the missing value is 40.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_b351557041bc"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Wednesday, what day of the week will it be 2 days later?",
+      "options": [
+        "Thursday",
+        "Sunday",
+        "Saturday",
+        "Friday"
+      ],
+      "correct_index": 3,
+      "explanation": "2 mod 7 = 2 day(s) after Wednesday, which is Friday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_e7d79c6f9ee2"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many EVEN numbers are in this list?\n\n33,  6,  9,  32,  24,  29,  2",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "4"
+      ],
+      "correct_index": 3,
+      "explanation": "The even numbers are [6, 32, 24, 2], so there are 4.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_22ca941b6c64"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Neha buys a jacket for €15 and pays with €50.\nHow much change should Neha get back?",
+      "options": [
+        "€40",
+        "€35",
+        "€30",
+        "€45"
+      ],
+      "correct_index": 1,
+      "explanation": "€50 − €15 = €35.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_a1a51daa937e"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🍎   🍒   🍍\n🍍   🍒   🍇\n🍍   🍍   🍇",
+      "options": [
+        "🍎",
+        "🍍",
+        "🍇",
+        "🍒"
+      ],
+      "correct_index": 1,
+      "explanation": "🍍 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_e1ec8acf1cc4"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many ODD numbers are in this list?\n\n5,  27,  11,  33,  2,  21,  18",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "2"
+      ],
+      "correct_index": 0,
+      "explanation": "The odd numbers are [5, 27, 11, 33, 21], so there are 5.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_d666c04970d2"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nO,  Q,  S,  U,  ___",
+      "options": [
+        "U",
+        "V",
+        "X",
+        "W"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter jumps forward by 2 position(s) in the alphabet, so W comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_597359061ae8"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🚕   🚓   🚓\n🚲   🚲   🚲\n🚕   🚀   🚲",
+      "options": [
+        "🚕",
+        "🚲",
+        "🚀",
+        "🚓"
+      ],
+      "correct_index": 1,
+      "explanation": "🚲 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_620d41f20129"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nR,  S,  T,  U,  ___",
+      "options": [
+        "W",
+        "V",
+        "T",
+        "U"
+      ],
+      "correct_index": 1,
+      "explanation": "Each letter jumps forward by 1 position(s) in the alphabet, so V comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_4f1ed0f32bdc"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🏸   🏀   🏀\n🏀   🎾   🏓\n🏓   🏀   🏸",
+      "options": [
+        "🏸",
+        "🏓",
+        "🏀",
+        "🎾"
+      ],
+      "correct_index": 2,
+      "explanation": "🏀 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_65deb808146f"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the LEAST?\n\n🦈   🐚   🦞\n🦈   🦞   🦞\n🐟   🦞   🐚",
+      "options": [
+        "🦞",
+        "🐚",
+        "🐟",
+        "🦈"
+      ],
+      "correct_index": 2,
+      "explanation": "🐟 appears 1 time(s), which is the least in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_d08964b9af6d"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Friday, what day of the week will it be 11 days later?",
+      "options": [
+        "Monday",
+        "Wednesday",
+        "Tuesday",
+        "Friday"
+      ],
+      "correct_index": 2,
+      "explanation": "11 mod 7 = 4 day(s) after Friday, which is Tuesday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_40db625e285f"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Friday, what day of the week will it be 4 days later?",
+      "options": [
+        "Tuesday",
+        "Thursday",
+        "Monday",
+        "Sunday"
+      ],
+      "correct_index": 0,
+      "explanation": "4 mod 7 = 4 day(s) after Friday, which is Tuesday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_5d8cc9dabf50"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n24  30  ___  42  48",
+      "options": [
+        "36",
+        "37",
+        "30",
+        "42"
+      ],
+      "correct_index": 0,
+      "explanation": "Each number increases by 6, so the missing value is 36.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_61862e991e59"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n8  14  ___  26  32",
+      "options": [
+        "26",
+        "14",
+        "20",
+        "21"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number increases by 6, so the missing value is 20.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_bc3768176cb4"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Analogies",
+      "question": "Car is to Garage\nas\nPlane is to ___ ?",
+      "options": [
+        "Depot",
+        "Hangar",
+        "Dock",
+        "Barn"
+      ],
+      "correct_index": 1,
+      "explanation": "A car is parked in a garage; a plane is stored in a hangar.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_8d63abd2c3cb"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many EVEN numbers are in this list?\n\n32,  16,  5,  27,  21,  26,  24",
+      "options": [
+        "4",
+        "5",
+        "0",
+        "3"
+      ],
+      "correct_index": 0,
+      "explanation": "The even numbers are [32, 16, 26, 24], so there are 4.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_52fe41195539"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nL,  O,  R,  U,  ___",
+      "options": [
+        "V",
+        "X",
+        "W",
+        "Y"
+      ],
+      "correct_index": 1,
+      "explanation": "Each letter jumps forward by 3 position(s) in the alphabet, so X comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_223a8ec7bf4f"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABBC Sequence",
+      "question": "What comes next in the pattern?\n\n🍒  🥝  🥝  🍌  🍒  🥝  🥝  ___",
+      "options": [
+        "🍊",
+        "🍒",
+        "🍌",
+        "🥝"
+      ],
+      "correct_index": 2,
+      "explanation": "Repeating block is (🍒, 🥝, 🥝, 🍌), so 🍌 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_7a2309f19ed3"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Sneha buys a coffee mug for ₹25 and pays with ₹50.\nHow much change should Sneha get back?",
+      "options": [
+        "₹35",
+        "₹25",
+        "₹20",
+        "₹30"
+      ],
+      "correct_index": 1,
+      "explanation": "₹50 − ₹25 = ₹25.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_e2c66c75430c"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nDiamond (🔷)  +  Square (🟥)  =  ?",
+      "options": [
+        "8",
+        "7",
+        "11",
+        "9"
+      ],
+      "correct_index": 0,
+      "explanation": "A Diamond has 4 sides and a Square has 4 sides: 4 + 4 = 8.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_9c46bd3fc5ab"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nF,  H,  J,  L,  ___",
+      "options": [
+        "M",
+        "O",
+        "L",
+        "N"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter jumps forward by 2 position(s) in the alphabet, so N comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_3fb963dfb33d"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🌍   🌌   🌌\n🪐   🌕   🌕\n🌕   🪐   🌕",
+      "options": [
+        "🌍",
+        "🌕",
+        "🌌",
+        "🪐"
+      ],
+      "correct_index": 1,
+      "explanation": "🌕 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_8df1876ec56d"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many EVEN numbers are in this list?\n\n31,  38,  3,  12,  18,  6,  25",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "4"
+      ],
+      "correct_index": 3,
+      "explanation": "The even numbers are [38, 12, 18, 6], so there are 4.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_60cb5ecb3b4b"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Addition Word Problem",
+      "question": "Rohan has 43 stickers and collects 29 more jacket stamps.\nHow many items does Rohan have in total?",
+      "options": [
+        "14",
+        "82",
+        "72",
+        "62"
+      ],
+      "correct_index": 2,
+      "explanation": "43 + 29 = 72.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_30a0985faab0"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Aanya buys a helmet for ₹17 and pays with ₹40.\nHow much change should Aanya get back?",
+      "options": [
+        "₹33",
+        "₹23",
+        "₹28",
+        "₹18"
+      ],
+      "correct_index": 1,
+      "explanation": "₹40 − ₹17 = ₹23.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_0b5dc37a06eb"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 4:45.\nWhat time is it 5 hour(s) before?",
+      "options": [
+        "11:30",
+        "11:45",
+        "11:00",
+        "1:45"
+      ],
+      "correct_index": 1,
+      "explanation": "Moving 5 hour(s) backward from 4:45 gives 11:45 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_9f22c994a42b"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nPentagon (⬟)  +  Hexagon (⬡)  =  ?",
+      "options": [
+        "11",
+        "15",
+        "8",
+        "14"
+      ],
+      "correct_index": 0,
+      "explanation": "A Pentagon has 5 sides and a Hexagon has 6 sides: 5 + 6 = 11.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_324488ee2cc8"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many EVEN numbers are in this list?\n\n14,  39,  29,  11,  19,  4,  25",
+      "options": [
+        "5",
+        "1",
+        "2",
+        "3"
+      ],
+      "correct_index": 2,
+      "explanation": "The even numbers are [14, 4], so there are 2.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_baa626ab5752"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the LEAST?\n\n🐸   🐸   🐰\n🐸   🐻   🐸\n🐻   🐰   🐭",
+      "options": [
+        "🐰",
+        "🐸",
+        "🐭",
+        "🐻"
+      ],
+      "correct_index": 2,
+      "explanation": "🐭 appears 1 time(s), which is the least in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_d4acf0b83a3f"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Addition Word Problem",
+      "question": "Layla has 30 stickers and collects 41 more headphones stamps.\nHow many items does Layla have in total?",
+      "options": [
+        "81",
+        "11",
+        "61",
+        "71"
+      ],
+      "correct_index": 3,
+      "explanation": "30 + 41 = 71.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_5ef197f0f59d"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nQ,  R,  S,  T,  ___",
+      "options": [
+        "S",
+        "V",
+        "T",
+        "U"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter jumps forward by 1 position(s) in the alphabet, so U comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_eed85f3ae719"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Nandini buys a coffee bag for $21 and pays with $40.\nHow much change should Nandini get back?",
+      "options": [
+        "$24",
+        "$14",
+        "$19",
+        "$29"
+      ],
+      "correct_index": 2,
+      "explanation": "$40 − $21 = $19.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_d396d2d17408"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Thursday, what day of the week will it be 3 days later?",
+      "options": [
+        "Wednesday",
+        "Saturday",
+        "Friday",
+        "Sunday"
+      ],
+      "correct_index": 3,
+      "explanation": "3 mod 7 = 3 day(s) after Thursday, which is Sunday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_1a84ef31bf39"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n18  23  ___  33  38",
+      "options": [
+        "23",
+        "33",
+        "29",
+        "28"
+      ],
+      "correct_index": 3,
+      "explanation": "Each number increases by 5, so the missing value is 28.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_62178533270e"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Pairs",
+      "question": "Complete the alphabet pattern:\n\nIJ,  KL,  MN,  ___",
+      "options": [
+        "MO",
+        "PQ",
+        "NO",
+        "OP"
+      ],
+      "correct_index": 3,
+      "explanation": "Consecutive pairs move forward in order: IJ,  KL,  MN, OP.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_bcc45783b1e6"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Sunday, what day of the week will it be 10 days later?",
+      "options": [
+        "Friday",
+        "Thursday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "correct_index": 2,
+      "explanation": "10 mod 7 = 3 day(s) after Sunday, which is Wednesday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_e4c6d1e69762"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n⬛   🔺   🟢   🌕",
+      "options": [
+        "🌕",
+        "🔺",
+        "🟢",
+        "⬛"
+      ],
+      "correct_index": 0,
+      "explanation": "The other three are shapes, while 🌕 is from space items.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_e1dcf2217d10"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Aditya buys a jacket for €25 and pays with €50.\nHow much change should Aditya get back?",
+      "options": [
+        "€25",
+        "€30",
+        "€35",
+        "€20"
+      ],
+      "correct_index": 0,
+      "explanation": "€50 − €25 = €25.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_4450c8a9c226"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Analogies",
+      "question": "Scissors is to Cut\nas\nNeedle is to ___ ?",
+      "options": [
+        "Paint",
+        "Measure",
+        "Sew",
+        "Write"
+      ],
+      "correct_index": 2,
+      "explanation": "Scissors are used to cut; a needle is used to sew.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_253d3ab7a163"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nSquare (🟥)  +  Hexagon (⬡)  =  ?",
+      "options": [
+        "13",
+        "11",
+        "10",
+        "15"
+      ],
+      "correct_index": 2,
+      "explanation": "A Square has 4 sides and a Hexagon has 6 sides: 4 + 6 = 10.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_bc614068a096"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🐠   🐠   🐬\n🐠   🐙   🐬\n🐠   🐟   🐟",
+      "options": [
+        "🐬",
+        "🐟",
+        "🐙",
+        "🐠"
+      ],
+      "correct_index": 3,
+      "explanation": "🐠 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_5b936ef0194f"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Addition Word Problem",
+      "question": "Nandini has 39 stickers and collects 27 more kettle stamps.\nHow many items does Nandini have in total?",
+      "options": [
+        "56",
+        "76",
+        "12",
+        "66"
+      ],
+      "correct_index": 3,
+      "explanation": "39 + 27 = 66.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_fb4aabd87674"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Days in a Month",
+      "question": "How many days are there in the month of July?",
+      "options": [
+        "29",
+        "28",
+        "30",
+        "31"
+      ],
+      "correct_index": 3,
+      "explanation": "July always has 31 days.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ea_e7f2f292cfa9"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the LEAST?\n\n🌮   🍦   🍪\n🍪   🎂   🌮\n🍪   🍪   🎂",
+      "options": [
+        "🎂",
+        "🍦",
+        "🍪",
+        "🌮"
+      ],
+      "correct_index": 1,
+      "explanation": "🍦 appears 1 time(s), which is the least in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_0786338e2ffc"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n19  23  ___  31  35",
+      "options": [
+        "23",
+        "27",
+        "28",
+        "31"
+      ],
+      "correct_index": 1,
+      "explanation": "Each number increases by 4, so the missing value is 27.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_9c87ee023107"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🦈   🦈   🐬\n🐬   🐬   🐙\n🐬   🦀   🐙",
+      "options": [
+        "🐬",
+        "🐙",
+        "🦀",
+        "🦈"
+      ],
+      "correct_index": 0,
+      "explanation": "🐬 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_50becc6b820d"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Equal Sharing",
+      "question": "Min-Jun shares 42 yoga mat items equally among 6 friends.\nHow many does each friend get?",
+      "options": [
+        "36",
+        "8",
+        "7",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "42 ÷ 6 = 7 each.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_c6f21d432140"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n81  71  ___  51  41",
+      "options": [
+        "61",
+        "71",
+        "51",
+        "62"
+      ],
+      "correct_index": 0,
+      "explanation": "Each number decreases by 10, so the missing value is 61.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_671a6cf9aa40"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 12:30.\nWhat time is it 1 hour(s) and 30 minutes after?",
+      "options": [
+        "11:00",
+        "2:00",
+        "3:00",
+        "2:15"
+      ],
+      "correct_index": 1,
+      "explanation": "Moving 1 hour(s) and 30 minutes forward from 12:30 gives 2:00 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_45d9c480fd2a"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 34 marbles. Omar takes out 13 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "21",
+        "11",
+        "23",
+        "31"
+      ],
+      "correct_index": 0,
+      "explanation": "34 − 13 = 21 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_03c2c25a6532"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Analogies",
+      "question": "Eye is to See\nas\nEar is to ___ ?",
+      "options": [
+        "Taste",
+        "Touch",
+        "Smell",
+        "Hear"
+      ],
+      "correct_index": 3,
+      "explanation": "Eyes are for seeing; ears are for hearing.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_f560f6ec05cc"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nG,  H,  I,  J,  ___",
+      "options": [
+        "J",
+        "L",
+        "I",
+        "K"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter jumps forward by 1 position(s) in the alphabet, so K comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_24a769374008"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n17  19  21  ___  25",
+      "options": [
+        "21",
+        "24",
+        "23",
+        "25"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number increases by 2, so the missing value is 23.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_f898e21ac1ed"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Equal Groups",
+      "question": "🏉 There are 7 boxes with 8 items in each box.\nHow many items are there altogether?",
+      "options": [
+        "49",
+        "56",
+        "15",
+        "64"
+      ],
+      "correct_index": 1,
+      "explanation": "7 × 8 = 56 items.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_ba5a249157c9"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 39 marbles. Liam takes out 30 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "9",
+        "19",
+        "11",
+        "0"
+      ],
+      "correct_index": 0,
+      "explanation": "39 − 30 = 9 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_cf58e886a48a"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🌸  🌸  🍄  🌧️  🌸  🌸  🍄  ___",
+      "options": [
+        "🌸",
+        "❄️",
+        "🍄",
+        "🌧️"
+      ],
+      "correct_index": 3,
+      "explanation": "Repeating block is (🌸, 🌸, 🍄, 🌧️), so 🌧️ comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_5889881e0751"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Friday, what day of the week will it be 10 days later?",
+      "options": [
+        "Thursday",
+        "Sunday",
+        "Tuesday",
+        "Monday"
+      ],
+      "correct_index": 3,
+      "explanation": "10 mod 7 = 3 day(s) after Friday, which is Monday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_df46f9b8b460"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🍔   🧑‍🚀   🌭   🥪",
+      "options": [
+        "🥪",
+        "🍔",
+        "🧑‍🚀",
+        "🌭"
+      ],
+      "correct_index": 2,
+      "explanation": "The other three are foods, while 🧑‍🚀 is from space items.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_74b60c396aa8"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nDiamond (🔷)  +  Circle (🟢)  =  ?",
+      "options": [
+        "4",
+        "10",
+        "9",
+        "7"
+      ],
+      "correct_index": 0,
+      "explanation": "A Diamond has 4 sides and a Circle has 0 sides: 4 + 0 = 4.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_f44a521ec1d9"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Forming Numbers",
+      "question": "Using the digits 3, 8, 5 once each, what is the LARGEST 3-digit number?",
+      "options": [
+        "835",
+        "358",
+        "385",
+        "853"
+      ],
+      "correct_index": 3,
+      "explanation": "Arrange the digits descending ([8, 5, 3]) to form 853.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_4aaa7643d13e"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nHexagon (⬡)  +  Triangle (🔺)  =  ?",
+      "options": [
+        "13",
+        "14",
+        "8",
+        "9"
+      ],
+      "correct_index": 3,
+      "explanation": "A Hexagon has 6 sides and a Triangle has 3 sides: 6 + 3 = 9.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_f22f2221112c"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n23  33  43  ___  63",
+      "options": [
+        "43",
+        "54",
+        "53",
+        "63"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number increases by 10, so the missing value is 53.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_f5ca0b67f024"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n22  25  28  ___  34",
+      "options": [
+        "34",
+        "31",
+        "32",
+        "28"
+      ],
+      "correct_index": 1,
+      "explanation": "Each number increases by 3, so the missing value is 31.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_cf8db5ce9734"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Tuesday, what day of the week will it be 3 days later?",
+      "options": [
+        "Sunday",
+        "Tuesday",
+        "Saturday",
+        "Friday"
+      ],
+      "correct_index": 3,
+      "explanation": "3 mod 7 = 3 day(s) after Tuesday, which is Friday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_f8fd0362154c"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many ODD numbers are in this list?\n\n11,  14,  10,  15,  27,  24,  2",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "The odd numbers are [11, 15, 27], so there are 3.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_97991c6ecc98"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Monday, what day of the week will it be 7 days later?",
+      "options": [
+        "Wednesday",
+        "Saturday",
+        "Thursday",
+        "Monday"
+      ],
+      "correct_index": 3,
+      "explanation": "7 mod 7 = 0 day(s) after Monday, which is Monday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_54befabd9973"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Thursday, what day of the week will it be 12 days later?",
+      "options": [
+        "Sunday",
+        "Saturday",
+        "Tuesday",
+        "Friday"
+      ],
+      "correct_index": 2,
+      "explanation": "12 mod 7 = 5 day(s) after Thursday, which is Tuesday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_d6e92aa9a3af"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Wednesday, what day of the week will it be 7 days later?",
+      "options": [
+        "Monday",
+        "Wednesday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "correct_index": 1,
+      "explanation": "7 mod 7 = 0 day(s) after Wednesday, which is Wednesday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_820fc0f90c9b"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🟥   ⬛   ⬛\n🟥   🔶   ⬛\n🔶   ⬛   🔷",
+      "options": [
+        "🔶",
+        "🟥",
+        "⬛",
+        "🔷"
+      ],
+      "correct_index": 2,
+      "explanation": "⬛ appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_c21bf1624dd6"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many ODD numbers are in this list?\n\n38,  27,  36,  20,  34,  2,  4",
+      "options": [
+        "2",
+        "0",
+        "6",
+        "1"
+      ],
+      "correct_index": 3,
+      "explanation": "The odd numbers are [27], so there are 1.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_e645ee930f29"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Equal Groups",
+      "question": "🍕 There are 7 boxes with 5 items in each box.\nHow many items are there altogether?",
+      "options": [
+        "28",
+        "40",
+        "35",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "7 × 5 = 35 items.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_1efcc8b2f93b"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Noah buys a tennis racket for €13 and pays with €40.\nHow much change should Noah get back?",
+      "options": [
+        "€27",
+        "€32",
+        "€22",
+        "€37"
+      ],
+      "correct_index": 0,
+      "explanation": "€40 − €13 = €27.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_7c057a1ffbd8"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🏓   ⚽   🚒   🏀",
+      "options": [
+        "⚽",
+        "🏓",
+        "🚒",
+        "🏀"
+      ],
+      "correct_index": 2,
+      "explanation": "The other three are sports items, while 🚒 is from vehicles.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_09167cc21922"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Karan buys a gift hamper for €17 and pays with €40.\nHow much change should Karan get back?",
+      "options": [
+        "€28",
+        "€23",
+        "€18",
+        "€33"
+      ],
+      "correct_index": 1,
+      "explanation": "€40 − €17 = €23.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_4b2b26877c7d"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 10:45.\nWhat time is it 3 hour(s) and 30 minutes after?",
+      "options": [
+        "2:15",
+        "2:00",
+        "1:15",
+        "1:45"
+      ],
+      "correct_index": 0,
+      "explanation": "Moving 3 hour(s) and 30 minutes forward from 10:45 gives 2:15 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_0125dc0294e6"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n16  14  12  ___  8",
+      "options": [
+        "8",
+        "12",
+        "10",
+        "11"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number decreases by 2, so the missing value is 10.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_ce7492dd7fdc"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Analogies",
+      "question": "Dog is to Kennel\nas\nHorse is to ___ ?",
+      "options": [
+        "Den",
+        "Pond",
+        "Coop",
+        "Stable"
+      ],
+      "correct_index": 3,
+      "explanation": "A dog stays in a kennel; a horse stays in a stable.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_0de578da6941"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nDiamond (🔷)  +  Triangle (🔺)  =  ?",
+      "options": [
+        "12",
+        "6",
+        "4",
+        "7"
+      ],
+      "correct_index": 3,
+      "explanation": "A Diamond has 4 sides and a Triangle has 3 sides: 4 + 3 = 7.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_bc5f99554648"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nHexagon (⬡)  +  Circle (🟢)  =  ?",
+      "options": [
+        "9",
+        "10",
+        "6",
+        "7"
+      ],
+      "correct_index": 2,
+      "explanation": "A Hexagon has 6 sides and a Circle has 0 sides: 6 + 0 = 6.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_f1efd36a71c5"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Equal Sharing",
+      "question": "Riya shares 40 water bottle items equally among 5 friends.\nHow many does each friend get?",
+      "options": [
+        "9",
+        "7",
+        "35",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "40 ÷ 5 = 8 each.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_f384ce68cc4f"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABAC Sequence",
+      "question": "What comes next in the pattern?\n\n🪁  📷  🪁  🎈  🪁  📷  🪁  ___",
+      "options": [
+        "📷",
+        "🪁",
+        "🎈",
+        "📚"
+      ],
+      "correct_index": 2,
+      "explanation": "Every odd spot is 🪁; the even spots alternate 📷 and 🎈.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_b87cf6da6010"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nHexagon (⬡)  +  Diamond (🔷)  =  ?",
+      "options": [
+        "10",
+        "8",
+        "14",
+        "11"
+      ],
+      "correct_index": 0,
+      "explanation": "A Hexagon has 6 sides and a Diamond has 4 sides: 6 + 4 = 10.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_e5970ed4ad7d"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🌕   🌕   🌌\n🌌   🌌   🛰️\n🌌   🛰️   ☄️",
+      "options": [
+        "🌌",
+        "🌕",
+        "☄️",
+        "🛰️"
+      ],
+      "correct_index": 0,
+      "explanation": "🌌 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_2fa289ce8246"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n☀️   ☀️   🌧️\n❄️   ☀️   🌧️\n☀️   🌙   ❄️",
+      "options": [
+        "🌙",
+        "🌧️",
+        "☀️",
+        "❄️"
+      ],
+      "correct_index": 2,
+      "explanation": "☀️ appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_55c4dc9e7b2a"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nSquare (🟥)  +  Triangle (🔺)  =  ?",
+      "options": [
+        "10",
+        "7",
+        "4",
+        "12"
+      ],
+      "correct_index": 1,
+      "explanation": "A Square has 4 sides and a Triangle has 3 sides: 4 + 3 = 7.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_a6594f438859"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nCircle (🟢)  +  Hexagon (⬡)  =  ?",
+      "options": [
+        "2",
+        "7",
+        "6",
+        "10"
+      ],
+      "correct_index": 2,
+      "explanation": "A Circle has 0 sides and a Hexagon has 6 sides: 0 + 6 = 6.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_07e00c45eeef"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n29  27  ___  23  21",
+      "options": [
+        "25",
+        "27",
+        "26",
+        "23"
+      ],
+      "correct_index": 0,
+      "explanation": "Each number decreases by 2, so the missing value is 25.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_2be57283c192"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nTriangle (🔺)  +  Circle (🟢)  =  ?",
+      "options": [
+        "8",
+        "4",
+        "2",
+        "3"
+      ],
+      "correct_index": 3,
+      "explanation": "A Triangle has 3 sides and a Circle has 0 sides: 3 + 0 = 3.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_15472b9a49a7"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the LEAST?\n\n🐻   🐭   🐭\n🦊   🐻   🐼\n🐭   🐭   🦊",
+      "options": [
+        "🐼",
+        "🦊",
+        "🐻",
+        "🐭"
+      ],
+      "correct_index": 0,
+      "explanation": "🐼 appears 1 time(s), which is the least in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_e3de1110f7d1"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 9:15.\nWhat time is it 5 hour(s) before?",
+      "options": [
+        "3:15",
+        "6:15",
+        "4:15",
+        "4:00"
+      ],
+      "correct_index": 2,
+      "explanation": "Moving 5 hour(s) backward from 9:15 gives 4:15 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_a3462471b304"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nA,  B,  C,  D,  ___",
+      "options": [
+        "E",
+        "F",
+        "D",
+        "C"
+      ],
+      "correct_index": 0,
+      "explanation": "Each letter jumps forward by 1 position(s) in the alphabet, so E comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_3e067909100a"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 95 marbles. Riya takes out 27 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "78",
+        "68",
+        "58",
+        "70"
+      ],
+      "correct_index": 1,
+      "explanation": "95 − 27 = 68 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_a4f745add0ca"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Days in a Month",
+      "question": "How many days are there in the month of May?",
+      "options": [
+        "28",
+        "31",
+        "29",
+        "30"
+      ],
+      "correct_index": 1,
+      "explanation": "May always has 31 days.",
+      "estimated_seconds": 12,
+      "source": "evergreen",
+      "uid": "ea_56a9430f397a"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Addition Word Problem",
+      "question": "Liam has 45 stickers and collects 32 more sunglasses stamps.\nHow many items does Liam have in total?",
+      "options": [
+        "13",
+        "77",
+        "87",
+        "67"
+      ],
+      "correct_index": 1,
+      "explanation": "45 + 32 = 77.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_82106efbcf9e"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🐹   🐹   🐹\n🐶   🐶   🐼\n🐹   🐭   🐼",
+      "options": [
+        "🐭",
+        "🐼",
+        "🐶",
+        "🐹"
+      ],
+      "correct_index": 3,
+      "explanation": "🐹 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_dad3a885b6fa"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABAC Sequence",
+      "question": "What comes next in the pattern?\n\n🐷  🐹  🐷  🦊  🐷  🐹  🐷  ___",
+      "options": [
+        "🦊",
+        "🐷",
+        "🐭",
+        "🐹"
+      ],
+      "correct_index": 0,
+      "explanation": "Every odd spot is 🐷; the even spots alternate 🐹 and 🦊.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_d5ad34da5737"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Thursday, what day of the week will it be 4 days later?",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Thursday",
+        "Monday"
+      ],
+      "correct_index": 3,
+      "explanation": "4 mod 7 = 4 day(s) after Thursday, which is Monday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_510e1ebf808f"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many EVEN numbers are in this list?\n\n7,  21,  33,  37,  8,  34,  19",
+      "options": [
+        "3",
+        "5",
+        "1",
+        "2"
+      ],
+      "correct_index": 3,
+      "explanation": "The even numbers are [8, 34], so there are 2.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_a83eff432f18"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABC Sequence",
+      "question": "What comes next in the pattern?\n\n🟥  🟣  ⬜  🟥  🟣  ___",
+      "options": [
+        "🟥",
+        "⬜",
+        "🟣",
+        "🔵"
+      ],
+      "correct_index": 1,
+      "explanation": "Repeating block is (🟥, 🟣, ⬜), so ⬜ comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_41973d72a246"
+    },
+    {
+      "topic": "Visual Logic",
+      "subtopic": "Frequency Grid",
+      "question": "Which symbol appears the MOST?\n\n🟥   🔵   ⬜\n🔵   🔶   🔵\n🟥   🔶   🔵",
+      "options": [
+        "🟥",
+        "⬜",
+        "🔵",
+        "🔶"
+      ],
+      "correct_index": 2,
+      "explanation": "🔵 appears 4 time(s), which is the most in the 3×3 grid.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_8d3a235ec897"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Friday, what day of the week will it be 8 days later?",
+      "options": [
+        "Monday",
+        "Saturday",
+        "Friday",
+        "Wednesday"
+      ],
+      "correct_index": 1,
+      "explanation": "8 mod 7 = 1 day(s) after Friday, which is Saturday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_3552dabc734b"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 4:00.\nWhat time is it 3 hour(s) and 30 minutes before?",
+      "options": [
+        "1:15",
+        "9:30",
+        "1:30",
+        "12:30"
+      ],
+      "correct_index": 3,
+      "explanation": "Moving 3 hour(s) and 30 minutes backward from 4:00 gives 12:30 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_3d629ab15655"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 11:30.\nWhat time is it 2 hour(s) and 30 minutes after?",
+      "options": [
+        "2:15",
+        "3:00",
+        "1:00",
+        "2:00"
+      ],
+      "correct_index": 3,
+      "explanation": "Moving 2 hour(s) and 30 minutes forward from 11:30 gives 2:00 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_2c24e97d2941"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nHexagon (⬡)  +  Square (🟥)  =  ?",
+      "options": [
+        "9",
+        "6",
+        "8",
+        "10"
+      ],
+      "correct_index": 3,
+      "explanation": "A Hexagon has 6 sides and a Square has 4 sides: 6 + 4 = 10.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_1c629eb7324a"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🍌   🍉   🪐   🍓",
+      "options": [
+        "🍓",
+        "🍌",
+        "🍉",
+        "🪐"
+      ],
+      "correct_index": 3,
+      "explanation": "The other three are fruits, while 🪐 is from space items.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_0089e057166e"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Forming Numbers",
+      "question": "Using the digits 8, 2, 1 once each, what is the SMALLEST 3-digit number?",
+      "options": [
+        "108",
+        "812",
+        "128",
+        "821"
+      ],
+      "correct_index": 2,
+      "explanation": "Arrange the digits ascending ([1, 2, 8]) to form 128.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_be188bd6442f"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nPentagon (⬟)  +  Diamond (🔷)  =  ?",
+      "options": [
+        "9",
+        "13",
+        "5",
+        "12"
+      ],
+      "correct_index": 0,
+      "explanation": "A Pentagon has 5 sides and a Diamond has 4 sides: 5 + 4 = 9.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_c9c914c2fc38"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many EVEN numbers are in this list?\n\n7,  35,  31,  32,  11,  12,  36",
+      "options": [
+        "0",
+        "4",
+        "2",
+        "3"
+      ],
+      "correct_index": 3,
+      "explanation": "The even numbers are [32, 12, 36], so there are 3.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_bc1a71cbe268"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABC Sequence",
+      "question": "What comes next in the pattern?\n\n📷  🎉  🪁  📷  🎉  ___",
+      "options": [
+        "🎉",
+        "📷",
+        "⌚",
+        "🪁"
+      ],
+      "correct_index": 3,
+      "explanation": "Repeating block is (📷, 🎉, 🪁), so 🪁 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_7498b4ad2457"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 49 marbles. Amelia takes out 27 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "32",
+        "24",
+        "22",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "49 − 27 = 22 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_32cb265874d3"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many EVEN numbers are in this list?\n\n30,  22,  24,  3,  4,  39,  35",
+      "options": [
+        "4",
+        "7",
+        "3",
+        "5"
+      ],
+      "correct_index": 0,
+      "explanation": "The even numbers are [30, 22, 24, 4], so there are 4.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_5504ca597ce0"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Addition Word Problem",
+      "question": "Aarav has 48 stickers and collects 44 more cheese wheel stamps.\nHow many items does Aarav have in total?",
+      "options": [
+        "82",
+        "92",
+        "102",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "48 + 44 = 92.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_c3b50c9c4b92"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nPentagon (⬟)  +  Triangle (🔺)  =  ?",
+      "options": [
+        "5",
+        "12",
+        "13",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "A Pentagon has 5 sides and a Triangle has 3 sides: 5 + 3 = 8.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_dc6428ac55b6"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Amara buys a thermos for €15 and pays with €40.\nHow much change should Amara get back?",
+      "options": [
+        "€25",
+        "€35",
+        "€30",
+        "€20"
+      ],
+      "correct_index": 0,
+      "explanation": "€40 − €15 = €25.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_b0cd8ba27c66"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 11:15.\nWhat time is it 5 hour(s) and 30 minutes after?",
+      "options": [
+        "2:45",
+        "3:45",
+        "5:30",
+        "4:45"
+      ],
+      "correct_index": 3,
+      "explanation": "Moving 5 hour(s) and 30 minutes forward from 11:15 gives 4:45 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_5e8a82ec569d"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABC Sequence",
+      "question": "What comes next in the pattern?\n\n🦆  🦚  🦅  🦆  🦚  ___",
+      "options": [
+        "🦢",
+        "🦅",
+        "🦆",
+        "🦚"
+      ],
+      "correct_index": 1,
+      "explanation": "Repeating block is (🦆, 🦚, 🦅), so 🦅 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_af151361506d"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABC Sequence",
+      "question": "What comes next in the pattern?\n\n☁️  🌧️  🌙  ☁️  🌧️  ___",
+      "options": [
+        "🍄",
+        "🌙",
+        "🌧️",
+        "☁️"
+      ],
+      "correct_index": 1,
+      "explanation": "Repeating block is (☁️, 🌧️, 🌙), so 🌙 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_85f200f59474"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n⬜   🔶   🚒   ⬛",
+      "options": [
+        "⬜",
+        "🚒",
+        "⬛",
+        "🔶"
+      ],
+      "correct_index": 1,
+      "explanation": "The other three are shapes, while 🚒 is from vehicles.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_76244f7f3c44"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n13  23  33  ___  53",
+      "options": [
+        "33",
+        "44",
+        "53",
+        "43"
+      ],
+      "correct_index": 3,
+      "explanation": "Each number increases by 10, so the missing value is 43.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_2c5a5b4bfa53"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Pairs",
+      "question": "Complete the alphabet pattern:\n\nMN,  OP,  QR,  ___",
+      "options": [
+        "RS",
+        "QS",
+        "ST",
+        "TU"
+      ],
+      "correct_index": 2,
+      "explanation": "Consecutive pairs move forward in order: MN,  OP,  QR, ST.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_579a1b90ee2d"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABAC Sequence",
+      "question": "What comes next in the pattern?\n\n🦢  🐧  🦢  🦜  🦢  🐧  🦢  ___",
+      "options": [
+        "🦢",
+        "🐧",
+        "🦜",
+        "🦅"
+      ],
+      "correct_index": 2,
+      "explanation": "Every odd spot is 🦢; the even spots alternate 🐧 and 🦜.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_2a512a4234b3"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABC Sequence",
+      "question": "What comes next in the pattern?\n\n🏸  ⚽  🏉  🏸  ⚽  ___",
+      "options": [
+        "🏉",
+        "⚽",
+        "⚾",
+        "🏸"
+      ],
+      "correct_index": 0,
+      "explanation": "Repeating block is (🏸, ⚽, 🏉), so 🏉 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_750bb9fc93c2"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 8:15.\nWhat time is it 5 hour(s) after?",
+      "options": [
+        "1:15",
+        "10:15",
+        "1:45",
+        "11:15"
+      ],
+      "correct_index": 0,
+      "explanation": "Moving 5 hour(s) forward from 8:15 gives 1:15 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_1a2edd1449c0"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "ABBC Sequence",
+      "question": "What comes next in the pattern?\n\n🦈  🐟  🐟  🦞  🦈  🐟  🐟  ___",
+      "options": [
+        "🦞",
+        "🐟",
+        "🦈",
+        "🦀"
+      ],
+      "correct_index": 0,
+      "explanation": "Repeating block is (🦈, 🐟, 🐟, 🦞), so 🦞 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_99f12834a83a"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 10:00.\nWhat time is it 4 hour(s) after?",
+      "options": [
+        "11:00",
+        "12:00",
+        "1:45",
+        "2:00"
+      ],
+      "correct_index": 3,
+      "explanation": "Moving 4 hour(s) forward from 10:00 gives 2:00 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_7083dd981f3b"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nU,  V,  W,  X,  ___",
+      "options": [
+        "X",
+        "Z",
+        "W",
+        "Y"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter jumps forward by 1 position(s) in the alphabet, so Y comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_987df65ef54f"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 7:45.\nWhat time is it 4 hour(s) before?",
+      "options": [
+        "12:45",
+        "3:30",
+        "3:45",
+        "6:45"
+      ],
+      "correct_index": 2,
+      "explanation": "Moving 4 hour(s) backward from 7:45 gives 3:45 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_170c94ace14e"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🍦  🍦  🌭  🍪  🍦  🍦  🌭  ___",
+      "options": [
+        "🍿",
+        "🍦",
+        "🍪",
+        "🌭"
+      ],
+      "correct_index": 2,
+      "explanation": "Repeating block is (🍦, 🍦, 🌭, 🍪), so 🍪 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_bf0746eef46a"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🍒   🐞   🍓   🍎",
+      "options": [
+        "🍒",
+        "🍎",
+        "🍓",
+        "🐞"
+      ],
+      "correct_index": 3,
+      "explanation": "The other three are fruits, while 🐞 is from insects.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_0be443cb5a15"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n30  27  ___  21  18",
+      "options": [
+        "25",
+        "21",
+        "27",
+        "24"
+      ],
+      "correct_index": 3,
+      "explanation": "Each number decreases by 3, so the missing value is 24.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_f29aa4efbeb5"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Analogies",
+      "question": "Composer is to Symphony\nas\nArchitect is to ___ ?",
+      "options": [
+        "Invoice",
+        "Parcel",
+        "Blueprint",
+        "Ticket"
+      ],
+      "correct_index": 2,
+      "explanation": "A composer creates a symphony; an architect creates a blueprint.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_e9ef37e91442"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nM,  N,  O,  P,  ___",
+      "options": [
+        "O",
+        "P",
+        "R",
+        "Q"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter jumps forward by 1 position(s) in the alphabet, so Q comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_a2e33210dd61"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 4:00.\nWhat time is it 4 hour(s) before?",
+      "options": [
+        "1:00",
+        "12:00",
+        "12:15",
+        "3:00"
+      ],
+      "correct_index": 1,
+      "explanation": "Moving 4 hour(s) backward from 4:00 gives 12:00 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_281a035cdc4c"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Analogies",
+      "question": "Puppy is to Dog\nas\nKitten is to ___ ?",
+      "options": [
+        "Cat",
+        "Sheep",
+        "Horse",
+        "Rabbit"
+      ],
+      "correct_index": 0,
+      "explanation": "A puppy is a young dog; a kitten is a young cat.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_5edc4557a07e"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🚜  🚜  🚌  🚲  🚜  🚜  🚌  ___",
+      "options": [
+        "🚜",
+        "🚕",
+        "🚌",
+        "🚲"
+      ],
+      "correct_index": 3,
+      "explanation": "Repeating block is (🚜, 🚜, 🚌, 🚲), so 🚲 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_3b79b523ea6d"
+    },
+    {
+      "topic": "Calendar",
+      "subtopic": "Counting Days",
+      "question": "If today is Saturday, what day of the week will it be 3 days later?",
+      "options": [
+        "Tuesday",
+        "Friday",
+        "Monday",
+        "Thursday"
+      ],
+      "correct_index": 0,
+      "explanation": "3 mod 7 = 3 day(s) after Saturday, which is Tuesday.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_01d889cd004f"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 8:30.\nWhat time is it 2 hour(s) before?",
+      "options": [
+        "5:30",
+        "6:30",
+        "3:30",
+        "6:15"
+      ],
+      "correct_index": 1,
+      "explanation": "Moving 2 hour(s) backward from 8:30 gives 6:30 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_5ea8fcedad2f"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Equal Sharing",
+      "question": "Diego shares 24 honey jar items equally among 3 friends.\nHow many does each friend get?",
+      "options": [
+        "9",
+        "7",
+        "8",
+        "21"
+      ],
+      "correct_index": 2,
+      "explanation": "24 ÷ 3 = 8 each.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_722acf4dcf03"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nTriangle (🔺)  +  Pentagon (⬟)  =  ?",
+      "options": [
+        "4",
+        "11",
+        "10",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "A Triangle has 3 sides and a Pentagon has 5 sides: 3 + 5 = 8.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_802567494675"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🔺  🔺  🔷  🔵  🔺  🔺  🔷  ___",
+      "options": [
+        "🟡",
+        "🔷",
+        "🔵",
+        "🔺"
+      ],
+      "correct_index": 2,
+      "explanation": "Repeating block is (🔺, 🔺, 🔷, 🔵), so 🔵 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_c94636cac117"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 58 marbles. Noah takes out 48 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "0",
+        "10",
+        "20",
+        "12"
+      ],
+      "correct_index": 1,
+      "explanation": "58 − 48 = 10 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_6843cc7b6c2a"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Equal Groups",
+      "question": "🥪 There are 3 boxes with 5 items in each box.\nHow many items are there altogether?",
+      "options": [
+        "20",
+        "8",
+        "15",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "3 × 5 = 15 items.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_2630a433de82"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Pairs",
+      "question": "Complete the alphabet pattern:\n\nDE,  FG,  HI,  ___",
+      "options": [
+        "KL",
+        "HJ",
+        "JK",
+        "IJ"
+      ],
+      "correct_index": 2,
+      "explanation": "Consecutive pairs move forward in order: DE,  FG,  HI, JK.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_f7fe2985aaf1"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 31 marbles. Nandini takes out 20 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "21",
+        "1",
+        "13",
+        "11"
+      ],
+      "correct_index": 3,
+      "explanation": "31 − 20 = 11 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_d1da470d924a"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Even & Odd Counting",
+      "question": "How many EVEN numbers are in this list?\n\n15,  35,  19,  25,  34,  23,  11",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "The even numbers are [34], so there are 1.",
+      "estimated_seconds": 20,
+      "source": "evergreen",
+      "uid": "ea_1aeb8d20fec2"
+    },
+    {
+      "topic": "Visual Patterns",
+      "subtopic": "AABC Sequence",
+      "question": "What comes next in the pattern?\n\n🐔  🐔  🦚  🦆  🐔  🐔  🦚  ___",
+      "options": [
+        "🦚",
+        "🦅",
+        "🦆",
+        "🐔"
+      ],
+      "correct_index": 2,
+      "explanation": "Repeating block is (🐔, 🐔, 🦚, 🦆), so 🦆 comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_a44c005ad8d4"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nTriangle (🔺)  +  Hexagon (⬡)  =  ?",
+      "options": [
+        "9",
+        "14",
+        "10",
+        "5"
+      ],
+      "correct_index": 0,
+      "explanation": "A Triangle has 3 sides and a Hexagon has 6 sides: 3 + 6 = 9.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_270c7bde4423"
+    },
+    {
+      "topic": "Geometry",
+      "subtopic": "Polygon Sides",
+      "question": "Add the straight sides together:\n\nPentagon (⬟)  +  Square (🟥)  =  ?",
+      "options": [
+        "5",
+        "15",
+        "7",
+        "9"
+      ],
+      "correct_index": 3,
+      "explanation": "A Pentagon has 5 sides and a Square has 4 sides: 5 + 4 = 9.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_5de9324664f4"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Grace buys a speaker for ₹15 and pays with ₹30.\nHow much change should Grace get back?",
+      "options": [
+        "₹20",
+        "₹25",
+        "₹15",
+        "₹10"
+      ],
+      "correct_index": 2,
+      "explanation": "₹30 − ₹15 = ₹15.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_6a7f0cbc84b6"
+    },
+    {
+      "topic": "Money & Sharing",
+      "subtopic": "Simple Change",
+      "question": "Freya buys an umbrella for £24 and pays with £50.\nHow much change should Freya get back?",
+      "options": [
+        "£36",
+        "£21",
+        "£26",
+        "£31"
+      ],
+      "correct_index": 2,
+      "explanation": "£50 − £24 = £26.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_d017dfc6d9d6"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Sequence",
+      "question": "What letter comes next?\n\nI,  K,  M,  O,  ___",
+      "options": [
+        "O",
+        "R",
+        "Q",
+        "P"
+      ],
+      "correct_index": 2,
+      "explanation": "Each letter jumps forward by 2 position(s) in the alphabet, so Q comes next.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_2d4646241fc1"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 5:00.\nWhat time is it 4 hour(s) before?",
+      "options": [
+        "11:00",
+        "1:00",
+        "1:15",
+        "3:00"
+      ],
+      "correct_index": 1,
+      "explanation": "Moving 4 hour(s) backward from 5:00 gives 1:00 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_d5b7a5b960ce"
+    },
+    {
+      "topic": "Numbers",
+      "subtopic": "Place Value (IMO)",
+      "question": "What is the place value of the digit 3 in the number 735?",
+      "options": [
+        "21",
+        "30",
+        "300",
+        "3"
+      ],
+      "correct_index": 1,
+      "explanation": "In 735, 3 is in the tens place, so its value is 30.",
+      "estimated_seconds": 16,
+      "source": "evergreen",
+      "uid": "ea_54e191d2e945"
+    },
+    {
+      "topic": "Alphabet Series",
+      "subtopic": "Letter Pairs",
+      "question": "Complete the alphabet pattern:\n\nHI,  JK,  LM,  ___",
+      "options": [
+        "LN",
+        "MN",
+        "NO",
+        "OP"
+      ],
+      "correct_index": 2,
+      "explanation": "Consecutive pairs move forward in order: HI,  JK,  LM, NO.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_25e8808dce36"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Subtraction Word Problem",
+      "question": "A jar holds 28 marbles. Shreya takes out 17 marbles.\nHow many marbles remain in the jar?",
+      "options": [
+        "13",
+        "21",
+        "11",
+        "1"
+      ],
+      "correct_index": 2,
+      "explanation": "28 − 17 = 11 marbles remain.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_b5612380558f"
+    },
+    {
+      "topic": "Verbal Logic",
+      "subtopic": "Odd One Out",
+      "question": "Which item does NOT belong with the others?\n\n🥭   🍓   🐚   🍉",
+      "options": [
+        "🍓",
+        "🐚",
+        "🍉",
+        "🥭"
+      ],
+      "correct_index": 1,
+      "explanation": "The other three are fruits, while 🐚 is from sea creatures.",
+      "estimated_seconds": 15,
+      "source": "evergreen",
+      "uid": "ea_e02cce32a373"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 5:30.\nWhat time is it 1 hour(s) and 30 minutes after?",
+      "options": [
+        "7:00",
+        "4:00",
+        "6:00",
+        "7:15"
+      ],
+      "correct_index": 0,
+      "explanation": "Moving 1 hour(s) and 30 minutes forward from 5:30 gives 7:00 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_e2757975f417"
+    },
+    {
+      "topic": "Time",
+      "subtopic": "12-Hour Clock",
+      "question": "A clock shows 9:00.\nWhat time is it 5 hour(s) and 30 minutes after?",
+      "options": [
+        "2:30",
+        "3:30",
+        "2:15",
+        "12:30"
+      ],
+      "correct_index": 0,
+      "explanation": "Moving 5 hour(s) and 30 minutes forward from 9:00 gives 2:30 on a 12-hour clock.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "ea_b94b57a4e603"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Skip Counting",
+      "question": "Find the missing number:\n\n14  24  34  44  ___",
+      "options": [
+        "55",
+        "64",
+        "44",
+        "54"
+      ],
+      "correct_index": 3,
+      "explanation": "Each number increases by 10, so the missing value is 54.",
+      "estimated_seconds": 18,
+      "source": "evergreen",
+      "uid": "ea_67435c3315a4"
+    }
+  ]
+}

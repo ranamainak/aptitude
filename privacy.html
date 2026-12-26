@@ -1,56 +1,135 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width'>
-    <title>Privacy Policy - AptitudeTest</title>
-    <style> body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; padding:1em; } </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Aptitude Test : Logic &amp; Reason</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #4338ca;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --border: #334155;
+        --accent: #818cf8;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 28px; font-size: 1.25rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; }
+  </style>
 </head>
 <body>
-    <h2>Privacy Policy</h2> 
-    <p>
-        This privacy policy applies to the <strong>AptitudeTest</strong> app (hereby referred to as "Application") created by <strong>Bhajjoray</strong> as a Free app. This SERVICE is provided by Bhajjoray at no cost and is intended for use as is.
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> Aptitude Test : Logic &amp; Reason (<code>com.bhajjoray.aptitudetest</code>)<br />
+      <strong>Developer:</strong> Bhajjoray<br />
+      <strong>Effective Date:</strong> December 26, 2026
     </p>
 
-    <h3>Information Collection and Use</h3>
     <p>
-        For a better experience, while using our Service, the Application may require you to provide us with certain personally identifiable information. However, this Application primarily stores game data (scores and history) locally on your device. We do not transmit or store your personal data on external servers.
+      This Privacy Policy explains how <strong>Aptitude Test : Logic &amp; Reason</strong> ("the App") handles information when you use our Android application. We do not require user accounts, logins, or direct submission of personal details such as your name, phone number, or physical address.
     </p>
-    <p>
-        The Application uses third-party services that may collect information used to identify you, such as your Advertising ID, to serve advertisements.
-    </p>
-    <p>
-        Link to privacy policy of third-party service providers used by the app:
-    </p>
+
+    <h2>1. On-Device Storage &amp; Question Packs</h2>
     <ul>
-        <li><a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
-        <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank" rel="noopener noreferrer">AdMob</a></li>
+      <li><strong>Score History:</strong> Your quiz scores, completion times, difficulty levels, and dates are stored locally on your device using Android Room database. You may delete any entry anytime inside the App.</li>
+      <li><strong>Offline Question Packs:</strong> The App includes built-in offline aptitude questions and periodically downloads updated public JSON question packs from GitHub (<code>raw.githubusercontent.com/ranamainak/aptitude</code>) and caches them on your device. No personal user data is sent when fetching question packs.</li>
+      <li><strong>Age Preference:</strong> Your selected age bracket is stored locally on your device to apply appropriate advertising and analytics settings. You can change it anytime from the App's <em>Privacy</em> menu.</li>
     </ul>
 
-    <h3>Log Data</h3>
+    <h2>2. Third-Party Services Used</h2>
     <p>
-        We want to inform you that whenever you use our Service, in a case of an error in the app, we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
+      The App integrates trusted Google SDKs that may collect device or diagnostic data depending on your age group, region, and consent choices:
+    </p>
+    <ul>
+      <li>
+        <strong>Google Play Services</strong> — core Android framework functionality.<br />
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+      </li>
+      <li>
+        <strong>Google AdMob</strong> — serves interstitial advertisements. Depending on your age selection and consent preferences, AdMob may use the Advertising ID, IP address, and device/app interaction signals to deliver and measure ads (or serve non-personalized, child-directed G-rated ads).<br />
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob &amp; Privacy</a>
+      </li>
+      <li>
+        <strong>Google Firebase Analytics</strong> — disabled by default on startup. It is enabled <strong>only</strong> for consenting users aged 18 or older to measure anonymous app usage and stability. It remains disabled for users under 18 and users who decline consent.<br />
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a>
+      </li>
+    </ul>
+
+    <h2>3. Mixed-Audience &amp; Children’s Privacy (COPPA / GDPR-K / Google Play Families)</h2>
+    <p>
+      Because the App spans learning levels from Kindergarten through advanced competitive exams, it uses a <strong>neutral age screen</strong> on first launch:
+    </p>
+    <ul>
+      <li><strong>Users Under 13:</strong> Firebase Analytics is strictly disabled, no personalized advertising is requested, GDPR/consent dialogs are not presented to children, ad requests are tagged as child-directed (<code>TAG_FOR_CHILD_DIRECTED_TREATMENT_TRUE</code>) with a maximum ad content rating of <strong>G</strong>, and <strong>Kindergarten mode displays no interstitial advertisements</strong>.</li>
+      <li><strong>Users Aged 13–17:</strong> Firebase Analytics remains disabled, ads are capped at <strong>PG</strong> content rating, and requests respect under-age-of-consent settings.</li>
+      <li><strong>Users Aged 18 or Older:</strong> In regions requiring consent (such as the EEA, UK, and Switzerland), the App presents Google’s User Messaging Platform (UMP) consent form before initializing ads or analytics.</li>
+    </ul>
+    <p>
+      We do not knowingly collect personally identifiable information directly from children under 13. If you believe a child has provided personal information to us via email or another channel, please contact us so we can delete it promptly.
     </p>
 
-    <h3>Children’s Privacy</h3>
+    <h2>4. Managing Your Privacy Choices</h2>
     <p>
-        These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.
+      Inside the App, open <strong>Privacy</strong> from the Home screen footer to:
+    </p>
+    <ul>
+      <li>View this Privacy Policy.</li>
+      <li>Update your selected age group at any time.</li>
+      <li>Re-open <strong>Ad Privacy Options</strong> (available in regions covered by GDPR/EEA/UK regulations) to review or withdraw your advertising consent.</li>
+    </ul>
+    <p>
+      You can also reset or restrict the Advertising ID directly in your Android device settings (<em>Settings → Privacy → Ads</em>).
     </p>
 
-    <h3>Security</h3>
+    <h2>5. Log Data &amp; Security</h2>
     <p>
-        We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
+      When an error occurs, third-party SDKs (such as Google Play Services or Firebase) may collect standard diagnostic log data (device model, OS version, crash timestamps). All network communication uses encrypted HTTPS connections.
     </p>
 
-    <h3>Changes to This Privacy Policy</h3>
+    <h2>6. Changes to This Policy</h2>
     <p>
-        We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
+      We may update this Privacy Policy from time to time as features or regulations change. Updates will be posted on this page with a revised Effective Date.
     </p>
-    <p>This policy is effective as of 2025-01-01</p>
 
-    <h3>Contact Us</h3>
+    <h2>7. Contact Us</h2>
     <p>
-        If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at <strong>mainak.rana@outlook.com</strong>.
+      If you have questions or privacy requests, please contact us at:<br />
+      Email: <a href="mailto:aptitudetest@bhajjoray.com">aptitudetest@bhajjoray.com</a><br />
+      Alternate: <a href="mailto:mainak.rana@outlook.com">mainak.rana@outlook.com</a>
     </p>
+  </main>
 </body>
 </html>

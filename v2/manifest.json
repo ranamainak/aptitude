@@ -1,0 +1,116 @@
+{
+  "schema_version": 2,
+  "batch_id": "2026-12-26-56df00",
+  "generated_date": "2026-12-26",
+  "generator": "bhajjoray-daily-engine",
+  "levels": {
+    "kindergarten": {
+      "path": "v2/kindergarten_questions.json",
+      "count": 250,
+      "llm_questions": 0,
+      "evergreen_questions": 250,
+      "topics": [
+        "Classification",
+        "Comparison",
+        "Counting",
+        "Directions",
+        "Early Math",
+        "Logic",
+        "Shapes",
+        "Visual Patterns"
+      ],
+      "sha256": "b57b005482a4365f8a9b3f00a548aedc9d8eaeaf25ceeda99f54eadaba836d2b"
+    },
+    "easy": {
+      "path": "v2/easy_questions.json",
+      "count": 250,
+      "llm_questions": 0,
+      "evergreen_questions": 250,
+      "topics": [
+        "Alphabet Series",
+        "Arithmetic",
+        "Calendar",
+        "Geometry",
+        "Money & Sharing",
+        "Number Series",
+        "Numbers",
+        "Time",
+        "Verbal Logic",
+        "Visual Logic",
+        "Visual Patterns"
+      ],
+      "sha256": "fb2dc2591f69e5f8876949a2e11b9ccf8f2156231488933767598ebfd63e6871"
+    },
+    "medium": {
+      "path": "v2/medium_questions.json",
+      "count": 250,
+      "llm_questions": 0,
+      "evergreen_questions": 250,
+      "topics": [
+        "Algebra",
+        "Alphanumeric Series",
+        "Arithmetic",
+        "Blood Relations",
+        "Classification",
+        "Coding",
+        "Directions",
+        "Mensuration",
+        "Motion",
+        "Number Series",
+        "Number System",
+        "Ordering",
+        "Percentages",
+        "Ratios",
+        "Statistics"
+      ],
+      "sha256": "a7367cd94c1e0a925bdca1f9a96e9db2107c055a6e08b6ca621267a3cbdf9db6"
+    },
+    "hard": {
+      "path": "v2/hard_questions.json",
+      "count": 250,
+      "llm_questions": 0,
+      "evergreen_questions": 250,
+      "topics": [
+        "Assertion & Reason",
+        "Blood Relations",
+        "Clinical Reasoning",
+        "Combinatorics",
+        "Commercial Math",
+        "Data Interpretation",
+        "Finance",
+        "Logical Deduction",
+        "Mixtures",
+        "Motion",
+        "Probability",
+        "Syllogisms",
+        "Time & Work",
+        "Verbal Reasoning"
+      ],
+      "sha256": "8d93b8080c68c9a6edf933e06909c19e322719c5b604bf9f3172ef468d5e2ebf"
+    },
+    "expert": {
+      "path": "v2/expert_questions.json",
+      "count": 250,
+      "llm_questions": 0,
+      "evergreen_questions": 250,
+      "topics": [
+        "Clocks & Calendars",
+        "Combinatorics",
+        "Critical Reasoning",
+        "Data Interpretation",
+        "Data Sufficiency",
+        "Logic Puzzles",
+        "Motion",
+        "Number Series",
+        "Number System",
+        "Number Theory",
+        "Probability",
+        "Quantitative Finance",
+        "Set Theory",
+        "Spatial Reasoning",
+        "Time & Work"
+      ],
+      "sha256": "9eab4d8c949df61bb728fd0dc17ec47ae7938928dc0ecd14aeabe0ae7d877b08"
+    }
+  }
+}
