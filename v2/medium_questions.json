@@ -1,79 +1,607 @@
 {
   "schema_version": 2,
-  "batch_id": "2026-12-26-56df00",
-  "date": "2026-12-26",
+  "batch_id": "2026-12-27-d0b5aa",
+  "date": "2026-12-27",
   "difficulty": "medium",
   "display_name": "Medium",
-  "count": 50,
+  "count": 250,
   "questions": [
     {
-      "topic": "Ratios",
-      "subtopic": "Ratio Sharing",
-      "question": "Manish and Freya share ₹95 in the ratio 2:3.\nHow much does Manish receive?",
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, SPACE is written as QNYAC.\nHow is BRAIN written in the same code?",
       "options": [
-        "₹57",
-        "₹19",
-        "₹38",
-        "₹47"
+        "YOXFK",
+        "AQZHM",
+        "ZPYGL",
+        "CSBJO"
       ],
       "correct_index": 2,
-      "explanation": "Total parts = 2+3 = 5. One part = 95/5 = ₹19. Manish's share = ₹38.",
-      "estimated_seconds": 30,
+      "explanation": "Each letter shifts 2 place(s) backward in the alphabet, turning BRAIN into ZPYGL.",
+      "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_490b819297b1"
+      "uid": "me_8f4104acbdde"
     },
     {
-      "topic": "Mensuration",
-      "subtopic": "Cube Volume",
-      "question": "What is the volume of a cube with edge length 3 cm?",
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nG1,  J4,  M7,  P10,  ___",
       "options": [
-        "9 cm³",
-        "12 cm³",
-        "54 cm³",
-        "27 cm³"
+        "T13",
+        "S10",
+        "S13",
+        "S14"
       ],
-      "correct_index": 3,
-      "explanation": "Volume = side³ = 3³ = 27 cm³.",
-      "estimated_seconds": 22,
+      "correct_index": 2,
+      "explanation": "Letters jump by +3 and numbers increase by +3, so the next term is S13.",
+      "estimated_seconds": 28,
       "source": "evergreen",
-      "uid": "me_99009b045f2e"
+      "uid": "me_0a46dcd50d44"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the airport terminal, Rohan is 16th from the front and 5th from the back.\nHow many people are in the line?",
+      "options": [
+        "22",
+        "19",
+        "20",
+        "21"
+      ],
+      "correct_index": 2,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 16 + 5 − 1 = 20.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_2ad1590be591"
     },
     {
       "topic": "Motion",
       "subtopic": "Speed Distance Time",
-      "question": "A metro covers 90 km between Vancouver and Berlin at 45 km/h.\nHow many hours does the trip take?",
+      "question": "An express coach covers 180 km between Denver and Bengaluru at 36 km/h.\nHow many hours does the trip take?",
       "options": [
-        "3 hrs",
+        "6 hrs",
+        "5 hrs",
         "4 hrs",
-        "1 hrs",
-        "2 hrs"
+        "7 hrs"
       ],
-      "correct_index": 3,
-      "explanation": "Time = Distance / Speed = 90 / 45 = 2 hours.",
+      "correct_index": 1,
+      "explanation": "Time = Distance / Speed = 180 / 36 = 5 hours.",
       "estimated_seconds": 28,
       "source": "evergreen",
-      "uid": "me_24d1bf760490"
+      "uid": "me_c3ec4e057a92"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Priya is currently 3 times as old as Elena.\nIn 7 years, Priya will be 61 years old.\nHow old is Elena right now?",
+      "options": [
+        "54 yrs",
+        "20 yrs",
+        "18 yrs",
+        "25 yrs"
+      ],
+      "correct_index": 2,
+      "explanation": "Priya is currently 61 − 7 = 54. Dividing by 3 gives Elena's age as 18 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_40bf9afef01c"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "HCF Applications",
+      "question": "Two ropes are 16 cm and 20 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
+      "options": [
+        "3 cm",
+        "4 cm",
+        "2 cm",
+        "8 cm"
+      ],
+      "correct_index": 1,
+      "explanation": "HCF(16, 20) = 4 cm.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_920c8eb160b6"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nIR,  KP,  MN,  OL,  ___",
+      "options": [
+        "RJ",
+        "QJ",
+        "SH",
+        "QI"
+      ],
+      "correct_index": 1,
+      "explanation": "First letters advance by +2 and second letters are their reverse-alphabet partners (A↔Z, B↔Y, ...), giving QJ.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_32c0db0acdd4"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A bicycle covers 96 km between London and Bengaluru at 24 km/h.\nHow many hours does the trip take?",
+      "options": [
+        "4 hrs",
+        "6 hrs",
+        "3 hrs",
+        "5 hrs"
+      ],
+      "correct_index": 0,
+      "explanation": "Time = Distance / Speed = 96 / 24 = 4 hours.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_ee092b301add"
     },
     {
       "topic": "Arithmetic",
       "subtopic": "Multi-Step Shopping",
-      "question": "Siddharth buys 4 coffee mug(s) at ₹10 each and 4 speaker(s) at ₹57 each.\nIf Siddharth pays with ₹310, how much change is returned?",
+      "question": "Priya buys 4 desk lamp(s) at €42 each and 4 plant pot(s) at €9 each.\nIf Priya pays with €250, how much change is returned?",
       "options": [
-        "₹42",
-        "₹268",
-        "₹1",
-        "₹243"
+        "€204",
+        "€46",
+        "€88",
+        "€37"
       ],
-      "correct_index": 0,
-      "explanation": "Total cost = (4×10) + (4×57) = ₹268. Change = ₹310 − ₹268 = ₹42.",
+      "correct_index": 1,
+      "explanation": "Total cost = (4×42) + (4×9) = €204. Change = €250 − €204 = €46.",
       "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_2d61d0055f87"
+      "uid": "me_ef00ed723455"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Vikram and Sophia share ₹77 in the ratio 3:4.\nHow much does Sophia receive?",
+      "options": [
+        "₹44",
+        "₹33",
+        "₹38",
+        "₹11"
+      ],
+      "correct_index": 0,
+      "explanation": "Total parts = 3+4 = 7. One part = 77/7 = ₹11. Sophia's share = ₹44.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_2bb339abfb3d"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Samuel buys 3 charger(s) at €28 each and 2 apple basket(s) at €7 each.\nIf Samuel pays with €130, how much change is returned?",
+      "options": [
+        "€98",
+        "€32",
+        "€25",
+        "€95"
+      ],
+      "correct_index": 1,
+      "explanation": "Total cost = (3×28) + (2×7) = €98. Change = €130 − €98 = €32.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_15389e752a8d"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nMN,  OL,  QJ,  SH,  ___",
+      "options": [
+        "VF",
+        "UE",
+        "WD",
+        "UF"
+      ],
+      "correct_index": 3,
+      "explanation": "First letters advance by +2 and second letters are their reverse-alphabet partners (A↔Z, B↔Y, ...), giving UF.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_b54dc83810d7"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A delivery van covers 120 km from Prague to Bengaluru in 4 hours.\nWhat is its average speed?",
+      "options": [
+        "20 km/h",
+        "30 km/h",
+        "24 km/h",
+        "40 km/h"
+      ],
+      "correct_index": 1,
+      "explanation": "Speed = Distance / Time = 120 / 4 = 30 km/h.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_03f882484192"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Hannah walks 5 km South, then turns and walks 12 km East.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "7 km",
+        "13 km",
+        "14 km",
+        "17 km"
+      ],
+      "correct_index": 1,
+      "explanation": "By Pythagoras' theorem: √(5² + 12²) = √169 = 13 km.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_69333e4828a9"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Tariq is Vikram's father. Maya is Tariq's sister.\nHow is Maya related to Vikram?",
+      "options": [
+        "Paternal Aunt",
+        "Sister",
+        "Maternal Aunt",
+        "Mother"
+      ],
+      "correct_index": 0,
+      "explanation": "Maya is the sister of Vikram's father, so Maya is the paternal aunt.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_5ad52da1cdb3"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Area",
+      "question": "A rectangular garden measures 14 m by 8 m.\nWhat is its area?",
+      "options": [
+        "22 m²",
+        "44 m²",
+        "126 m²",
+        "112 m²"
+      ],
+      "correct_index": 3,
+      "explanation": "Area = length × width = 14 × 8 = 112 m².",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_2ac709715726"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nL10,  N15,  P20,  R25,  ___",
+      "options": [
+        "T31",
+        "U30",
+        "T30",
+        "T25"
+      ],
+      "correct_index": 2,
+      "explanation": "Letters jump by +2 and numbers increase by +5, so the next term is T30.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_28787238c5a7"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Triangle Area",
+      "question": "A triangle has base 10 cm and height 9 cm.\nFind its area.",
+      "options": [
+        "45 cm²",
+        "55 cm²",
+        "19 cm²",
+        "90 cm²"
+      ],
+      "correct_index": 0,
+      "explanation": "Area = ½ × base × height = ½ × 10 × 9 = 45 cm².",
+      "estimated_seconds": 24,
+      "source": "evergreen",
+      "uid": "me_8bbc970850dd"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Daniel walks 32 m South, then turns and walks 60 m West.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "92 m",
+        "68 m",
+        "28 m",
+        "72 m"
+      ],
+      "correct_index": 1,
+      "explanation": "By Pythagoras' theorem: √(32² + 60²) = √4624 = 68 m.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_5ce5ba7fa9a8"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Yusuf is currently 3 times as old as Omar.\nIn 2 years, Yusuf will be 38 years old.\nHow old is Omar right now?",
+      "options": [
+        "15 yrs",
+        "12 yrs",
+        "14 yrs",
+        "36 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Yusuf is currently 38 − 2 = 36. Dividing by 3 gives Omar's age as 12 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_0205b08f044b"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Yusuf buys 4 notebook(s) at $12 each and 2 tripod(s) at $71 each.\nIf Yusuf pays with $240, how much change is returned?",
+      "options": [
+        "$1",
+        "$62",
+        "$50",
+        "$157"
+      ],
+      "correct_index": 2,
+      "explanation": "Total cost = (4×12) + (2×71) = $190. Change = $240 − $190 = $50.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_b5db60603061"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Pooja walks 20 m North, then turns and walks 48 m East.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "28 m",
+        "52 m",
+        "56 m",
+        "68 m"
+      ],
+      "correct_index": 1,
+      "explanation": "By Pythagoras' theorem: √(20² + 48²) = √2704 = 52 m.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_67e8e1a0d94a"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Diff Step",
+      "question": "Find the next term in the series:\n\n16, 18, 22, 28,  ___",
+      "options": [
+        "27",
+        "24",
+        "45",
+        "36"
+      ],
+      "correct_index": 3,
+      "explanation": "Differences grow by 2 each step (2, 4, 6, 8): 28 + 8 = 36.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_71d2420674fe"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Sophia walks 32 km South, then turns and walks 60 km East.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "92 km",
+        "68 km",
+        "28 km",
+        "72 km"
+      ],
+      "correct_index": 1,
+      "explanation": "By Pythagoras' theorem: √(32² + 60²) = √4624 = 68 km.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_cc3256d9683e"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Rohan is Benjamin's father. Sofia is Rohan's sister.\nHow is Sofia related to Benjamin?",
+      "options": [
+        "Maternal Aunt",
+        "Paternal Aunt",
+        "Sister",
+        "Mother"
+      ],
+      "correct_index": 1,
+      "explanation": "Sofia is the sister of Benjamin's father, so Sofia is the paternal aunt.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_906af8c5ca04"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Squares",
+      "question": "Find the next term in the series:\n\n52, 67, 84, 103,  ___",
+      "options": [
+        "134",
+        "124",
+        "94",
+        "114"
+      ],
+      "correct_index": 1,
+      "explanation": "Terms follow n² + 3 starting at n=7: (11)² + (3) = 124.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_a1bc5e25f10e"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Layla and Daniel share £198 in the ratio 6:5.\nHow much does Layla receive?",
+      "options": [
+        "£99",
+        "£126",
+        "£108",
+        "£18"
+      ],
+      "correct_index": 2,
+      "explanation": "Total parts = 6+5 = 11. One part = 198/11 = £18. Layla's share = £108.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_296f30203d1d"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Ethan's first 5 quiz scores are: 79, 82, 71, 79, 61.\nWhat score is needed on test 6 to average exactly 70?",
+      "options": [
+        "53",
+        "48",
+        "70",
+        "43"
+      ],
+      "correct_index": 1,
+      "explanation": "Required sum = 6 × 70 = 420. Current sum = 372. Needed = 420 − 372 = 48.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_b322b6339c8f"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Aditya is currently 2 times as old as Ji-Hoon.\nIn 4 years, Aditya will be 14 years old.\nHow old is Ji-Hoon right now?",
+      "options": [
+        "9 yrs",
+        "10 yrs",
+        "7 yrs",
+        "5 yrs"
+      ],
+      "correct_index": 3,
+      "explanation": "Aditya is currently 14 − 4 = 10. Dividing by 2 gives Ji-Hoon's age as 5 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_540881fd0c58"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Pooja and Kenji share ₹182 in the ratio 5:2.\nHow much does Pooja receive?",
+      "options": [
+        "₹156",
+        "₹91",
+        "₹52",
+        "₹130"
+      ],
+      "correct_index": 3,
+      "explanation": "Total parts = 5+2 = 7. One part = 182/7 = ₹26. Pooja's share = ₹130.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_7584aeaa1be3"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Zara buys 3 sunglasses(s) at €61 each and 3 mouse(s) at €23 each.\nIf Zara pays with €270, how much change is returned?",
+      "options": [
+        "€186",
+        "€252",
+        "€1",
+        "€18"
+      ],
+      "correct_index": 3,
+      "explanation": "Total cost = (3×61) + (3×23) = €252. Change = €270 − €252 = €18.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_347bf8ea3024"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Area",
+      "question": "A rectangular garden measures 10 m by 7 m.\nWhat is its area?",
+      "options": [
+        "80 m²",
+        "17 m²",
+        "70 m²",
+        "34 m²"
+      ],
+      "correct_index": 2,
+      "explanation": "Area = length × width = 10 × 7 = 70 m².",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_cce1c7324181"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Pooja's first 3 quiz scores are: 83, 77, 77.\nWhat score is needed on test 4 to average exactly 77?",
+      "options": [
+        "76",
+        "66",
+        "77",
+        "71"
+      ],
+      "correct_index": 3,
+      "explanation": "Required sum = 4 × 77 = 308. Current sum = 237. Needed = 308 − 237 = 71.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_8a723455f6e7"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Triangle Area",
+      "question": "A triangle has base 20 cm and height 6 cm.\nFind its area.",
+      "options": [
+        "120 cm²",
+        "26 cm²",
+        "60 cm²",
+        "80 cm²"
+      ],
+      "correct_index": 2,
+      "explanation": "Area = ½ × base × height = ½ × 20 × 6 = 60 cm².",
+      "estimated_seconds": 24,
+      "source": "evergreen",
+      "uid": "me_947165401e4b"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Applications",
+      "question": "Two fountain jets pulse every 8 seconds and 12 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
+      "options": [
+        "20 sec",
+        "24 sec",
+        "96 sec",
+        "4 sec"
+      ],
+      "correct_index": 1,
+      "explanation": "LCM(8, 12) = 24 seconds.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_f3e6bcc705c9"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A board game costs $50. Its price increases by 20%.\nWhat is the new price?",
+      "options": [
+        "$60",
+        "$10",
+        "$65",
+        "$40"
+      ],
+      "correct_index": 0,
+      "explanation": "20% of $50 is $10. New price = 50 + 10 = $60.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_ae981fda3895"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A chair costs £140. Its price increases by 5%.\nWhat is the new price?",
+      "options": [
+        "£152",
+        "£147",
+        "£133",
+        "£7"
+      ],
+      "correct_index": 1,
+      "explanation": "5% of £140 is £7. New price = 140 + 7 = £147.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_e7087973552e"
     },
     {
       "topic": "Directions",
       "subtopic": "Compass & Turns",
-      "question": "Diego starts facing South.\nDiego turns left (90°), then turns left (90°), then turns about-face (180°).\nWhich direction is Diego facing now?",
+      "question": "Leo starts facing East.\nLeo turns right (90°), then turns right (90°), then turns left (90°).\nWhich direction is Leo facing now?",
       "options": [
         "South",
         "North",
@@ -81,394 +609,858 @@
         "West"
       ],
       "correct_index": 0,
-      "explanation": "Starting at South and applying the turns step by step leads to South.",
+      "explanation": "Starting at East and applying the turns step by step leads to South.",
       "estimated_seconds": 25,
       "source": "evergreen",
-      "uid": "me_d16a04153792"
+      "uid": "me_d595d0f5b179"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the cafe, Aanya is 25th from the front and 16th from the back.\nHow many people are in the line?",
+      "options": [
+        "39",
+        "42",
+        "40",
+        "41"
+      ],
+      "correct_index": 2,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 25 + 16 − 1 = 40.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_0b457bc6cdc8"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Priya is currently 2 times as old as Shreya.\nIn 7 years, Priya will be 33 years old.\nHow old is Shreya right now?",
+      "options": [
+        "20 yrs",
+        "13 yrs",
+        "26 yrs",
+        "15 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Priya is currently 33 − 7 = 26. Dividing by 2 gives Shreya's age as 13 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_812700a34cfa"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the warehouse, Samuel is 31th from the front and 17th from the back.\nHow many people are in the line?",
+      "options": [
+        "46",
+        "49",
+        "47",
+        "48"
+      ],
+      "correct_index": 2,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 31 + 17 − 1 = 47.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_50bade392191"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the community center, Simran is 14th from the front and 8th from the back.\nHow many people are in the line?",
+      "options": [
+        "23",
+        "20",
+        "21",
+        "22"
+      ],
+      "correct_index": 2,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 14 + 8 − 1 = 21.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_4254baf8c87e"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A kettle is marked at £120 with a 15% discount.\nWhat is the sale price?",
+      "options": [
+        "£18",
+        "£102",
+        "£107",
+        "£138"
+      ],
+      "correct_index": 1,
+      "explanation": "Discount = 15% of £120 = £18. Sale price = 120 − 18 = £102.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_294cde73fb5d"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Elena's first 3 quiz scores are: 72, 70, 74.\nWhat score is needed on test 4 to average exactly 72?",
+      "options": [
+        "62",
+        "77",
+        "67",
+        "72"
+      ],
+      "correct_index": 3,
+      "explanation": "Required sum = 4 × 72 = 288. Current sum = 216. Needed = 288 − 216 = 72.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_a5bf1c95c870"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A desk lamp costs $40. Its price increases by 30%.\nWhat is the new price?",
+      "options": [
+        "$28",
+        "$52",
+        "$12",
+        "$57"
+      ],
+      "correct_index": 1,
+      "explanation": "30% of $40 is $12. New price = 40 + 12 = $52.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_3640eea4211c"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Mateo is Ananya's father. Layla is Mateo's mother.\nHow is Layla related to Ananya?",
+      "options": [
+        "Aunt",
+        "Mother",
+        "Paternal Grandmother",
+        "Sister"
+      ],
+      "correct_index": 2,
+      "explanation": "Layla is the mother of Ananya's father, making Layla the paternal grandmother.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_ff1bb1f451e3"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nD7,  G10,  J13,  M16,  ___",
+      "options": [
+        "P16",
+        "P20",
+        "P19",
+        "Q19"
+      ],
+      "correct_index": 2,
+      "explanation": "Letters jump by +3 and numbers increase by +3, so the next term is P19.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_ccb078faafdd"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, CLOCK is written as BKNBJ.\nHow is RIVER written in the same code?",
+      "options": [
+        "QHUDQ",
+        "OFSBO",
+        "VMZIV",
+        "ULYHU"
+      ],
+      "correct_index": 0,
+      "explanation": "Each letter shifts 1 place(s) backward in the alphabet, turning RIVER into QHUDQ.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_64db3e9b6dea"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Riya is currently 3 times as old as Ishita.\nIn 3 years, Riya will be 39 years old.\nHow old is Ishita right now?",
+      "options": [
+        "14 yrs",
+        "12 yrs",
+        "15 yrs",
+        "36 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Riya is currently 39 − 3 = 36. Dividing by 3 gives Ishita's age as 12 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_f94e3f1bdbc8"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Tessa and Riya share $88 in the ratio 5:3.\nHow much does Tessa receive?",
+      "options": [
+        "$55",
+        "$22",
+        "$33",
+        "$66"
+      ],
+      "correct_index": 0,
+      "explanation": "Total parts = 5+3 = 8. One part = 88/8 = $11. Tessa's share = $55.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_aa95cc1dba46"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Min-Jun is currently 3 times as old as Diya.\nIn 2 years, Min-Jun will be 41 years old.\nHow old is Diya right now?",
+      "options": [
+        "19 yrs",
+        "13 yrs",
+        "39 yrs",
+        "15 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Min-Jun is currently 41 − 2 = 39. Dividing by 3 gives Diya's age as 13 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_d63577746a50"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Kabir is currently 3 times as old as Riya.\nIn 4 years, Kabir will be 46 years old.\nHow old is Riya right now?",
+      "options": [
+        "14 yrs",
+        "18 yrs",
+        "42 yrs",
+        "16 yrs"
+      ],
+      "correct_index": 0,
+      "explanation": "Kabir is currently 46 − 4 = 42. Dividing by 3 gives Riya's age as 14 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_5f5ed4498e68"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Geometric",
+      "question": "Find the next term in the series:\n\n5, 10, 20, 40,  ___",
+      "options": [
+        "80",
+        "110",
+        "60",
+        "90"
+      ],
+      "correct_index": 0,
+      "explanation": "Each term is multiplied by 2: 40 × 2 = 80.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_8dbd669bfe4e"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A ferry covers 108 km from Vancouver to Stockholm in 3 hours.\nWhat is its average speed?",
+      "options": [
+        "36 km/h",
+        "46 km/h",
+        "27 km/h",
+        "26 km/h"
+      ],
+      "correct_index": 0,
+      "explanation": "Speed = Distance / Time = 108 / 3 = 36 km/h.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_b4485146c8a4"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "An olive oil bottle is marked at $50 with a 30% discount.\nWhat is the sale price?",
+      "options": [
+        "$15",
+        "$35",
+        "$65",
+        "$40"
+      ],
+      "correct_index": 1,
+      "explanation": "Discount = 30% of $50 = $15. Sale price = 50 − 15 = $35.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_2d0cbd125cdc"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the warehouse, Chloe is 29th from the front and 16th from the back.\nHow many people are in the line?",
+      "options": [
+        "45",
+        "43",
+        "44",
+        "46"
+      ],
+      "correct_index": 2,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 29 + 16 − 1 = 44.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_37abda0b2336"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Emma is currently 2 times as old as Pooja.\nIn 2 years, Emma will be 34 years old.\nHow old is Pooja right now?",
+      "options": [
+        "18 yrs",
+        "16 yrs",
+        "32 yrs",
+        "25 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Emma is currently 34 − 2 = 32. Dividing by 2 gives Pooja's age as 16 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_9e9782ab4597"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Ji-Hoon and Dev share £133 in the ratio 3:4.\nHow much does Dev receive?",
+      "options": [
+        "£66",
+        "£19",
+        "£76",
+        "£95"
+      ],
+      "correct_index": 2,
+      "explanation": "Total parts = 3+4 = 7. One part = 133/7 = £19. Dev's share = £76.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_54d8f84cf4f6"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, WATER is written as XBUFS.\nHow is FRAME written in the same code?",
+      "options": [
+        "IUDPH",
+        "GSBNF",
+        "HTCOG",
+        "DPYKC"
+      ],
+      "correct_index": 1,
+      "explanation": "Each letter shifts 1 place(s) forward in the alphabet, turning FRAME into GSBNF.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_df73d944cf5d"
+    },
+    {
+      "topic": "Classification",
+      "subtopic": "Odd One Out",
+      "question": "Choose the odd one out from the four terms:",
+      "options": [
+        "Tokyo",
+        "Lisbon",
+        "Seoul",
+        "Hanoi"
+      ],
+      "correct_index": 1,
+      "explanation": "Hanoi, Tokyo, Seoul are all Asian capitals, whereas Lisbon is not.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_588d9a42dadf"
     },
     {
       "topic": "Arithmetic",
       "subtopic": "Multi-Step Shopping",
-      "question": "Ethan buys 5 lunch box(s) at $17 each and 4 puzzle box(s) at $31 each.\nIf Ethan pays with $250, how much change is returned?",
+      "question": "Shreya buys 3 jacket(s) at ₹116 each and 3 keyboard(s) at ₹49 each.\nIf Shreya pays with ₹530, how much change is returned?",
       "options": [
-        "$202",
-        "$209",
-        "$41",
-        "$58"
+        "₹495",
+        "₹365",
+        "₹35",
+        "₹1"
       ],
       "correct_index": 2,
-      "explanation": "Total cost = (5×17) + (4×31) = $209. Change = $250 − $209 = $41.",
+      "explanation": "Total cost = (3×116) + (3×49) = ₹495. Change = ₹530 − ₹495 = ₹35.",
       "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_dc48f2494874"
-    },
-    {
-      "topic": "Blood Relations",
-      "subtopic": "Family Tree (NTSE)",
-      "question": "Nandini is married to Jonas. Yusuf is Jonas's brother.\nHow is Yusuf related to Nandini?",
-      "options": [
-        "Son",
-        "Brother-in-law",
-        "Uncle",
-        "Cousin"
-      ],
-      "correct_index": 1,
-      "explanation": "A spouse's brother is a brother-in-law.",
-      "estimated_seconds": 28,
-      "source": "evergreen",
-      "uid": "me_d07464321a2d"
-    },
-    {
-      "topic": "Algebra",
-      "subtopic": "Age Word Problem",
-      "question": "Amara is currently 4 times as old as Rahul.\nIn 2 years, Amara will be 26 years old.\nHow old is Rahul right now?",
-      "options": [
-        "8 yrs",
-        "24 yrs",
-        "4 yrs",
-        "6 yrs"
-      ],
-      "correct_index": 3,
-      "explanation": "Amara is currently 26 − 2 = 24. Dividing by 4 gives Rahul's age as 6 years.",
-      "estimated_seconds": 30,
-      "source": "evergreen",
-      "uid": "me_27057253aeb9"
-    },
-    {
-      "topic": "Alphanumeric Series",
-      "subtopic": "NTSE MAT Pairs",
-      "question": "Find the next term in the series:\n\nGT,  HS,  IR,  JQ,  ___",
-      "options": [
-        "MN",
-        "KP",
-        "LP",
-        "KO"
-      ],
-      "correct_index": 1,
-      "explanation": "First letters advance by +1 and second letters are their reverse-alphabet partners (A↔Z, B↔Y, ...), giving KP.",
-      "estimated_seconds": 28,
-      "source": "evergreen",
-      "uid": "me_f4e46417993b"
-    },
-    {
-      "topic": "Algebra",
-      "subtopic": "Age Word Problem",
-      "question": "Rohan is currently 4 times as old as Pooja.\nIn 7 years, Rohan will be 47 years old.\nHow old is Pooja right now?",
-      "options": [
-        "12 yrs",
-        "17 yrs",
-        "10 yrs",
-        "40 yrs"
-      ],
-      "correct_index": 2,
-      "explanation": "Rohan is currently 47 − 7 = 40. Dividing by 4 gives Pooja's age as 10 years.",
-      "estimated_seconds": 30,
-      "source": "evergreen",
-      "uid": "me_0bcd4a999f8e"
-    },
-    {
-      "topic": "Percentages",
-      "subtopic": "Discount & Markup",
-      "question": "A cheese wheel is marked at ₹60 with a 15% discount.\nWhat is the sale price?",
-      "options": [
-        "₹9",
-        "₹56",
-        "₹51",
-        "₹69"
-      ],
-      "correct_index": 2,
-      "explanation": "Discount = 15% of ₹60 = ₹9. Sale price = 60 − 9 = ₹51.",
-      "estimated_seconds": 30,
-      "source": "evergreen",
-      "uid": "me_30e3bb9718b8"
-    },
-    {
-      "topic": "Ordering",
-      "subtopic": "Queue Ranking",
-      "question": "In a line at the studio, Hana is 30th from the front and 26th from the back.\nHow many people are in the line?",
-      "options": [
-        "56",
-        "57",
-        "54",
-        "55"
-      ],
-      "correct_index": 3,
-      "explanation": "Total = (Position from front + Position from back) − 1 = 30 + 26 − 1 = 55.",
-      "estimated_seconds": 25,
-      "source": "evergreen",
-      "uid": "me_e4f8467dc5d0"
-    },
-    {
-      "topic": "Alphanumeric Series",
-      "subtopic": "NTSE MAT Pairs",
-      "question": "Find the next term in the series:\n\nJ1,  M6,  P11,  S16,  ___",
-      "options": [
-        "V16",
-        "W21",
-        "V22",
-        "V21"
-      ],
-      "correct_index": 3,
-      "explanation": "Letters jump by +3 and numbers increase by +5, so the next term is V21.",
-      "estimated_seconds": 28,
-      "source": "evergreen",
-      "uid": "me_e9a1a2d5f50e"
-    },
-    {
-      "topic": "Coding",
-      "subtopic": "Letter Shift Cipher",
-      "question": "In a secret code, WATER is written as ZDWHU.\nHow is LOGIC written in the same code?",
-      "options": [
-        "JMEGA",
-        "ORJLF",
-        "KNFHB",
-        "NQIKE"
-      ],
-      "correct_index": 1,
-      "explanation": "Each letter shifts 3 place(s) forward in the alphabet, turning LOGIC into ORJLF.",
-      "estimated_seconds": 35,
-      "source": "evergreen",
-      "uid": "me_9a63c464940d"
-    },
-    {
-      "topic": "Mensuration",
-      "subtopic": "Triangle Area",
-      "question": "A triangle has base 20 cm and height 5 cm.\nFind its area.",
-      "options": [
-        "70 cm²",
-        "50 cm²",
-        "100 cm²",
-        "25 cm²"
-      ],
-      "correct_index": 1,
-      "explanation": "Area = ½ × base × height = ½ × 20 × 5 = 50 cm².",
-      "estimated_seconds": 24,
-      "source": "evergreen",
-      "uid": "me_de31d6f3448d"
+      "uid": "me_1d401743d210"
     },
     {
       "topic": "Number Series",
       "subtopic": "Alternating",
-      "question": "Find the next term in the series:\n\n18, 24, 22, 28,  ___",
+      "question": "Find the next term in the series:\n\n19, 29, 26, 36,  ___",
       "options": [
-        "27",
-        "31",
-        "28",
-        "26"
+        "25",
+        "29",
+        "45",
+        "33"
       ],
       "correct_index": 3,
-      "explanation": "Rule alternates +6, −2: 28 − 2 = 26.",
+      "explanation": "Rule alternates +10, −3: 36 − 3 = 33.",
       "estimated_seconds": 32,
       "source": "evergreen",
-      "uid": "me_b7c435c55831"
+      "uid": "me_6da327914c22"
     },
     {
-      "topic": "Blood Relations",
-      "subtopic": "Family Tree (NTSE)",
-      "question": "Pooja and Olivia are sisters. Suresh is Pooja's son.\nHow is Suresh related to Olivia?",
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Area",
+      "question": "A rectangular garden measures 15 m by 5 m.\nWhat is its area?",
       "options": [
-        "Nephew",
-        "Brother",
-        "Uncle",
-        "Cousin"
-      ],
-      "correct_index": 0,
-      "explanation": "Suresh is the son of Olivia's sister, so Suresh is Olivia's nephew.",
-      "estimated_seconds": 28,
-      "source": "evergreen",
-      "uid": "me_7e6c67737b33"
-    },
-    {
-      "topic": "Coding",
-      "subtopic": "Letter Shift Cipher",
-      "question": "In a secret code, SPACE is written as QNYAC.\nHow is BRAIN written in the same code?",
-      "options": [
-        "ZPYGL",
-        "CSBJO",
-        "YOXFK",
-        "EUDLQ"
-      ],
-      "correct_index": 0,
-      "explanation": "Each letter shifts 2 place(s) backward in the alphabet, turning BRAIN into ZPYGL.",
-      "estimated_seconds": 35,
-      "source": "evergreen",
-      "uid": "me_8f4104acbdde"
-    },
-    {
-      "topic": "Coding",
-      "subtopic": "Letter Shift Cipher",
-      "question": "In a secret code, PLANT is written as QMBOU.\nHow is RIVER written in the same code?",
-      "options": [
-        "PGTCP",
-        "SJWFS",
-        "ULYHU",
-        "OFSBO"
+        "90 m²",
+        "75 m²",
+        "20 m²",
+        "40 m²"
       ],
       "correct_index": 1,
-      "explanation": "Each letter shifts 1 place(s) forward in the alphabet, turning RIVER into SJWFS.",
-      "estimated_seconds": 35,
+      "explanation": "Area = length × width = 15 × 5 = 75 m².",
+      "estimated_seconds": 22,
       "source": "evergreen",
-      "uid": "me_9e5b649a6571"
+      "uid": "me_b5f772aa2335"
     },
     {
-      "topic": "Statistics",
-      "subtopic": "Missing Value for Mean",
-      "question": "Neha's first 3 quiz scores are: 76, 75, 60.\nWhat score is needed on test 4 to average exactly 68?",
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nB5,  D10,  F15,  H20,  ___",
       "options": [
-        "66",
-        "61",
-        "56",
-        "68"
+        "J20",
+        "J25",
+        "J26",
+        "K25"
       ],
       "correct_index": 1,
-      "explanation": "Required sum = 4 × 68 = 272. Current sum = 211. Needed = 272 − 211 = 61.",
-      "estimated_seconds": 35,
-      "source": "evergreen",
-      "uid": "me_4b2519f3707e"
-    },
-    {
-      "topic": "Blood Relations",
-      "subtopic": "Family Tree (NTSE)",
-      "question": "Lucas is Tessa's father. Hannah is Lucas's sister.\nHow is Hannah related to Tessa?",
-      "options": [
-        "Maternal Aunt",
-        "Mother",
-        "Sister",
-        "Paternal Aunt"
-      ],
-      "correct_index": 3,
-      "explanation": "Hannah is the sister of Tessa's father, so Hannah is the paternal aunt.",
+      "explanation": "Letters jump by +2 and numbers increase by +5, so the next term is J25.",
       "estimated_seconds": 28,
       "source": "evergreen",
-      "uid": "me_7059385ae7fa"
-    },
-    {
-      "topic": "Ordering",
-      "subtopic": "Queue Ranking",
-      "question": "In a line at the concert hall, Dev is 10th from the front and 9th from the back.\nHow many people are in the line?",
-      "options": [
-        "20",
-        "17",
-        "19",
-        "18"
-      ],
-      "correct_index": 3,
-      "explanation": "Total = (Position from front + Position from back) − 1 = 10 + 9 − 1 = 18.",
-      "estimated_seconds": 25,
-      "source": "evergreen",
-      "uid": "me_f262da18d22f"
+      "uid": "me_71f62e664c57"
     },
     {
       "topic": "Percentages",
       "subtopic": "Discount & Markup",
-      "question": "A flower bouquet is marked at €100 with a 10% discount.\nWhat is the sale price?",
+      "question": "A pen is marked at $120 with a 25% discount.\nWhat is the sale price?",
       "options": [
-        "€10",
-        "€90",
-        "€110",
-        "€95"
-      ],
-      "correct_index": 1,
-      "explanation": "Discount = 10% of €100 = €10. Sale price = 100 − 10 = €90.",
-      "estimated_seconds": 30,
-      "source": "evergreen",
-      "uid": "me_18e1babf5c4c"
-    },
-    {
-      "topic": "Mensuration",
-      "subtopic": "Triangle Area",
-      "question": "A triangle has base 14 cm and height 8 cm.\nFind its area.",
-      "options": [
-        "70 cm²",
-        "56 cm²",
-        "112 cm²",
-        "22 cm²"
-      ],
-      "correct_index": 1,
-      "explanation": "Area = ½ × base × height = ½ × 14 × 8 = 56 cm².",
-      "estimated_seconds": 24,
-      "source": "evergreen",
-      "uid": "me_53a0fa84ff8c"
-    },
-    {
-      "topic": "Ratios",
-      "subtopic": "Ratio Sharing",
-      "question": "Rahul and Sofia share £144 in the ratio 5:4.\nHow much does Sofia receive?",
-      "options": [
-        "£64",
-        "£80",
-        "£72",
-        "£16"
+        "$90",
+        "$30",
+        "$95",
+        "$150"
       ],
       "correct_index": 0,
-      "explanation": "Total parts = 5+4 = 9. One part = 144/9 = £16. Sofia's share = £64.",
+      "explanation": "Discount = 25% of $120 = $30. Sale price = 120 − 30 = $90.",
       "estimated_seconds": 30,
       "source": "evergreen",
-      "uid": "me_862737230be0"
+      "uid": "me_bf74b4216889"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Varun is Kofi's uncle. Aarav is Varun's son.\nHow is Aarav related to Kofi?",
+      "options": [
+        "Nephew",
+        "Uncle",
+        "Brother",
+        "Cousin"
+      ],
+      "correct_index": 3,
+      "explanation": "The child of one's uncle is a cousin.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_45c0c9aa44ca"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A delivery van travels from Cape Town to Chicago at 24 km/h for 5 hours.\nWhat distance does it cover?",
+      "options": [
+        "144 km",
+        "29 km",
+        "60 km",
+        "120 km"
+      ],
+      "correct_index": 3,
+      "explanation": "Distance = Speed × Time = 24 × 5 = 120 km.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_e785fa556e83"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Rishi is Siddharth's father. Zara is Rishi's sister.\nHow is Zara related to Siddharth?",
+      "options": [
+        "Sister",
+        "Mother",
+        "Maternal Aunt",
+        "Paternal Aunt"
+      ],
+      "correct_index": 3,
+      "explanation": "Zara is the sister of Siddharth's father, so Zara is the paternal aunt.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_c060975d1a26"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, TRAIN is written as RPYGL.\nHow is LOGIC written in the same code?",
+      "options": [
+        "KNFHB",
+        "NQIKE",
+        "JMEGA",
+        "MPHJD"
+      ],
+      "correct_index": 2,
+      "explanation": "Each letter shifts 2 place(s) backward in the alphabet, turning LOGIC into JMEGA.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_e0000a04656a"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Alternating",
+      "question": "Find the next term in the series:\n\n17, 28, 25, 36,  ___",
+      "options": [
+        "13",
+        "33",
+        "53",
+        "48"
+      ],
+      "correct_index": 1,
+      "explanation": "Rule alternates +11, −3: 36 − 3 = 33.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_c875b31a4977"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Jonas walks 8 km North, then turns and walks 15 km East.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "17 km",
+        "18 km",
+        "23 km",
+        "7 km"
+      ],
+      "correct_index": 0,
+      "explanation": "By Pythagoras' theorem: √(8² + 15²) = √289 = 17 km.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_f02e841d5e7b"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Arjun and Ethan are brothers. Zara is Arjun's daughter.\nHow is Zara related to Ethan?",
+      "options": [
+        "Sister",
+        "Niece",
+        "Cousin",
+        "Aunt"
+      ],
+      "correct_index": 1,
+      "explanation": "Zara is the daughter of Ethan's brother, so Zara is Ethan's niece.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_f294cb7a7d81"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A bicycle covers 180 km from Cairo to Singapore in 2 hours.\nWhat is its average speed?",
+      "options": [
+        "60 km/h",
+        "90 km/h",
+        "100 km/h",
+        "80 km/h"
+      ],
+      "correct_index": 1,
+      "explanation": "Speed = Distance / Time = 180 / 2 = 90 km/h.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_bc7c37743a9b"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Applications",
+      "question": "Two fountain jets pulse every 4 seconds and 6 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
+      "options": [
+        "10 sec",
+        "12 sec",
+        "2 sec",
+        "24 sec"
+      ],
+      "correct_index": 1,
+      "explanation": "LCM(4, 6) = 12 seconds.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_f3f9f4d97355"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Amelia walks 6 km South, then turns and walks 8 km East.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "12 km",
+        "2 km",
+        "10 km",
+        "14 km"
+      ],
+      "correct_index": 2,
+      "explanation": "By Pythagoras' theorem: √(6² + 8²) = √100 = 10 km.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_69048a2f9049"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Applications",
+      "question": "Two traffic lights flash every 12 seconds and 15 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
+      "options": [
+        "180 sec",
+        "27 sec",
+        "60 sec",
+        "3 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "LCM(12, 15) = 60 seconds.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_7946baf24e96"
     },
     {
       "topic": "Statistics",
       "subtopic": "Missing Value for Mean",
-      "question": "Rohan's first 3 quiz scores are: 75, 92, 60.\nWhat score is needed on test 4 to average exactly 76?",
+      "question": "Ji-Hoon's first 5 quiz scores are: 83, 69, 67, 73, 83.\nWhat score is needed on test 6 to average exactly 77?",
       "options": [
+        "92",
         "82",
-        "72",
         "77",
-        "76"
+        "87"
       ],
-      "correct_index": 2,
-      "explanation": "Required sum = 4 × 76 = 304. Current sum = 227. Needed = 304 − 227 = 77.",
+      "correct_index": 3,
+      "explanation": "Required sum = 6 × 77 = 462. Current sum = 375. Needed = 462 − 375 = 87.",
       "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_e3dca6398cba"
+      "uid": "me_8ca022e5e4e5"
     },
     {
-      "topic": "Directions",
-      "subtopic": "Compass & Turns",
-      "question": "Olivia starts facing South.\nOlivia turns about-face (180°), then turns right (90°).\nWhich direction is Olivia facing now?",
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Area",
+      "question": "A rectangular garden measures 17 m by 10 m.\nWhat is its area?",
       "options": [
-        "East",
-        "North",
-        "West",
-        "South"
+        "187 m²",
+        "54 m²",
+        "27 m²",
+        "170 m²"
       ],
-      "correct_index": 0,
-      "explanation": "Starting at South and applying the turns step by step leads to East.",
-      "estimated_seconds": 25,
+      "correct_index": 3,
+      "explanation": "Area = length × width = 17 × 10 = 170 m².",
+      "estimated_seconds": 22,
       "source": "evergreen",
-      "uid": "me_e0925cbeebb6"
+      "uid": "me_82cd49c4638e"
     },
     {
-      "topic": "Ordering",
-      "subtopic": "Queue Ranking",
-      "question": "In a line at the airport terminal, Zara is 18th from the front and 8th from the back.\nHow many people are in the line?",
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Aarav's first 3 quiz scores are: 91, 78, 72.\nWhat score is needed on test 4 to average exactly 75?",
       "options": [
-        "26",
-        "25",
-        "27",
-        "24"
+        "54",
+        "64",
+        "75",
+        "59"
       ],
-      "correct_index": 1,
-      "explanation": "Total = (Position from front + Position from back) − 1 = 18 + 8 − 1 = 25.",
-      "estimated_seconds": 25,
+      "correct_index": 3,
+      "explanation": "Required sum = 4 × 75 = 300. Current sum = 241. Needed = 300 − 241 = 59.",
+      "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_117ee9279754"
+      "uid": "me_ec74f49e6733"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Alternating",
+      "question": "Find the next term in the series:\n\n5, 13, 11, 19,  ___",
+      "options": [
+        "15",
+        "23",
+        "20",
+        "17"
+      ],
+      "correct_index": 3,
+      "explanation": "Rule alternates +8, −2: 19 − 2 = 17.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_10521fa0b5bc"
     },
     {
       "topic": "Ratios",
       "subtopic": "Ratio Sharing",
-      "question": "Jonas and Aanya share £232 in the ratio 3:5.\nHow much does Aanya receive?",
+      "question": "Aanya and Maya share £297 in the ratio 5:6.\nHow much does Maya receive?",
       "options": [
-        "£174",
-        "£116",
-        "£145",
-        "£58"
+        "£135",
+        "£189",
+        "£162",
+        "£148"
       ],
       "correct_index": 2,
-      "explanation": "Total parts = 3+5 = 8. One part = 232/8 = £29. Aanya's share = £145.",
+      "explanation": "Total parts = 5+6 = 11. One part = 297/11 = £27. Maya's share = £162.",
       "estimated_seconds": 30,
       "source": "evergreen",
-      "uid": "me_ec8965d9ba90"
+      "uid": "me_7db4bad67b16"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Diya's first 4 quiz scores are: 86, 92, 85, 64.\nWhat score is needed on test 5 to average exactly 78?",
+      "options": [
+        "63",
+        "58",
+        "78",
+        "68"
+      ],
+      "correct_index": 0,
+      "explanation": "Required sum = 5 × 78 = 390. Current sum = 327. Needed = 390 − 327 = 63.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_7171e99a577e"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Jonas's first 4 quiz scores are: 72, 59, 60, 77.\nWhat score is needed on test 5 to average exactly 69?",
+      "options": [
+        "82",
+        "72",
+        "77",
+        "69"
+      ],
+      "correct_index": 2,
+      "explanation": "Required sum = 5 × 69 = 345. Current sum = 268. Needed = 345 − 268 = 77.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_8b54d9995d3f"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Mateo's first 4 quiz scores are: 69, 94, 66, 80.\nWhat score is needed on test 5 to average exactly 75?",
+      "options": [
+        "66",
+        "75",
+        "71",
+        "61"
+      ],
+      "correct_index": 0,
+      "explanation": "Required sum = 5 × 75 = 375. Current sum = 309. Needed = 375 − 309 = 66.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_ffc4f5b89b8b"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Samuel's first 5 quiz scores are: 61, 90, 73, 66, 73.\nWhat score is needed on test 6 to average exactly 68?",
+      "options": [
+        "45",
+        "50",
+        "40",
+        "68"
+      ],
+      "correct_index": 0,
+      "explanation": "Required sum = 6 × 68 = 408. Current sum = 363. Needed = 408 − 363 = 45.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_0ec5b6947105"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Cube Volume",
+      "question": "What is the volume of a cube with edge length 5 cm?",
+      "options": [
+        "25 cm³",
+        "150 cm³",
+        "125 cm³",
+        "20 cm³"
+      ],
+      "correct_index": 2,
+      "explanation": "Volume = side³ = 5³ = 125 cm³.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_5ff6aedb3dd4"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Area",
+      "question": "A rectangular garden measures 10 m by 4 m.\nWhat is its area?",
+      "options": [
+        "14 m²",
+        "50 m²",
+        "40 m²",
+        "28 m²"
+      ],
+      "correct_index": 2,
+      "explanation": "Area = length × width = 10 × 4 = 40 m².",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_a12bddb7a5d8"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A bicycle covers 120 km between Montreal and Cape Town at 40 km/h.\nHow many hours does the trip take?",
+      "options": [
+        "2 hrs",
+        "4 hrs",
+        "5 hrs",
+        "3 hrs"
+      ],
+      "correct_index": 3,
+      "explanation": "Time = Distance / Speed = 120 / 40 = 3 hours.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_b610998cf5ab"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Perimeter",
+      "question": "A rectangular frame is 23 cm long and 16 cm wide.\nHow much trim is needed to go all the way around its perimeter?",
+      "options": [
+        "78 cm",
+        "368 cm",
+        "94 cm",
+        "39 cm"
+      ],
+      "correct_index": 0,
+      "explanation": "Perimeter = 2 × (23 + 16) = 78 cm.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_22235b51d489"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the bookshop, Suresh is 9th from the front and 36th from the back.\nHow many people are in the line?",
+      "options": [
+        "46",
+        "44",
+        "43",
+        "45"
+      ],
+      "correct_index": 1,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 9 + 36 − 1 = 44.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_dfe8ac498caf"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "An express coach covers 60 km between Prague and Austin at 30 km/h.\nHow many hours does the trip take?",
+      "options": [
+        "4 hrs",
+        "2 hrs",
+        "1 hrs",
+        "3 hrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Time = Distance / Speed = 60 / 30 = 2 hours.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_005d165ff958"
     },
     {
       "topic": "Number System",
@@ -476,9 +1468,9 @@
       "question": "Two ropes are 30 cm and 42 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
       "options": [
         "6 cm",
-        "3 cm",
         "7 cm",
-        "12 cm"
+        "12 cm",
+        "3 cm"
       ],
       "correct_index": 0,
       "explanation": "HCF(30, 42) = 6 cm.",
@@ -487,228 +1479,1764 @@
       "uid": "me_3568f5f98ad1"
     },
     {
-      "topic": "Statistics",
-      "subtopic": "Missing Value for Mean",
-      "question": "Vikram's first 5 quiz scores are: 59, 85, 86, 79, 62.\nWhat score is needed on test 6 to average exactly 72?",
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the bookshop, Vikram is 26th from the front and 25th from the back.\nHow many people are in the line?",
       "options": [
-        "66",
-        "61",
-        "72",
-        "56"
+        "49",
+        "50",
+        "52",
+        "51"
       ],
       "correct_index": 1,
-      "explanation": "Required sum = 6 × 72 = 432. Current sum = 371. Needed = 432 − 371 = 61.",
+      "explanation": "Total = (Position from front + Position from back) − 1 = 26 + 25 − 1 = 50.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_cab424790a53"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Kenji buys 2 coffee mug(s) at €9 each and 2 towel(s) at €18 each.\nIf Kenji pays with €100, how much change is returned?",
+      "options": [
+        "€54",
+        "€28",
+        "€73",
+        "€46"
+      ],
+      "correct_index": 3,
+      "explanation": "Total cost = (2×9) + (2×18) = €54. Change = €100 − €54 = €46.",
       "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_63aaf35372d9"
+      "uid": "me_44e80faefacf"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Neha is married to Diego. Ji-Hoon is Diego's brother.\nHow is Ji-Hoon related to Neha?",
+      "options": [
+        "Uncle",
+        "Brother-in-law",
+        "Cousin",
+        "Son"
+      ],
+      "correct_index": 1,
+      "explanation": "A spouse's brother is a brother-in-law.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_23c586be40f9"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A scooter travels from Cape Town to Manila at 24 km/h for 3 hours.\nWhat distance does it cover?",
+      "options": [
+        "36 km",
+        "27 km",
+        "72 km",
+        "96 km"
+      ],
+      "correct_index": 2,
+      "explanation": "Distance = Speed × Time = 24 × 3 = 72 km.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_d0480e1658e1"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Squares",
+      "question": "Find the next term in the series:\n\n13, 22, 33, 46,  ___",
+      "options": [
+        "46",
+        "81",
+        "61",
+        "41"
+      ],
+      "correct_index": 2,
+      "explanation": "Terms follow n² − 3 starting at n=4: (8)² + (-3) = 61.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_72b8b2df45b2"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nC5,  E9,  G13,  I17,  ___",
+      "options": [
+        "K21",
+        "L21",
+        "K22",
+        "K17"
+      ],
+      "correct_index": 0,
+      "explanation": "Letters jump by +2 and numbers increase by +4, so the next term is K21.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_eb656ef038b6"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nJ4,  L9,  N14,  P19,  ___",
+      "options": [
+        "R25",
+        "S24",
+        "R19",
+        "R24"
+      ],
+      "correct_index": 3,
+      "explanation": "Letters jump by +2 and numbers increase by +5, so the next term is R24.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_6ae6b211a0d1"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, CLOCK is written as ENQEM.\nHow is PLANT written in the same code?",
+      "options": [
+        "OKZMS",
+        "RNCPV",
+        "TPERX",
+        "MIXKQ"
+      ],
+      "correct_index": 1,
+      "explanation": "Each letter shifts 2 place(s) forward in the alphabet, turning PLANT into RNCPV.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_b7fb456f9565"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "HCF Applications",
+      "question": "Two ropes are 18 cm and 24 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
+      "options": [
+        "7 cm",
+        "12 cm",
+        "3 cm",
+        "6 cm"
+      ],
+      "correct_index": 3,
+      "explanation": "HCF(18, 24) = 6 cm.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_f72074368e71"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Nikhil is currently 2 times as old as Arjun.\nIn 5 years, Nikhil will be 35 years old.\nHow old is Arjun right now?",
+      "options": [
+        "20 yrs",
+        "15 yrs",
+        "17 yrs",
+        "30 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Nikhil is currently 35 − 5 = 30. Dividing by 2 gives Arjun's age as 15 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_9c7977c622e1"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Daniel's first 3 quiz scores are: 61, 72, 81.\nWhat score is needed on test 4 to average exactly 70?",
+      "options": [
+        "66",
+        "70",
+        "61",
+        "71"
+      ],
+      "correct_index": 0,
+      "explanation": "Required sum = 4 × 70 = 280. Current sum = 214. Needed = 280 − 214 = 66.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_7b83e1056f3c"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Perimeter",
+      "question": "A rectangular frame is 14 cm long and 7 cm wide.\nHow much trim is needed to go all the way around its perimeter?",
+      "options": [
+        "49 cm",
+        "42 cm",
+        "21 cm",
+        "98 cm"
+      ],
+      "correct_index": 1,
+      "explanation": "Perimeter = 2 × (14 + 7) = 42 cm.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_a659a3c6a4ff"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Farah is currently 4 times as old as Riya.\nIn 5 years, Farah will be 25 years old.\nHow old is Riya right now?",
+      "options": [
+        "5 yrs",
+        "20 yrs",
+        "7 yrs",
+        "10 yrs"
+      ],
+      "correct_index": 0,
+      "explanation": "Farah is currently 25 − 5 = 20. Dividing by 4 gives Riya's age as 5 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_ba0af6b3a2f8"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Triangle Area",
+      "question": "A triangle has base 12 cm and height 6 cm.\nFind its area.",
+      "options": [
+        "36 cm²",
+        "48 cm²",
+        "72 cm²",
+        "18 cm²"
+      ],
+      "correct_index": 0,
+      "explanation": "Area = ½ × base × height = ½ × 12 × 6 = 36 cm².",
+      "estimated_seconds": 24,
+      "source": "evergreen",
+      "uid": "me_709176d1f7ad"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Aarav buys 3 blanket(s) at £35 each and 4 blender(s) at £100 each.\nIf Aarav pays with £550, how much change is returned?",
+      "options": [
+        "£1",
+        "£415",
+        "£80",
+        "£45"
+      ],
+      "correct_index": 3,
+      "explanation": "Total cost = (3×35) + (4×100) = £505. Change = £550 − £505 = £45.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_a48d5a0acc17"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Wei walks 10 m North, then turns and walks 24 m East.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "28 m",
+        "14 m",
+        "26 m",
+        "34 m"
+      ],
+      "correct_index": 2,
+      "explanation": "By Pythagoras' theorem: √(10² + 24²) = √676 = 26 m.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_6df9ea7ff399"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, SPACE is written as TQBDF.\nHow is CLOUD written in the same code?",
+      "options": [
+        "AJMSB",
+        "ENQWF",
+        "DMPVE",
+        "GPSYH"
+      ],
+      "correct_index": 2,
+      "explanation": "Each letter shifts 1 place(s) forward in the alphabet, turning CLOUD into DMPVE.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_21c6ebe668f0"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "HCF Applications",
+      "question": "Two ropes are 18 cm and 30 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
+      "options": [
+        "12 cm",
+        "6 cm",
+        "3 cm",
+        "2 cm"
+      ],
+      "correct_index": 1,
+      "explanation": "HCF(18, 30) = 6 cm.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_72509d4ccc0d"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Lucas is Zara's father. Sneha is Lucas's mother.\nHow is Sneha related to Zara?",
+      "options": [
+        "Sister",
+        "Aunt",
+        "Paternal Grandmother",
+        "Mother"
+      ],
+      "correct_index": 2,
+      "explanation": "Sneha is the mother of Zara's father, making Sneha the paternal grandmother.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_09324e2656d1"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Mei is currently 3 times as old as Kavya.\nIn 6 years, Mei will be 54 years old.\nHow old is Kavya right now?",
+      "options": [
+        "48 yrs",
+        "18 yrs",
+        "22 yrs",
+        "16 yrs"
+      ],
+      "correct_index": 3,
+      "explanation": "Mei is currently 54 − 6 = 48. Dividing by 3 gives Kavya's age as 16 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_0b976d272cb3"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Sofia and Ishita share $270 in the ratio 4:5.\nHow much does Sofia receive?",
+      "options": [
+        "$150",
+        "$120",
+        "$135",
+        "$30"
+      ],
+      "correct_index": 1,
+      "explanation": "Total parts = 4+5 = 9. One part = 270/9 = $30. Sofia's share = $120.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_a8600ba6a489"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A kettle is marked at ₹100 with a 10% discount.\nWhat is the sale price?",
+      "options": [
+        "₹95",
+        "₹10",
+        "₹110",
+        "₹90"
+      ],
+      "correct_index": 3,
+      "explanation": "Discount = 10% of ₹100 = ₹10. Sale price = 100 − 10 = ₹90.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_3f337762a5ca"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, TRAIN is written as USBJO.\nHow is SOLAR written in the same code?",
+      "options": [
+        "TPMBS",
+        "UQNCT",
+        "WSPEV",
+        "RNKZQ"
+      ],
+      "correct_index": 0,
+      "explanation": "Each letter shifts 1 place(s) forward in the alphabet, turning SOLAR into TPMBS.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_1d44e599ec56"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "HCF Applications",
+      "question": "Two ropes are 12 cm and 20 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
+      "options": [
+        "4 cm",
+        "9 cm",
+        "8 cm",
+        "2 cm"
+      ],
+      "correct_index": 0,
+      "explanation": "HCF(12, 20) = 4 cm.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_75462f59982d"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A bicycle covers 400 km between Mumbai and Vienna at 80 km/h.\nHow many hours does the trip take?",
+      "options": [
+        "4 hrs",
+        "5 hrs",
+        "7 hrs",
+        "6 hrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Time = Distance / Speed = 400 / 80 = 5 hours.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_896fa3da4394"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Compass & Turns",
+      "question": "Nadia starts facing South.\nNadia turns left (90°), then turns about-face (180°), then turns about-face (180°).\nWhich direction is Nadia facing now?",
+      "options": [
+        "East",
+        "West",
+        "South",
+        "North"
+      ],
+      "correct_index": 0,
+      "explanation": "Starting at South and applying the turns step by step leads to East.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_510565ed00b7"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A bus covers 180 km between San Diego and Chennai at 30 km/h.\nHow many hours does the trip take?",
+      "options": [
+        "8 hrs",
+        "7 hrs",
+        "5 hrs",
+        "6 hrs"
+      ],
+      "correct_index": 3,
+      "explanation": "Time = Distance / Speed = 180 / 30 = 6 hours.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_33919ca0ece4"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the concert hall, Kavya is 14th from the front and 7th from the back.\nHow many people are in the line?",
+      "options": [
+        "22",
+        "20",
+        "19",
+        "21"
+      ],
+      "correct_index": 1,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 14 + 7 − 1 = 20.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_cd7307b8f84f"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A sketchbook is marked at $110 with a 5% discount.\nWhat is the sale price?",
+      "options": [
+        "$110",
+        "$105",
+        "$5",
+        "$115"
+      ],
+      "correct_index": 1,
+      "explanation": "Discount = 5% of $110 = $5. Sale price = 110 − 5 = $105.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_aade1268adc4"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A scarf costs ₹40. Its price increases by 10%.\nWhat is the new price?",
+      "options": [
+        "₹44",
+        "₹4",
+        "₹36",
+        "₹49"
+      ],
+      "correct_index": 0,
+      "explanation": "10% of ₹40 is ₹4. New price = 40 + 4 = ₹44.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_6e33f9dc34b0"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Dev walks 28 km South, then turns and walks 96 km East.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "68 km",
+        "100 km",
+        "124 km",
+        "104 km"
+      ],
+      "correct_index": 1,
+      "explanation": "By Pythagoras' theorem: √(28² + 96²) = √10000 = 100 km.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_8e24f8958e79"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Ji-Hoon is Hana's father. Sneha is Ji-Hoon's mother.\nHow is Sneha related to Hana?",
+      "options": [
+        "Aunt",
+        "Paternal Grandmother",
+        "Mother",
+        "Sister"
+      ],
+      "correct_index": 1,
+      "explanation": "Sneha is the mother of Hana's father, making Sneha the paternal grandmother.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_bd17beddd996"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, WATER is written as XBUFS.\nHow is CLOCK written in the same code?",
+      "options": [
+        "DMPDL",
+        "GPSGO",
+        "FORFN",
+        "ENQEM"
+      ],
+      "correct_index": 0,
+      "explanation": "Each letter shifts 1 place(s) forward in the alphabet, turning CLOCK into DMPDL.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_8d59ee4c94fe"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Omar's first 5 quiz scores are: 83, 88, 91, 59, 70.\nWhat score is needed on test 6 to average exactly 79?",
+      "options": [
+        "79",
+        "88",
+        "78",
+        "83"
+      ],
+      "correct_index": 3,
+      "explanation": "Required sum = 6 × 79 = 474. Current sum = 391. Needed = 474 − 391 = 83.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_aad8d84fa7d8"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Mateo buys 4 bookshelf(s) at €118 each and 2 water bottle(s) at €23 each.\nIf Mateo pays with €560, how much change is returned?",
+      "options": [
+        "€518",
+        "€160",
+        "€42",
+        "€419"
+      ],
+      "correct_index": 2,
+      "explanation": "Total cost = (4×118) + (2×23) = €518. Change = €560 − €518 = €42.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_ae66cbc3e555"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Nikhil's first 5 quiz scores are: 58, 84, 70, 82, 78.\nWhat score is needed on test 6 to average exactly 71?",
+      "options": [
+        "54",
+        "49",
+        "59",
+        "71"
+      ],
+      "correct_index": 0,
+      "explanation": "Required sum = 6 × 71 = 426. Current sum = 372. Needed = 426 − 372 = 54.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_368dc52eb279"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "HCF Applications",
+      "question": "Two ropes are 12 cm and 18 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
+      "options": [
+        "12 cm",
+        "3 cm",
+        "6 cm",
+        "11 cm"
+      ],
+      "correct_index": 2,
+      "explanation": "HCF(12, 18) = 6 cm.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_53f950138aaa"
     },
     {
       "topic": "Number System",
       "subtopic": "LCM Applications",
-      "question": "Two school bells ring every 10 seconds and 15 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
+      "question": "Two school bells ring every 9 seconds and 12 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
       "options": [
-        "5 sec",
+        "21 sec",
+        "108 sec",
+        "36 sec",
+        "3 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "LCM(9, 12) = 36 seconds.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_0f6b0c79b7c3"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Geometric",
+      "question": "Find the next term in the series:\n\n6, 12, 24, 48,  ___",
+      "options": [
+        "101",
+        "102",
+        "96",
+        "93"
+      ],
+      "correct_index": 2,
+      "explanation": "Each term is multiplied by 2: 48 × 2 = 96.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_fb9b7bdddd77"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Olivia's first 3 quiz scores are: 85, 84, 66.\nWhat score is needed on test 4 to average exactly 81?",
+      "options": [
+        "89",
+        "94",
+        "81",
+        "84"
+      ],
+      "correct_index": 0,
+      "explanation": "Required sum = 4 × 81 = 324. Current sum = 235. Needed = 324 − 235 = 89.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_68be712772a5"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Manish and Marco share ₹276 in the ratio 5:7.\nHow much does Manish receive?",
+      "options": [
+        "₹115",
+        "₹138",
+        "₹161",
+        "₹46"
+      ],
+      "correct_index": 0,
+      "explanation": "Total parts = 5+7 = 12. One part = 276/12 = ₹23. Manish's share = ₹115.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_0edb0310563b"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Lucas and Arjun share £155 in the ratio 3:2.\nHow much does Lucas receive?",
+      "options": [
+        "£62",
+        "£93",
+        "£124",
+        "£31"
+      ],
+      "correct_index": 1,
+      "explanation": "Total parts = 3+2 = 5. One part = 155/5 = £31. Lucas's share = £93.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_8ad5bb309b63"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Sofia's first 5 quiz scores are: 89, 87, 68, 72, 63.\nWhat score is needed on test 6 to average exactly 77?",
+      "options": [
+        "88",
+        "77",
+        "78",
+        "83"
+      ],
+      "correct_index": 3,
+      "explanation": "Required sum = 6 × 77 = 462. Current sum = 379. Needed = 462 − 379 = 83.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_21d8ef7f6cfa"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Applications",
+      "question": "Two traffic lights flash every 10 seconds and 15 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
+      "options": [
+        "150 sec",
         "25 sec",
         "30 sec",
-        "150 sec"
+        "5 sec"
       ],
       "correct_index": 2,
       "explanation": "LCM(10, 15) = 30 seconds.",
       "estimated_seconds": 30,
       "source": "evergreen",
-      "uid": "me_ef36e1cedc06"
-    },
-    {
-      "topic": "Directions",
-      "subtopic": "Compass & Turns",
-      "question": "Vikram starts facing North.\nVikram turns right (90°), then turns right (90°).\nWhich direction is Vikram facing now?",
-      "options": [
-        "North",
-        "West",
-        "South",
-        "East"
-      ],
-      "correct_index": 2,
-      "explanation": "Starting at North and applying the turns step by step leads to South.",
-      "estimated_seconds": 25,
-      "source": "evergreen",
-      "uid": "me_d699c6a2647b"
-    },
-    {
-      "topic": "Classification",
-      "subtopic": "Odd One Out",
-      "question": "Choose the odd one out from the four terms:",
-      "options": [
-        "Android",
-        "Edge",
-        "Chrome",
-        "Safari"
-      ],
-      "correct_index": 0,
-      "explanation": "Chrome, Safari, Edge are all Web browsers, whereas Android is not.",
-      "estimated_seconds": 22,
-      "source": "evergreen",
-      "uid": "me_588d9a42dadf"
-    },
-    {
-      "topic": "Arithmetic",
-      "subtopic": "Multi-Step Shopping",
-      "question": "Hana buys 5 scarf(s) at €19 each and 3 tripod(s) at €35 each.\nIf Hana pays with €220, how much change is returned?",
-      "options": [
-        "€166",
-        "€39",
-        "€200",
-        "€20"
-      ],
-      "correct_index": 3,
-      "explanation": "Total cost = (5×19) + (3×35) = €200. Change = €220 − €200 = €20.",
-      "estimated_seconds": 35,
-      "source": "evergreen",
-      "uid": "me_8b35929fb428"
+      "uid": "me_fbd06d02d996"
     },
     {
       "topic": "Mensuration",
       "subtopic": "Rectangle Area",
-      "question": "A rectangular garden measures 15 m by 5 m.\nWhat is its area?",
+      "question": "A rectangular garden measures 21 m by 16 m.\nWhat is its area?",
       "options": [
-        "75 m²",
-        "40 m²",
-        "20 m²",
-        "90 m²"
+        "336 m²",
+        "37 m²",
+        "74 m²",
+        "357 m²"
       ],
       "correct_index": 0,
-      "explanation": "Area = length × width = 15 × 5 = 75 m².",
+      "explanation": "Area = length × width = 21 × 16 = 336 m².",
       "estimated_seconds": 22,
       "source": "evergreen",
-      "uid": "me_b5f772aa2335"
+      "uid": "me_77fcb07a93ea"
     },
     {
-      "topic": "Number System",
-      "subtopic": "LCM Applications",
-      "question": "Two school bells ring every 15 seconds and 20 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
+      "topic": "Number Series",
+      "subtopic": "Diff Step",
+      "question": "Find the next term in the series:\n\n11, 15, 23, 35,  ___",
       "options": [
-        "5 sec",
-        "60 sec",
-        "300 sec",
-        "35 sec"
-      ],
-      "correct_index": 1,
-      "explanation": "LCM(15, 20) = 60 seconds.",
-      "estimated_seconds": 30,
-      "source": "evergreen",
-      "uid": "me_54612182d9a1"
-    },
-    {
-      "topic": "Algebra",
-      "subtopic": "Age Word Problem",
-      "question": "Rahul is currently 4 times as old as Mei.\nIn 8 years, Rahul will be 56 years old.\nHow old is Mei right now?",
-      "options": [
-        "12 yrs",
-        "14 yrs",
-        "48 yrs",
-        "20 yrs"
+        "51",
+        "55",
+        "59",
+        "43"
       ],
       "correct_index": 0,
-      "explanation": "Rahul is currently 56 − 8 = 48. Dividing by 4 gives Mei's age as 12 years.",
-      "estimated_seconds": 30,
+      "explanation": "Differences grow by 4 each step (4, 8, 12, 16): 35 + 16 = 51.",
+      "estimated_seconds": 32,
       "source": "evergreen",
-      "uid": "me_a12186f6953f"
+      "uid": "me_10d0ac43b022"
     },
     {
-      "topic": "Motion",
-      "subtopic": "Speed Distance Time",
-      "question": "An electric bike travels from Seoul to Denver at 72 km/h for 5 hours.\nWhat distance does it cover?",
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Priya's first 3 quiz scores are: 79, 89, 83.\nWhat score is needed on test 4 to average exactly 74?",
       "options": [
-        "432 km",
-        "180 km",
-        "360 km",
-        "77 km"
-      ],
-      "correct_index": 2,
-      "explanation": "Distance = Speed × Time = 72 × 5 = 360 km.",
-      "estimated_seconds": 28,
-      "source": "evergreen",
-      "uid": "me_0f54871d08b4"
-    },
-    {
-      "topic": "Motion",
-      "subtopic": "Speed Distance Time",
-      "question": "An express coach covers 120 km from Vienna to Zurich in 3 hours.\nWhat is its average speed?",
-      "options": [
-        "40 km/h",
-        "36 km/h",
-        "50 km/h",
-        "30 km/h"
+        "45",
+        "74",
+        "40",
+        "50"
       ],
       "correct_index": 0,
-      "explanation": "Speed = Distance / Time = 120 / 3 = 40 km/h.",
-      "estimated_seconds": 28,
+      "explanation": "Required sum = 4 × 74 = 296. Current sum = 251. Needed = 296 − 251 = 45.",
+      "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_37321996de10"
-    },
-    {
-      "topic": "Percentages",
-      "subtopic": "Discount & Markup",
-      "question": "A yoga mat is marked at ₹100 with a 15% discount.\nWhat is the sale price?",
-      "options": [
-        "₹15",
-        "₹115",
-        "₹85",
-        "₹90"
-      ],
-      "correct_index": 2,
-      "explanation": "Discount = 15% of ₹100 = ₹15. Sale price = 100 − 15 = ₹85.",
-      "estimated_seconds": 30,
-      "source": "evergreen",
-      "uid": "me_ad61f714a52b"
-    },
-    {
-      "topic": "Algebra",
-      "subtopic": "Age Word Problem",
-      "question": "Suresh is currently 2 times as old as Nadia.\nIn 7 years, Suresh will be 39 years old.\nHow old is Nadia right now?",
-      "options": [
-        "18 yrs",
-        "32 yrs",
-        "23 yrs",
-        "16 yrs"
-      ],
-      "correct_index": 3,
-      "explanation": "Suresh is currently 39 − 7 = 32. Dividing by 2 gives Nadia's age as 16 years.",
-      "estimated_seconds": 30,
-      "source": "evergreen",
-      "uid": "me_162fdfaf4671"
-    },
-    {
-      "topic": "Alphanumeric Series",
-      "subtopic": "NTSE MAT Pairs",
-      "question": "Find the next term in the series:\n\nKP,  LO,  MN,  NM,  ___",
-      "options": [
-        "OL",
-        "QJ",
-        "PL",
-        "OK"
-      ],
-      "correct_index": 0,
-      "explanation": "First letters advance by +1 and second letters are their reverse-alphabet partners (A↔Z, B↔Y, ...), giving OL.",
-      "estimated_seconds": 28,
-      "source": "evergreen",
-      "uid": "me_0c7e1e92eb7e"
+      "uid": "me_567f137e111e"
     },
     {
       "topic": "Coding",
       "subtopic": "Letter Shift Cipher",
-      "question": "In a secret code, SOLAR is written as VRODU.\nHow is WATER written in the same code?",
+      "question": "In a secret code, PLANT is written as OKZMS.\nHow is LOGIC written in the same code?",
       "options": [
-        "TXQBO",
-        "XBUFS",
-        "ZDWHU",
-        "YCVGT"
+        "PSKMG",
+        "KNFHB",
+        "JMEGA",
+        "NQIKE"
       ],
-      "correct_index": 2,
-      "explanation": "Each letter shifts 3 place(s) forward in the alphabet, turning WATER into ZDWHU.",
+      "correct_index": 1,
+      "explanation": "Each letter shifts 1 place(s) backward in the alphabet, turning LOGIC into KNFHB.",
       "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_29bebaf7812c"
+      "uid": "me_d37e626dfce8"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A car travels from Bengaluru to Austin at 40 km/h for 5 hours.\nWhat distance does it cover?",
+      "options": [
+        "100 km",
+        "240 km",
+        "200 km",
+        "45 km"
+      ],
+      "correct_index": 2,
+      "explanation": "Distance = Speed × Time = 40 × 5 = 200 km.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_eecc92d1e2e3"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Manish is Siddharth's father. Isabella is Manish's sister.\nHow is Isabella related to Siddharth?",
+      "options": [
+        "Sister",
+        "Paternal Aunt",
+        "Maternal Aunt",
+        "Mother"
+      ],
+      "correct_index": 1,
+      "explanation": "Isabella is the sister of Siddharth's father, so Isabella is the paternal aunt.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_9ab5ca6f322a"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Diff Step",
+      "question": "Find the next term in the series:\n\n5, 10, 20, 35,  ___",
+      "options": [
+        "55",
+        "46",
+        "67",
+        "52"
+      ],
+      "correct_index": 0,
+      "explanation": "Differences grow by 5 each step (5, 10, 15, 20): 35 + 20 = 55.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_5ecae01ecc75"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the bookshop, Tessa is 12th from the front and 47th from the back.\nHow many people are in the line?",
+      "options": [
+        "58",
+        "57",
+        "60",
+        "59"
+      ],
+      "correct_index": 0,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 12 + 47 − 1 = 58.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_1ae74ca0333b"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A train covers 48 km between Madrid and Lisbon at 24 km/h.\nHow many hours does the trip take?",
+      "options": [
+        "2 hrs",
+        "3 hrs",
+        "4 hrs",
+        "1 hrs"
+      ],
+      "correct_index": 0,
+      "explanation": "Time = Distance / Speed = 48 / 24 = 2 hours.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_bfd126d4a554"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Nadia is Leo's mother. Aarav is Nadia's father.\nHow is Aarav related to Leo?",
+      "options": [
+        "Father",
+        "Brother",
+        "Maternal Grandfather",
+        "Uncle"
+      ],
+      "correct_index": 2,
+      "explanation": "Aarav is the father of Leo's mother, making Aarav the maternal grandfather.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_820ccb7eab6e"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Applications",
+      "question": "Two traffic lights flash every 4 seconds and 6 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
+      "options": [
+        "12 sec",
+        "10 sec",
+        "24 sec",
+        "2 sec"
+      ],
+      "correct_index": 0,
+      "explanation": "LCM(4, 6) = 12 seconds.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_11026506c675"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Grace buys 4 apple basket(s) at €13 each and 2 umbrella(s) at €12 each.\nIf Grace pays with €120, how much change is returned?",
+      "options": [
+        "€44",
+        "€95",
+        "€57",
+        "€32"
+      ],
+      "correct_index": 0,
+      "explanation": "Total cost = (4×13) + (2×12) = €76. Change = €120 − €76 = €44.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_1f7246500b9e"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A jacket is marked at $110 with a 40% discount.\nWhat is the sale price?",
+      "options": [
+        "$66",
+        "$71",
+        "$154",
+        "$44"
+      ],
+      "correct_index": 0,
+      "explanation": "Discount = 40% of $110 = $44. Sale price = 110 − 44 = $66.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_04d0c625617d"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nC10,  E15,  G20,  I25,  ___",
+      "options": [
+        "K31",
+        "K30",
+        "L30",
+        "K25"
+      ],
+      "correct_index": 1,
+      "explanation": "Letters jump by +2 and numbers increase by +5, so the next term is K30.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_ffe380a73e2c"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nDW,  EV,  FU,  GT,  ___",
+      "options": [
+        "JQ",
+        "IS",
+        "HR",
+        "HS"
+      ],
+      "correct_index": 3,
+      "explanation": "First letters advance by +1 and second letters are their reverse-alphabet partners (A↔Z, B↔Y, ...), giving HS.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_8b8a22b1399a"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A train covers 100 km from Auckland to Cape Town in 2 hours.\nWhat is its average speed?",
+      "options": [
+        "33 km/h",
+        "60 km/h",
+        "50 km/h",
+        "40 km/h"
+      ],
+      "correct_index": 2,
+      "explanation": "Speed = Distance / Time = 100 / 2 = 50 km/h.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_9be333c24f31"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Chloe buys 2 umbrella(s) at ₹17 each and 3 mouse(s) at ₹21 each.\nIf Chloe pays with ₹120, how much change is returned?",
+      "options": [
+        "₹97",
+        "₹23",
+        "₹40",
+        "₹82"
+      ],
+      "correct_index": 1,
+      "explanation": "Total cost = (2×17) + (3×21) = ₹97. Change = ₹120 − ₹97 = ₹23.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_9b90c94a5e78"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Diya and Rahul share £110 in the ratio 7:3.\nHow much does Rahul receive?",
+      "options": [
+        "£55",
+        "£44",
+        "£77",
+        "£33"
+      ],
+      "correct_index": 3,
+      "explanation": "Total parts = 7+3 = 10. One part = 110/10 = £11. Rahul's share = £33.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_561f63ee8b8d"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Diff Step",
+      "question": "Find the next term in the series:\n\n12, 17, 27, 42,  ___",
+      "options": [
+        "50",
+        "62",
+        "53",
+        "77"
+      ],
+      "correct_index": 1,
+      "explanation": "Differences grow by 5 each step (5, 10, 15, 20): 42 + 20 = 62.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_ae9696518f86"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Diff Step",
+      "question": "Find the next term in the series:\n\n11, 14, 20, 29,  ___",
+      "options": [
+        "32",
+        "41",
+        "56",
+        "47"
+      ],
+      "correct_index": 1,
+      "explanation": "Differences grow by 3 each step (3, 6, 9, 12): 29 + 12 = 41.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_76049c1114be"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the art museum, Layla is 20th from the front and 15th from the back.\nHow many people are in the line?",
+      "options": [
+        "34",
+        "36",
+        "33",
+        "35"
+      ],
+      "correct_index": 0,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 20 + 15 − 1 = 34.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_eca69009a13b"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Riya buys 2 sketchbook(s) at $20 each and 2 helmet(s) at $28 each.\nIf Riya pays with $140, how much change is returned?",
+      "options": [
+        "$44",
+        "$92",
+        "$96",
+        "$16"
+      ],
+      "correct_index": 0,
+      "explanation": "Total cost = (2×20) + (2×28) = $96. Change = $140 − $96 = $44.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_02eaea319e04"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A helmet is marked at £60 with a 25% discount.\nWhat is the sale price?",
+      "options": [
+        "£15",
+        "£75",
+        "£50",
+        "£45"
+      ],
+      "correct_index": 3,
+      "explanation": "Discount = 25% of £60 = £15. Sale price = 60 − 15 = £45.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_0aa278adee97"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A yoga mat costs £80. Its price increases by 15%.\nWhat is the new price?",
+      "options": [
+        "£97",
+        "£68",
+        "£92",
+        "£12"
+      ],
+      "correct_index": 2,
+      "explanation": "15% of £80 is £12. New price = 80 + 12 = £92.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_481d827168ff"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Alternating",
+      "question": "Find the next term in the series:\n\n13, 20, 17, 24,  ___",
+      "options": [
+        "21",
+        "23",
+        "13",
+        "15"
+      ],
+      "correct_index": 0,
+      "explanation": "Rule alternates +7, −3: 24 − 3 = 21.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_be6eda523108"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "HCF Applications",
+      "question": "Two ropes are 24 cm and 40 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
+      "options": [
+        "10 cm",
+        "4 cm",
+        "8 cm",
+        "16 cm"
+      ],
+      "correct_index": 2,
+      "explanation": "HCF(24, 40) = 8 cm.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_fbb2a9fb609c"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Triangle Area",
+      "question": "A triangle has base 14 cm and height 9 cm.\nFind its area.",
+      "options": [
+        "126 cm²",
+        "63 cm²",
+        "77 cm²",
+        "23 cm²"
+      ],
+      "correct_index": 1,
+      "explanation": "Area = ½ × base × height = ½ × 14 × 9 = 63 cm².",
+      "estimated_seconds": 24,
+      "source": "evergreen",
+      "uid": "me_b5aa34feaaaa"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the art museum, Siddharth is 6th from the front and 15th from the back.\nHow many people are in the line?",
+      "options": [
+        "21",
+        "22",
+        "20",
+        "19"
+      ],
+      "correct_index": 2,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 6 + 15 − 1 = 20.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_a9cd75e1efa0"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Ethan is Ishita's father. Tessa is Ethan's mother.\nHow is Tessa related to Ishita?",
+      "options": [
+        "Mother",
+        "Paternal Grandmother",
+        "Sister",
+        "Aunt"
+      ],
+      "correct_index": 1,
+      "explanation": "Tessa is the mother of Ishita's father, making Tessa the paternal grandmother.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_c29171f21ee7"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Amara buys 3 speaker(s) at ₹65 each and 3 tea tin(s) at ₹14 each.\nIf Amara pays with ₹270, how much change is returned?",
+      "options": [
+        "₹98",
+        "₹33",
+        "₹19",
+        "₹237"
+      ],
+      "correct_index": 1,
+      "explanation": "Total cost = (3×65) + (3×14) = ₹237. Change = ₹270 − ₹237 = ₹33.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_a74057535d21"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the art museum, Nadia is 11th from the front and 36th from the back.\nHow many people are in the line?",
+      "options": [
+        "47",
+        "45",
+        "46",
+        "48"
+      ],
+      "correct_index": 2,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 11 + 36 − 1 = 46.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_ffcc988f8c03"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Elena buys 4 sunglasses(s) at $80 each and 2 chess set(s) at $26 each.\nIf Elena pays with $410, how much change is returned?",
+      "options": [
+        "$38",
+        "$12",
+        "$372",
+        "$304"
+      ],
+      "correct_index": 0,
+      "explanation": "Total cost = (4×80) + (2×26) = $372. Change = $410 − $372 = $38.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_c8a6c6f99280"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, LOGIC is written as JMEGA.\nHow is CLOUD written in the same code?",
+      "options": [
+        "AJMSB",
+        "ZILRA",
+        "BKNTC",
+        "GPSYH"
+      ],
+      "correct_index": 0,
+      "explanation": "Each letter shifts 2 place(s) backward in the alphabet, turning CLOUD into AJMSB.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_aa853a1b948f"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Applications",
+      "question": "Two warning beacons blink every 8 seconds and 12 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
+      "options": [
+        "96 sec",
+        "24 sec",
+        "20 sec",
+        "4 sec"
+      ],
+      "correct_index": 1,
+      "explanation": "LCM(8, 12) = 24 seconds.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_f1c1048f5ea9"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Area",
+      "question": "A rectangular garden measures 17 m by 4 m.\nWhat is its area?",
+      "options": [
+        "42 m²",
+        "85 m²",
+        "21 m²",
+        "68 m²"
+      ],
+      "correct_index": 3,
+      "explanation": "Area = length × width = 17 × 4 = 68 m².",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_a05d942ea750"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A metro travels from Stockholm to Madrid at 24 km/h for 3 hours.\nWhat distance does it cover?",
+      "options": [
+        "36 km",
+        "96 km",
+        "27 km",
+        "72 km"
+      ],
+      "correct_index": 3,
+      "explanation": "Distance = Speed × Time = 24 × 3 = 72 km.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_ac65d3cb3756"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Mateo is Amelia's father. Nadia is Mateo's sister.\nHow is Nadia related to Amelia?",
+      "options": [
+        "Maternal Aunt",
+        "Paternal Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correct_index": 1,
+      "explanation": "Nadia is the sister of Amelia's father, so Nadia is the paternal aunt.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_ea527de9f350"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A bus covers 360 km from Cape Town to London in 5 hours.\nWhat is its average speed?",
+      "options": [
+        "60 km/h",
+        "82 km/h",
+        "62 km/h",
+        "72 km/h"
+      ],
+      "correct_index": 3,
+      "explanation": "Speed = Distance / Time = 360 / 5 = 72 km/h.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_cb12d6007339"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Yusuf walks 7 km South, then turns and walks 24 km East.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "26 km",
+        "17 km",
+        "31 km",
+        "25 km"
+      ],
+      "correct_index": 3,
+      "explanation": "By Pythagoras' theorem: √(7² + 24²) = √625 = 25 km.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_0bcd53279ffa"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nJ3,  L6,  N9,  P12,  ___",
+      "options": [
+        "R16",
+        "R12",
+        "S15",
+        "R15"
+      ],
+      "correct_index": 3,
+      "explanation": "Letters jump by +2 and numbers increase by +3, so the next term is R15.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_182c7f284fef"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A water bottle is marked at $80 with a 15% discount.\nWhat is the sale price?",
+      "options": [
+        "$12",
+        "$73",
+        "$92",
+        "$68"
+      ],
+      "correct_index": 3,
+      "explanation": "Discount = 15% of $80 = $12. Sale price = 80 − 12 = $68.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_4cd71845d01f"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "HCF Applications",
+      "question": "Two ropes are 45 cm and 75 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
+      "options": [
+        "30 cm",
+        "15 cm",
+        "7 cm",
+        "21 cm"
+      ],
+      "correct_index": 1,
+      "explanation": "HCF(45, 75) = 15 cm.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_c6db617133b1"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Wei is currently 3 times as old as Simran.\nIn 8 years, Wei will be 23 years old.\nHow old is Simran right now?",
+      "options": [
+        "15 yrs",
+        "5 yrs",
+        "13 yrs",
+        "7 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Wei is currently 23 − 8 = 15. Dividing by 3 gives Simran's age as 5 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_59e1e4de619c"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Tariq buys 5 towel(s) at $18 each and 3 chair(s) at $159 each.\nIf Tariq pays with $580, how much change is returned?",
+      "options": [
+        "$1",
+        "$403",
+        "$13",
+        "$567"
+      ],
+      "correct_index": 2,
+      "explanation": "Total cost = (5×18) + (3×159) = $567. Change = $580 − $567 = $13.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_0592dcf3a176"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Mei and Varun share $216 in the ratio 5:3.\nHow much does Mei receive?",
+      "options": [
+        "$54",
+        "$135",
+        "$108",
+        "$81"
+      ],
+      "correct_index": 1,
+      "explanation": "Total parts = 5+3 = 8. One part = 216/8 = $27. Mei's share = $135.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_7a5b507d5735"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Jonas and Aditya share $300 in the ratio 7:3.\nHow much does Jonas receive?",
+      "options": [
+        "$120",
+        "$150",
+        "$210",
+        "$90"
+      ],
+      "correct_index": 2,
+      "explanation": "Total parts = 7+3 = 10. One part = 300/10 = $30. Jonas's share = $210.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_6fcf50aa3346"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Aarav and Yusuf are brothers. Pooja is Aarav's daughter.\nHow is Pooja related to Yusuf?",
+      "options": [
+        "Cousin",
+        "Aunt",
+        "Sister",
+        "Niece"
+      ],
+      "correct_index": 3,
+      "explanation": "Pooja is the daughter of Yusuf's brother, so Pooja is Yusuf's niece.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_48795165282f"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the workshop, Meera is 27th from the front and 15th from the back.\nHow many people are in the line?",
+      "options": [
+        "40",
+        "41",
+        "43",
+        "42"
+      ],
+      "correct_index": 1,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 27 + 15 − 1 = 41.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_6e59fe06d1d5"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Compass & Turns",
+      "question": "Grace starts facing East.\nGrace turns right (90°), then turns left (90°), then turns left (90°).\nWhich direction is Grace facing now?",
+      "options": [
+        "East",
+        "North",
+        "West",
+        "South"
+      ],
+      "correct_index": 1,
+      "explanation": "Starting at East and applying the turns step by step leads to North.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_3071ed88ecf3"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Kenji is currently 2 times as old as Aditya.\nIn 2 years, Kenji will be 18 years old.\nHow old is Aditya right now?",
+      "options": [
+        "8 yrs",
+        "10 yrs",
+        "5 yrs",
+        "16 yrs"
+      ],
+      "correct_index": 0,
+      "explanation": "Kenji is currently 18 − 2 = 16. Dividing by 2 gives Aditya's age as 8 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_eea21a9eabd6"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A metro travels from Prague to Dublin at 24 km/h for 4 hours.\nWhat distance does it cover?",
+      "options": [
+        "28 km",
+        "120 km",
+        "48 km",
+        "96 km"
+      ],
+      "correct_index": 3,
+      "explanation": "Distance = Speed × Time = 24 × 4 = 96 km.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_b4e572bb57f5"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Neha walks 12 km South, then turns and walks 16 km West.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "28 km",
+        "20 km",
+        "4 km",
+        "24 km"
+      ],
+      "correct_index": 1,
+      "explanation": "By Pythagoras' theorem: √(12² + 16²) = √400 = 20 km.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_c57e75d1feff"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Wei buys 2 flower bouquet(s) at ₹16 each and 4 helmet(s) at ₹59 each.\nIf Wei pays with ₹310, how much change is returned?",
+      "options": [
+        "₹42",
+        "₹1",
+        "₹268",
+        "₹58"
+      ],
+      "correct_index": 0,
+      "explanation": "Total cost = (2×16) + (4×59) = ₹268. Change = ₹310 − ₹268 = ₹42.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_014231e5ec56"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nG6,  I10,  K14,  M18,  ___",
+      "options": [
+        "O18",
+        "P22",
+        "O22",
+        "O23"
+      ],
+      "correct_index": 2,
+      "explanation": "Letters jump by +2 and numbers increase by +4, so the next term is O22.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_864dfd532f52"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Area",
+      "question": "A rectangular garden measures 11 m by 9 m.\nWhat is its area?",
+      "options": [
+        "20 m²",
+        "99 m²",
+        "40 m²",
+        "110 m²"
+      ],
+      "correct_index": 1,
+      "explanation": "Area = length × width = 11 × 9 = 99 m².",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_7c66f1121349"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nFU,  GT,  HS,  IR,  ___",
+      "options": [
+        "KQ",
+        "JQ",
+        "LO",
+        "JP"
+      ],
+      "correct_index": 1,
+      "explanation": "First letters advance by +1 and second letters are their reverse-alphabet partners (A↔Z, B↔Y, ...), giving JQ.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_e770cd27b0cc"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Olivia and Jonas share £374 in the ratio 5:6.\nHow much does Jonas receive?",
+      "options": [
+        "£204",
+        "£238",
+        "£187",
+        "£34"
+      ],
+      "correct_index": 0,
+      "explanation": "Total parts = 5+6 = 11. One part = 374/11 = £34. Jonas's share = £204.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_8cb4ca241bc2"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nE7,  G12,  I17,  K22,  ___",
+      "options": [
+        "M22",
+        "M27",
+        "M28",
+        "N27"
+      ],
+      "correct_index": 1,
+      "explanation": "Letters jump by +2 and numbers increase by +5, so the next term is M27.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_df4b8be04bc0"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Amelia and Ji-Hoon share €170 in the ratio 3:7.\nHow much does Ji-Hoon receive?",
+      "options": [
+        "€51",
+        "€119",
+        "€136",
+        "€85"
+      ],
+      "correct_index": 1,
+      "explanation": "Total parts = 3+7 = 10. One part = 170/10 = €17. Ji-Hoon's share = €119.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_dc12d5dcb329"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Squares",
+      "question": "Find the next term in the series:\n\n40, 53, 68, 85,  ___",
+      "options": [
+        "124",
+        "89",
+        "104",
+        "99"
+      ],
+      "correct_index": 2,
+      "explanation": "Terms follow n² + 4 starting at n=6: (10)² + (4) = 104.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_6488f246886a"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Area",
+      "question": "A rectangular garden measures 17 m by 15 m.\nWhat is its area?",
+      "options": [
+        "64 m²",
+        "272 m²",
+        "255 m²",
+        "32 m²"
+      ],
+      "correct_index": 2,
+      "explanation": "Area = length × width = 17 × 15 = 255 m².",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_fb83dfda0f97"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, LOGIC is written as KNFHB.\nHow is BRAIN written in the same code?",
+      "options": [
+        "ZPYGL",
+        "CSBJO",
+        "AQZHM",
+        "YOXFK"
+      ],
+      "correct_index": 2,
+      "explanation": "Each letter shifts 1 place(s) backward in the alphabet, turning BRAIN into AQZHM.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_ed6938271c0f"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Pooja is Zara's mother. Mateo is Pooja's brother.\nHow is Mateo related to Zara?",
+      "options": [
+        "Brother",
+        "Paternal Uncle",
+        "Maternal Uncle",
+        "Grandfather"
+      ],
+      "correct_index": 2,
+      "explanation": "Mateo is the brother of Zara's mother, so Mateo is the maternal uncle.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_71c391127e13"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the greenhouse, Diego is 38th from the front and 10th from the back.\nHow many people are in the line?",
+      "options": [
+        "49",
+        "46",
+        "48",
+        "47"
+      ],
+      "correct_index": 3,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 38 + 10 − 1 = 47.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_93ea9210cd85"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, WATER is written as XBUFS.\nHow is SOLAR written in the same code?",
+      "options": [
+        "QMJYP",
+        "PLIXO",
+        "RNKZQ",
+        "TPMBS"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter shifts 1 place(s) forward in the alphabet, turning SOLAR into TPMBS.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_286cb3ef3a9b"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Pooja's first 3 quiz scores are: 87, 94, 66.\nWhat score is needed on test 4 to average exactly 75?",
+      "options": [
+        "53",
+        "48",
+        "58",
+        "75"
+      ],
+      "correct_index": 0,
+      "explanation": "Required sum = 4 × 75 = 300. Current sum = 247. Needed = 300 − 247 = 53.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_d756ead3aea4"
     },
     {
       "topic": "Alphanumeric Series",
@@ -716,9 +3244,9 @@
       "question": "Find the next term in the series:\n\nHS,  IR,  JQ,  KP,  ___",
       "options": [
         "LO",
-        "NM",
         "LN",
-        "MO"
+        "MO",
+        "NM"
       ],
       "correct_index": 0,
       "explanation": "First letters advance by +1 and second letters are their reverse-alphabet partners (A↔Z, B↔Y, ...), giving LO.",
@@ -727,84 +3255,756 @@
       "uid": "me_21b2aea5cc28"
     },
     {
-      "topic": "Number Series",
-      "subtopic": "Diff Step",
-      "question": "Find the next term in the series:\n\n3, 8, 18, 33,  ___",
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the studio, Elena is 12th from the front and 10th from the back.\nHow many people are in the line?",
       "options": [
-        "56",
-        "68",
-        "53",
-        "47"
+        "20",
+        "21",
+        "23",
+        "22"
       ],
-      "correct_index": 2,
-      "explanation": "Differences grow by 5 each step (5, 10, 15, 20): 33 + 20 = 53.",
-      "estimated_seconds": 32,
+      "correct_index": 1,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 12 + 10 − 1 = 21.",
+      "estimated_seconds": 25,
       "source": "evergreen",
-      "uid": "me_c69d1afb7d16"
+      "uid": "me_5526b65e6659"
     },
     {
-      "topic": "Number Series",
-      "subtopic": "Alternating",
-      "question": "Find the next term in the series:\n\n18, 25, 21, 28,  ___",
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A blender is marked at £190 with a 40% discount.\nWhat is the sale price?",
       "options": [
-        "30",
-        "42",
-        "24",
-        "21"
+        "£119",
+        "£76",
+        "£114",
+        "£266"
       ],
       "correct_index": 2,
-      "explanation": "Rule alternates +7, −4: 28 − 4 = 24.",
-      "estimated_seconds": 32,
+      "explanation": "Discount = 40% of £190 = £76. Sale price = 190 − 76 = £114.",
+      "estimated_seconds": 30,
       "source": "evergreen",
-      "uid": "me_c1a9afbcdcd2"
+      "uid": "me_9f0c7790b6b2"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Tessa is currently 2 times as old as Varun.\nIn 6 years, Tessa will be 18 years old.\nHow old is Varun right now?",
+      "options": [
+        "3 yrs",
+        "6 yrs",
+        "12 yrs",
+        "8 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Tessa is currently 18 − 6 = 12. Dividing by 2 gives Varun's age as 6 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_df8133838a43"
     },
     {
       "topic": "Blood Relations",
       "subtopic": "Family Tree (NTSE)",
-      "question": "Kabir and Nikhil are brothers. Farah is Kabir's daughter.\nHow is Farah related to Nikhil?",
+      "question": "Tanvi is married to Daniel. Kabir is Daniel's brother.\nHow is Kabir related to Tanvi?",
       "options": [
-        "Sister",
-        "Niece",
-        "Aunt",
-        "Cousin"
+        "Son",
+        "Cousin",
+        "Uncle",
+        "Brother-in-law"
       ],
-      "correct_index": 1,
-      "explanation": "Farah is the daughter of Nikhil's brother, so Farah is Nikhil's niece.",
+      "correct_index": 3,
+      "explanation": "A spouse's brother is a brother-in-law.",
       "estimated_seconds": 28,
       "source": "evergreen",
-      "uid": "me_fbad6df9e207"
+      "uid": "me_04b054420f69"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Zara and Sophia share $264 in the ratio 7:5.\nHow much does Zara receive?",
+      "options": [
+        "$176",
+        "$110",
+        "$154",
+        "$44"
+      ],
+      "correct_index": 2,
+      "explanation": "Total parts = 7+5 = 12. One part = 264/12 = $22. Zara's share = $154.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_2206a9933e31"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Lucas is currently 2 times as old as Hana.\nIn 5 years, Lucas will be 15 years old.\nHow old is Hana right now?",
+      "options": [
+        "11 yrs",
+        "10 yrs",
+        "5 yrs",
+        "7 yrs"
+      ],
+      "correct_index": 2,
+      "explanation": "Lucas is currently 15 − 5 = 10. Dividing by 2 gives Hana's age as 5 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_87c32f85f2b8"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Diya is Diego's mother. Ethan is Diya's father.\nHow is Ethan related to Diego?",
+      "options": [
+        "Maternal Grandfather",
+        "Brother",
+        "Uncle",
+        "Father"
+      ],
+      "correct_index": 0,
+      "explanation": "Ethan is the father of Diego's mother, making Ethan the maternal grandfather.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_2c8013a49151"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, SPACE is written as URCEG.\nHow is BRAIN written in the same code?",
+      "options": [
+        "DTCKP",
+        "AQZHM",
+        "ZPYGL",
+        "YOXFK"
+      ],
+      "correct_index": 0,
+      "explanation": "Each letter shifts 2 place(s) forward in the alphabet, turning BRAIN into DTCKP.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_0380ce3c8e0f"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the art museum, Ananya is 15th from the front and 28th from the back.\nHow many people are in the line?",
+      "options": [
+        "43",
+        "41",
+        "42",
+        "44"
+      ],
+      "correct_index": 2,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 15 + 28 − 1 = 42.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_61021e2bdbf3"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, CLOCK is written as DMPDL.\nHow is SOLAR written in the same code?",
+      "options": [
+        "QMJYP",
+        "TPMBS",
+        "RNKZQ",
+        "UQNCT"
+      ],
+      "correct_index": 1,
+      "explanation": "Each letter shifts 1 place(s) forward in the alphabet, turning SOLAR into TPMBS.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_db683853661e"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nA5,  C10,  E15,  G20,  ___",
+      "options": [
+        "J25",
+        "I25",
+        "I20",
+        "I26"
+      ],
+      "correct_index": 1,
+      "explanation": "Letters jump by +2 and numbers increase by +5, so the next term is I25.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_1ac7c1b0985e"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Applications",
+      "question": "Two fountain jets pulse every 12 seconds and 15 seconds respectively.\nIf they start together, after how many seconds will they next happen together?",
+      "options": [
+        "60 sec",
+        "27 sec",
+        "3 sec",
+        "180 sec"
+      ],
+      "correct_index": 0,
+      "explanation": "LCM(12, 15) = 60 seconds.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_855f2b49bce0"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, CLOUD is written as AJMSB.\nHow is LOGIC written in the same code?",
+      "options": [
+        "PSKMG",
+        "JMEGA",
+        "ORJLF",
+        "MPHJD"
+      ],
+      "correct_index": 1,
+      "explanation": "Each letter shifts 2 place(s) backward in the alphabet, turning LOGIC into JMEGA.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_5df854a07e0d"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A wristwatch is marked at £320 with a 25% discount.\nWhat is the sale price?",
+      "options": [
+        "£80",
+        "£240",
+        "£400",
+        "£245"
+      ],
+      "correct_index": 1,
+      "explanation": "Discount = 25% of £320 = £80. Sale price = 320 − 80 = £240.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_33693fc038d9"
+    },
+    {
+      "topic": "Statistics",
+      "subtopic": "Missing Value for Mean",
+      "question": "Amelia's first 3 quiz scores are: 90, 89, 92.\nWhat score is needed on test 4 to average exactly 84?",
+      "options": [
+        "60",
+        "84",
+        "70",
+        "65"
+      ],
+      "correct_index": 3,
+      "explanation": "Required sum = 4 × 84 = 336. Current sum = 271. Needed = 336 − 271 = 65.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_0760df53996c"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "HCF Applications",
+      "question": "Two ropes are 30 cm and 45 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
+      "options": [
+        "30 cm",
+        "15 cm",
+        "7 cm",
+        "25 cm"
+      ],
+      "correct_index": 1,
+      "explanation": "HCF(30, 45) = 15 cm.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_eedc1ffaa59b"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Compass & Turns",
+      "question": "Sneha starts facing West.\nSneha turns about-face (180°), then turns about-face (180°), then turns right (90°).\nWhich direction is Sneha facing now?",
+      "options": [
+        "North",
+        "South",
+        "West",
+        "East"
+      ],
+      "correct_index": 0,
+      "explanation": "Starting at West and applying the turns step by step leads to North.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_8c5bf1492f57"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "HCF Applications",
+      "question": "Two ropes are 27 cm and 36 cm long.\nWhat is the GREATEST equal length into which both ropes can be cut with nothing left over?",
+      "options": [
+        "18 cm",
+        "4 cm",
+        "9 cm",
+        "14 cm"
+      ],
+      "correct_index": 2,
+      "explanation": "HCF(27, 36) = 9 cm.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_d09e65ef369d"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nKP,  LO,  MN,  NM,  ___",
+      "options": [
+        "OK",
+        "QJ",
+        "OL",
+        "PL"
+      ],
+      "correct_index": 2,
+      "explanation": "First letters advance by +1 and second letters are their reverse-alphabet partners (A↔Z, B↔Y, ...), giving OL.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_0c7e1e92eb7e"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, CLOUD is written as DMPVE.\nHow is RIVER written in the same code?",
+      "options": [
+        "QHUDQ",
+        "SJWFS",
+        "TKXGT",
+        "PGTCP"
+      ],
+      "correct_index": 1,
+      "explanation": "Each letter shifts 1 place(s) forward in the alphabet, turning RIVER into SJWFS.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_49ff8cb10dbb"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A cheese wheel is marked at ₹110 with a 20% discount.\nWhat is the sale price?",
+      "options": [
+        "₹22",
+        "₹88",
+        "₹132",
+        "₹93"
+      ],
+      "correct_index": 1,
+      "explanation": "Discount = 20% of ₹110 = ₹22. Sale price = 110 − 22 = ₹88.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_3e6a406c9cce"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Compass & Turns",
+      "question": "Benjamin starts facing South.\nBenjamin turns left (90°), then turns left (90°), then turns left (90°).\nWhich direction is Benjamin facing now?",
+      "options": [
+        "West",
+        "North",
+        "East",
+        "South"
+      ],
+      "correct_index": 0,
+      "explanation": "Starting at South and applying the turns step by step leads to West.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_e60dfa7918e5"
+    },
+    {
+      "topic": "Alphanumeric Series",
+      "subtopic": "NTSE MAT Pairs",
+      "question": "Find the next term in the series:\n\nG5,  I8,  K11,  M14,  ___",
+      "options": [
+        "O18",
+        "O17",
+        "P17",
+        "O14"
+      ],
+      "correct_index": 1,
+      "explanation": "Letters jump by +2 and numbers increase by +3, so the next term is O17.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_496815994be7"
     },
     {
       "topic": "Directions",
       "subtopic": "Pythagoras Distance (NTSE)",
-      "question": "Ananya walks 12 m South, then turns and walks 16 m West.\nWhat is the shortest straight-line distance back to the start?",
+      "question": "Omar walks 3 km North, then turns and walks 4 km West.\nWhat is the shortest straight-line distance back to the start?",
       "options": [
-        "28 m",
-        "4 m",
-        "20 m",
-        "24 m"
+        "5 km",
+        "7 km",
+        "6 km",
+        "1 km"
       ],
-      "correct_index": 2,
-      "explanation": "By Pythagoras' theorem: √(12² + 16²) = √400 = 20 m.",
+      "correct_index": 0,
+      "explanation": "By Pythagoras' theorem: √(3² + 4²) = √25 = 5 km.",
       "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_05dd52367516"
+      "uid": "me_709ac2bbcfb8"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Squares",
+      "question": "Find the next term in the series:\n\n83, 102, 123, 146,  ___",
+      "options": [
+        "120",
+        "171",
+        "222",
+        "256"
+      ],
+      "correct_index": 1,
+      "explanation": "Terms follow n² + 2 starting at n=9: (13)² + (2) = 171.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_9364991fe131"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Rectangle Area",
+      "question": "A rectangular garden measures 20 m by 4 m.\nWhat is its area?",
+      "options": [
+        "24 m²",
+        "100 m²",
+        "48 m²",
+        "80 m²"
+      ],
+      "correct_index": 3,
+      "explanation": "Area = length × width = 20 × 4 = 80 m².",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_f40592224dc8"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Olivia walks 8 km North, then turns and walks 15 km West.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "18 km",
+        "7 km",
+        "23 km",
+        "17 km"
+      ],
+      "correct_index": 3,
+      "explanation": "By Pythagoras' theorem: √(8² + 15²) = √289 = 17 km.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_7afa6a779324"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Squares",
+      "question": "Find the next term in the series:\n\n21, 30, 41, 54,  ___",
+      "options": [
+        "73",
+        "74",
+        "69",
+        "65"
+      ],
+      "correct_index": 2,
+      "explanation": "Terms follow n² + 5 starting at n=4: (8)² + (5) = 69.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_ab04052d7009"
     },
     {
       "topic": "Arithmetic",
       "subtopic": "Multi-Step Shopping",
-      "question": "Tariq buys 4 board game(s) at $32 each and 4 wallet(s) at $21 each.\nIf Tariq pays with $240, how much change is returned?",
+      "question": "Varun buys 2 thermos(s) at $26 each and 3 backpack(s) at $79 each.\nIf Varun pays with $320, how much change is returned?",
       "options": [
-        "$28",
-        "$187",
-        "$60",
-        "$7"
+        "$57",
+        "$31",
+        "$289",
+        "$215"
       ],
-      "correct_index": 0,
-      "explanation": "Total cost = (4×32) + (4×21) = $212. Change = $240 − $212 = $28.",
+      "correct_index": 1,
+      "explanation": "Total cost = (2×26) + (3×79) = $289. Change = $320 − $289 = $31.",
       "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "me_0f59ef218d23"
+      "uid": "me_9c7ef232831b"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Diff Step",
+      "question": "Find the next term in the series:\n\n8, 10, 14, 20,  ___",
+      "options": [
+        "28",
+        "25",
+        "34",
+        "46"
+      ],
+      "correct_index": 0,
+      "explanation": "Differences grow by 2 each step (2, 4, 6, 8): 20 + 8 = 28.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_c49cd7341c32"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Speed Distance Time",
+      "question": "A metro covers 160 km from Warsaw to Dublin in 2 hours.\nWhat is its average speed?",
+      "options": [
+        "90 km/h",
+        "80 km/h",
+        "70 km/h",
+        "53 km/h"
+      ],
+      "correct_index": 1,
+      "explanation": "Speed = Distance / Time = 160 / 2 = 80 km/h.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_cd463904bb44"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Aarav and Varun share £184 in the ratio 3:5.\nHow much does Varun receive?",
+      "options": [
+        "£115",
+        "£69",
+        "£92",
+        "£46"
+      ],
+      "correct_index": 0,
+      "explanation": "Total parts = 3+5 = 8. One part = 184/8 = £23. Varun's share = £115.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_1efedd42f10e"
+    },
+    {
+      "topic": "Mensuration",
+      "subtopic": "Cube Volume",
+      "question": "What is the volume of a cube with edge length 4 cm?",
+      "options": [
+        "64 cm³",
+        "96 cm³",
+        "16 cm³",
+        "58 cm³"
+      ],
+      "correct_index": 0,
+      "explanation": "Volume = side³ = 4³ = 64 cm³.",
+      "estimated_seconds": 22,
+      "source": "evergreen",
+      "uid": "me_58e99e5a447e"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the library, Isabella is 22th from the front and 32th from the back.\nHow many people are in the line?",
+      "options": [
+        "53",
+        "52",
+        "55",
+        "54"
+      ],
+      "correct_index": 0,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 22 + 32 − 1 = 53.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_e29c7f35f5fe"
+    },
+    {
+      "topic": "Ordering",
+      "subtopic": "Queue Ranking",
+      "question": "In a line at the sports complex, Isabella is 10th from the front and 14th from the back.\nHow many people are in the line?",
+      "options": [
+        "23",
+        "25",
+        "22",
+        "24"
+      ],
+      "correct_index": 0,
+      "explanation": "Total = (Position from front + Position from back) − 1 = 10 + 14 − 1 = 23.",
+      "estimated_seconds": 25,
+      "source": "evergreen",
+      "uid": "me_d6844f012bcf"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Emma is currently 4 times as old as Dev.\nIn 4 years, Emma will be 28 years old.\nHow old is Dev right now?",
+      "options": [
+        "10 yrs",
+        "8 yrs",
+        "24 yrs",
+        "6 yrs"
+      ],
+      "correct_index": 3,
+      "explanation": "Emma is currently 28 − 4 = 24. Dividing by 4 gives Dev's age as 6 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_cc2ecd9bccf2"
+    },
+    {
+      "topic": "Directions",
+      "subtopic": "Pythagoras Distance (NTSE)",
+      "question": "Zara walks 7 m North, then turns and walks 24 m East.\nWhat is the shortest straight-line distance back to the start?",
+      "options": [
+        "25 m",
+        "31 m",
+        "17 m",
+        "26 m"
+      ],
+      "correct_index": 0,
+      "explanation": "By Pythagoras' theorem: √(7² + 24²) = √625 = 25 m.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_846f2ad78b4e"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, SOLAR is written as UQNCT.\nHow is POINT written in the same code?",
+      "options": [
+        "MLFKQ",
+        "NMGLR",
+        "SRLQW",
+        "RQKPV"
+      ],
+      "correct_index": 3,
+      "explanation": "Each letter shifts 2 place(s) forward in the alphabet, turning POINT into RQKPV.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_3ca416e8374a"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Ananya is currently 3 times as old as Emma.\nIn 7 years, Ananya will be 40 years old.\nHow old is Emma right now?",
+      "options": [
+        "13 yrs",
+        "11 yrs",
+        "18 yrs",
+        "33 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Ananya is currently 40 − 7 = 33. Dividing by 3 gives Emma's age as 11 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_a73ac79eb37b"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Neha buys 5 sunglasses(s) at €45 each and 4 kettle(s) at €56 each.\nIf Neha pays with €470, how much change is returned?",
+      "options": [
+        "€66",
+        "€1",
+        "€21",
+        "€369"
+      ],
+      "correct_index": 2,
+      "explanation": "Total cost = (5×45) + (4×56) = €449. Change = €470 − €449 = €21.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_ab4378ff9826"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Diff Step",
+      "question": "Find the next term in the series:\n\n11, 13, 17, 23,  ___",
+      "options": [
+        "29",
+        "27",
+        "31",
+        "34"
+      ],
+      "correct_index": 2,
+      "explanation": "Differences grow by 2 each step (2, 4, 6, 8): 23 + 8 = 31.",
+      "estimated_seconds": 32,
+      "source": "evergreen",
+      "uid": "me_9815033ad8e0"
+    },
+    {
+      "topic": "Coding",
+      "subtopic": "Letter Shift Cipher",
+      "question": "In a secret code, TRAIN is written as USBJO.\nHow is SCALE written in the same code?",
+      "options": [
+        "UECNG",
+        "TDBMF",
+        "VFDOH",
+        "RBZKD"
+      ],
+      "correct_index": 1,
+      "explanation": "Each letter shifts 1 place(s) forward in the alphabet, turning SCALE into TDBMF.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_a224c67a84c4"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Family Tree (NTSE)",
+      "question": "Layla is Tariq's mother. Siddharth is Layla's brother.\nHow is Siddharth related to Tariq?",
+      "options": [
+        "Maternal Uncle",
+        "Paternal Uncle",
+        "Grandfather",
+        "Brother"
+      ],
+      "correct_index": 0,
+      "explanation": "Siddharth is the brother of Tariq's mother, so Siddharth is the maternal uncle.",
+      "estimated_seconds": 28,
+      "source": "evergreen",
+      "uid": "me_b51accf5406c"
+    },
+    {
+      "topic": "Ratios",
+      "subtopic": "Ratio Sharing",
+      "question": "Tariq and Farah share £208 in the ratio 5:8.\nHow much does Tariq receive?",
+      "options": [
+        "£80",
+        "£96",
+        "£128",
+        "£48"
+      ],
+      "correct_index": 0,
+      "explanation": "Total parts = 5+8 = 13. One part = 208/13 = £16. Tariq's share = £80.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_6802ced75085"
+    },
+    {
+      "topic": "Arithmetic",
+      "subtopic": "Multi-Step Shopping",
+      "question": "Chloe buys 5 puzzle box(s) at $33 each and 3 tennis racket(s) at $43 each.\nIf Chloe pays with $330, how much change is returned?",
+      "options": [
+        "$254",
+        "$36",
+        "$1",
+        "$294"
+      ],
+      "correct_index": 1,
+      "explanation": "Total cost = (5×33) + (3×43) = $294. Change = $330 − $294 = $36.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "me_48f6100152ff"
+    },
+    {
+      "topic": "Percentages",
+      "subtopic": "Discount & Markup",
+      "question": "A cheese wheel costs $100. Its price increases by 20%.\nWhat is the new price?",
+      "options": [
+        "$20",
+        "$125",
+        "$120",
+        "$80"
+      ],
+      "correct_index": 2,
+      "explanation": "20% of $100 is $20. New price = 100 + 20 = $120.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_66c9f3c60f16"
+    },
+    {
+      "topic": "Algebra",
+      "subtopic": "Age Word Problem",
+      "question": "Mateo is currently 2 times as old as Pooja.\nIn 5 years, Mateo will be 41 years old.\nHow old is Pooja right now?",
+      "options": [
+        "23 yrs",
+        "18 yrs",
+        "36 yrs",
+        "20 yrs"
+      ],
+      "correct_index": 1,
+      "explanation": "Mateo is currently 41 − 5 = 36. Dividing by 2 gives Pooja's age as 18 years.",
+      "estimated_seconds": 30,
+      "source": "evergreen",
+      "uid": "me_1a2ca8bf728b"
     }
   ]
 }

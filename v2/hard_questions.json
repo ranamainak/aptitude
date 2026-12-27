@@ -1,356 +1,2164 @@
 {
   "schema_version": 2,
-  "batch_id": "2026-12-26-56df00",
-  "date": "2026-12-26",
+  "batch_id": "2026-12-27-d0b5aa",
+  "date": "2026-12-27",
   "difficulty": "hard",
   "display_name": "Hard",
-  "count": 50,
+  "count": 250,
   "questions": [
     {
-      "topic": "Blood Relations",
-      "subtopic": "Coded Family Tree",
-      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Kabir × Aarav + Kofi\", how is Kabir related to Kofi?",
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Aanya, Aarav, Kenji, Min-Jun, Varun) sit in a single row left-to-right:\n• Varun sits at the far left end.\n• Kenji sits directly in the middle.\n• Aanya sits immediately to the right of Varun.\n• Aarav sits at the far right end.\n\nWho sits 2nd from left?",
       "options": [
-        "Brother",
-        "Father",
-        "Paternal Uncle",
-        "Cousin"
+        "Aarav",
+        "Min-Jun",
+        "Aanya",
+        "Varun"
       ],
       "correct_index": 2,
-      "explanation": "Kabir is the brother of Aarav, who is the father of Kofi → paternal uncle.",
+      "explanation": "From the clues, the unique order left-to-right is: Varun - Aanya - Kenji - Min-Jun - Aarav. So Aanya sits 2nd from left.",
       "estimated_seconds": 50,
       "source": "evergreen",
-      "uid": "ha_0adf2487926d"
+      "uid": "ha_14df684d89a3"
     },
     {
       "topic": "Motion",
       "subtopic": "Train Crossing Platform",
-      "question": "A 300 m train travels at 90 km/h.\nHow many seconds does it take to completely cross a 100 m platform?",
+      "question": "A 180 m train travels at 72 km/h.\nHow many seconds does it take to completely cross a 100 m platform?",
       "options": [
-        "21 sec",
-        "12 sec",
-        "16 sec",
-        "4 sec"
+        "9 sec",
+        "14 sec",
+        "5 sec",
+        "19 sec"
       ],
-      "correct_index": 2,
-      "explanation": "Speed = 90×(5/18) = 25 m/s. Total distance = 300+100 = 400 m. Time = 400/25 = 16 sec.",
+      "correct_index": 1,
+      "explanation": "Speed = 72×(5/18) = 20 m/s. Total distance = 180+100 = 280 m. Time = 280/20 = 14 sec.",
       "estimated_seconds": 55,
       "source": "evergreen",
-      "uid": "ha_bbdcf63ab16d"
+      "uid": "ha_6f8b15c18ae2"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. Some architects are designers.\n2. No designers are planners.\n\nConclusions:\nI. All architects are planners.\nII. Some architects are not planners.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "correct_index": 1,
+      "explanation": "The architects that are designers cannot be planners, so Some architects are not planners (II). Thus I is impossible.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_9b8fcfa27b88"
     },
     {
       "topic": "Clinical Reasoning",
       "subtopic": "Dosage Calculation (UCAT)",
-      "question": "A patient weighs 75 kg and is prescribed 10 mg/kg per dose (3 doses total/day).\nWhat is the total medication administered per day?",
+      "question": "A patient weighs 80 kg and is prescribed 5 mg/kg per dose (single dose).\nWhat is the total medication administered per day?",
       "options": [
-        "750 mg",
-        "1500 mg",
-        "2325 mg",
-        "2250 mg"
+        "480 mg",
+        "400 mg",
+        "10 mg",
+        "336 mg"
       ],
-      "correct_index": 3,
-      "explanation": "Per dose = 75 × 10 = 750 mg. Over 3 dose(s) = 2250 mg.",
+      "correct_index": 1,
+      "explanation": "Per dose = 80 × 5 = 400 mg. Over 1 dose(s) = 400 mg.",
       "estimated_seconds": 40,
       "source": "evergreen",
-      "uid": "ha_f07ff3df34bd"
+      "uid": "ha_bbc6ba006917"
     },
     {
-      "topic": "Finance",
-      "subtopic": "SI vs CI (2 Years)",
-      "question": "On a principal of ₹4000 at 20% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "topic": "Data Interpretation",
+      "subtopic": "Aggregate Growth Rate",
+      "question": "Units sold by department:\nDesign     | Q1:  40 | Q2:  30\nQuality As | Q1:  60 | Q2:  70\nLogistics  | Q1: 150 | Q2: 170\nMarketing  | Q1: 100 | Q2: 120\n\nWhat is the overall % change from Q1 total to Q2 total?",
       "options": [
-        "₹160",
-        "₹320",
-        "₹1600",
-        "₹80"
+        "11.4%",
+        "15.4%",
+        "7.4%",
+        "10.3%"
       ],
       "correct_index": 0,
-      "explanation": "For 2 years, CI − SI = P × (R/100)² = 4000 × (20/100)² = ₹160.",
+      "explanation": "Q1 total = 350, Q2 total = 390. % change = (390 − 350)/350 × 100 ≈ 11.4%.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_76bb73e855ee"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Combined Rate",
+      "question": "Samuel can complete a project in 12 days, and Tariq can complete it in 20 days.\nWorking together, how long will they take?",
+      "options": [
+        "11 days",
+        "8.1 days",
+        "7.5 days",
+        "16 days"
+      ],
+      "correct_index": 2,
+      "explanation": "Combined daily rate = 1/12 + 1/20 = 2/15. Total time = 7.5 days.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_ce27ed9b7819"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Grace, Hana, Kabir, Kavya, Rishi) sit in a single row left-to-right:\n• Grace sits at the far left end.\n• Kavya sits directly in the middle.\n• Rishi sits immediately to the right of Grace.\n• Kabir sits at the far right end.\n\nWho sits 2nd from left?",
+      "options": [
+        "Kabir",
+        "Grace",
+        "Hana",
+        "Rishi"
+      ],
+      "correct_index": 3,
+      "explanation": "From the clues, the unique order left-to-right is: Grace - Rishi - Kavya - Hana - Kabir. So Rishi sits 2nd from left.",
       "estimated_seconds": 50,
       "source": "evergreen",
-      "uid": "ha_eb17784ad4f3"
-    },
-    {
-      "topic": "Motion",
-      "subtopic": "Train Crossing Platform",
-      "question": "A 150 m train travels at 43 km/h.\nHow many seconds does it take to completely cross a 78 m platform?",
-      "options": [
-        "19 sec",
-        "12 sec",
-        "24 sec",
-        "6 sec"
-      ],
-      "correct_index": 0,
-      "explanation": "Speed = 43×(5/18) = 12 m/s. Total distance = 150+78 = 228 m. Time = 228/12 = 19 sec.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ha_e59eb1284575"
+      "uid": "ha_6d5bc58582a2"
     },
     {
       "topic": "Mixtures",
       "subtopic": "Alligation Ratio",
-      "question": "In what ratio must a 10% acid solution be mixed with a 75% acid solution to obtain a 25% acid solution?",
+      "question": "In what ratio must a 20% acid solution be mixed with a 50% acid solution to obtain a 45% acid solution?",
       "options": [
-        "11:3",
-        "3:10",
-        "11:5",
-        "10:3"
+        "1:5",
+        "1:4",
+        "2:7",
+        "1:2"
       ],
-      "correct_index": 3,
-      "explanation": "By alligation, ratio = (75−25) : (25−10) = 50:15 = 10:3.",
+      "correct_index": 0,
+      "explanation": "By alligation, ratio = (50−45) : (45−20) = 5:25 = 1:5.",
       "estimated_seconds": 50,
       "source": "evergreen",
-      "uid": "ha_6276220793e9"
+      "uid": "ha_619c992096bc"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Aggregate Growth Rate",
+      "question": "Units sold by department:\nEngineerin | Q1:  80 | Q2:  60\nFinance    | Q1:  40 | Q2:  70\nLogistics  | Q1: 130 | Q2: 120\nCustomer S | Q1:  90 | Q2:  80\n\nWhat is the overall % change from Q1 total to Q2 total?",
+      "options": [
+        "-3%",
+        "-6.9%",
+        "-2.9%",
+        "1.1%"
+      ],
+      "correct_index": 2,
+      "explanation": "Q1 total = 340, Q2 total = 330. % change = (330 − 340)/340 × 100 ≈ -2.9%.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_3b0abc77ecc4"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 6 red, 6 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+      "options": [
+        "1/9",
+        "2/17",
+        "5/46",
+        "15/136"
+      ],
+      "correct_index": 3,
+      "explanation": "P = (6/17) × (5/16) = 15/136.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_e1cbc0c8ecba"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ⊕ y = x×y + 1, evaluate:\n(4 ⊕ 4) + 5",
+      "options": [
+        "26",
+        "17",
+        "22",
+        "23"
+      ],
+      "correct_index": 2,
+      "explanation": "(4 ⊕ 4) = 4×4 + 1 = 17. Adding 5 gives 22.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_50d3725d465a"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Amelia, Kofi, Maya, Rohan, Sophia) sit in a single row left-to-right:\n• Sophia sits at the far left end.\n• Rohan sits directly in the middle.\n• Maya sits immediately to the right of Sophia.\n• Amelia sits at the far right end.\n\nWho sits 2nd from right?",
+      "options": [
+        "Kofi",
+        "Sophia",
+        "Maya",
+        "Rohan"
+      ],
+      "correct_index": 0,
+      "explanation": "From the clues, the unique order left-to-right is: Sophia - Maya - Rohan - Kofi - Amelia. So Kofi sits 2nd from right.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_c2c358bb8d8b"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Aditya, Grace, Ji-Hoon, Riya, Sneha) sit in a single row left-to-right:\n• Sneha sits at the far left end.\n• Ji-Hoon sits directly in the middle.\n• Grace sits immediately to the right of Sneha.\n• Aditya sits at the far right end.\n\nWho sits 2nd from left?",
+      "options": [
+        "Riya",
+        "Ji-Hoon",
+        "Aditya",
+        "Grace"
+      ],
+      "correct_index": 3,
+      "explanation": "From the clues, the unique order left-to-right is: Sneha - Grace - Ji-Hoon - Riya - Aditya. So Grace sits 2nd from left.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_36ad0ab6f4da"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ★ y = x² − y², what is the value of 8 ★ 6?",
+      "options": [
+        "33",
+        "32",
+        "23",
+        "28"
+      ],
+      "correct_index": 3,
+      "explanation": "8² − 6² = 64 − 36 = 28.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_7c4bfcca932a"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 3 red, 2 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+      "options": [
+        "1/35",
+        "1/37",
+        "1/36",
+        "1/38"
+      ],
+      "correct_index": 2,
+      "explanation": "P = (2/9) × (1/8) = 1/36.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_dea09da4ef10"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Diagnostic Sensitivity (UCAT)",
+      "question": "Out of 500 patients screened, 15% actually have a condition.\nA test with 90% sensitivity is used.\nHow many affected patients test POSITIVE?",
+      "options": [
+        "450",
+        "77",
+        "67",
+        "75"
+      ],
+      "correct_index": 2,
+      "explanation": "Affected = 15% of 500 = 75. True positives = 90% of 75 = 67.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_83345972d1ff"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI",
+      "question": "Karan invests 2853 at 14% per annum. What is the difference between compound and simple interest after 2 years?",
+      "options": [
+        "€83.88",
+        "€854.76",
+        "€55.92",
+        "€798.84"
+      ],
+      "correct_index": 2,
+      "explanation": "SI for 2 years: 2853×14×2/100 = 798.84.\nCI: 2853×((1+14/100)^2-1) = 854.76.\nDifference: 854.76 - 798.84 = 55.92.",
+      "estimated_seconds": 65,
+      "source": "llm:2026-12-27",
+      "uid": "ha_db128796bb9b"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Maya − Neha ÷ Wei\", how is Maya related to Wei?",
+      "options": [
+        "Grandmother",
+        "Aunt",
+        "Mother",
+        "Sister"
+      ],
+      "correct_index": 2,
+      "explanation": "Maya is the mother of Neha, and Neha is the sister of Wei, so Maya is Wei's mother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_4f519719b7b8"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation & Ratio",
+      "question": "bookshop contains a solution with 67% alcohol, and science lab contains one with 34% alcohol. To obtain a mixture with 64% alcohol, in what ratio should you mix the 67% solution (bookshop) with the 34% solution (science lab)? (Give ratio as 67%:34%)",
+      "options": [
+        "1:10",
+        "33:33",
+        "10:1",
+        "27:27"
+      ],
+      "correct_index": 0,
+      "explanation": "Let solution A (bookshop) have 67% alcohol, solution B (science lab) 34% alcohol.\nRequired: 64% alcohol.\nAlligation rule: Mix A:B = (perc_high-req):(req-perc_low) = (67-64):(64-34) = 3:30.\nThus, mix 3 parts of '67%' solution (bookshop) with 30 parts of '34%' solution (science lab) — ratio 1:10.",
+      "estimated_seconds": 55,
+      "source": "llm:2026-12-27",
+      "uid": "ha_e77b72bdfd68"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Dosage Calculation (UCAT)",
+      "question": "A patient weighs 60 kg and is prescribed 10 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
+      "options": [
+        "1260 mg",
+        "1200 mg",
+        "800 mg",
+        "600 mg"
+      ],
+      "correct_index": 1,
+      "explanation": "Per dose = 60 × 10 = 600 mg. Over 2 dose(s) = 1200 mg.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_af87f260b0c3"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Layla − Amelia ÷ Ishita\", how is Layla related to Ishita?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "correct_index": 0,
+      "explanation": "Layla is the mother of Amelia, and Amelia is the sister of Ishita, so Layla is Ishita's mother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_6b73ae48ca1b"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Successive Discounts & Profit",
+      "question": "A gift hamper at Pinnacle Instruments has marked price 38. The shop offers 22% off, then an extra 11% off on the reduced price. If the cost price is 23, what is the profit?",
+      "options": [
+        "₹ 2.46",
+        "₹ 6.64",
+        "₹ 3.38",
+        "₹ 2.23"
+      ],
+      "correct_index": 2,
+      "explanation": "Marked price: 38. First discount: 22% → 29.64. Second discount: 11% → 26.38. Profit = 26.38 - Cost price (23) = 3.38.",
+      "estimated_seconds": 61,
+      "source": "llm:2026-12-27",
+      "uid": "ha_ee4b7c34bd60"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Percentage Share",
+      "question": "Units sold by department:\nEngineerin | Q1:  70 | Q2:  80\nMarketing  | Q1: 150 | Q2: 160\nProduct    | Q1: 110 | Q2: 120\nLogistics  | Q1:  90 | Q2: 130\n\nWhat percentage of total Q2 units came from Marketing?",
+      "options": [
+        "27.7%",
+        "32.7%",
+        "35.7%",
+        "37.7%"
+      ],
+      "correct_index": 1,
+      "explanation": "Q2 total = 490. Marketing share = 160/490 × 100 ≈ 32.7%.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_807c693c0ca6"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): All prime numbers are odd.\n\nReason (R): 2 is the smallest prime number.",
+      "options": [
+        "A is true, but R is false",
+        "Both A and R are true, but R does not explain A",
+        "Both A and R are true, and R explains A",
+        "A is false, but R is true"
+      ],
+      "correct_index": 3,
+      "explanation": "A is false because 2 is an even prime; R is true.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_ce7b7edf553a"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Cost & Selling Price",
+      "question": "An item is sold for $1100 at a profit of 10%.\nWhat was its original cost price?",
+      "options": [
+        "$1000",
+        "$990",
+        "$950",
+        "$1050"
+      ],
+      "correct_index": 0,
+      "explanation": "CP = SP / (1 + 10/100) = 1100 / 1.1 = $1000.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_97942b0330e9"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Partial Start/Leave",
+      "question": "Dev and Shreya are journalist tasked with setting up lights for an event at Paris Hall. They start together, but after 3 days, Shreya leaves. Dev alone completes the rest in 3.4 days. If Dev alone can finish in 8 days and Shreya in 15 days, how many days did the whole job take?",
+      "options": [
+        "9.38 days",
+        "5.22 days",
+        "6.4 days",
+        "6.09 days"
+      ],
+      "correct_index": 2,
+      "explanation": "Dev and Shreya work rates: 1/8 and 1/15 per day.\nBoth work 3 days: work = 3×(1/8+1/15) = 0.57.\nRemaining work: 0.43. Dev alone: 0.43/(1/8) = 3.40 days.\nTotal time: 3 + 3.40 = 6.40 days.",
+      "estimated_seconds": 70,
+      "source": "llm:2026-12-27",
+      "uid": "ha_0f21b0edc100"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Ordered Selections",
+      "question": "7 finalists compete at the train station.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
+      "options": [
+        "210",
+        "35",
+        "343",
+        "217"
+      ],
+      "correct_index": 0,
+      "explanation": "Order matters: P(7, 3) = 7!/(4!) = 210.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_190a5d725e98"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Nikhil, Simran, Tanvi, Tariq, Zara) sit in a single row left-to-right:\n• Tariq sits at the far left end.\n• Tanvi sits directly in the middle.\n• Simran sits immediately to the right of Tariq.\n• Nikhil sits at the far right end.\n\nWho sits 2nd from left?",
+      "options": [
+        "Nikhil",
+        "Simran",
+        "Tanvi",
+        "Tariq"
+      ],
+      "correct_index": 1,
+      "explanation": "From the clues, the unique order left-to-right is: Tariq - Simran - Tanvi - Zara - Nikhil. So Simran sits 2nd from left.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_f619220d4018"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Committee & Podium Arrangement",
+      "question": "In Quality Assurance, Omar, Emma, Rishi, Varun, Karan, Maya, Samuel are eligible. How many ways can you select a committee of 4 members and then assign 3 distinct awards among them?",
+      "options": [
+        "840",
+        "35",
+        "1225",
+        "44100"
+      ],
+      "correct_index": 0,
+      "explanation": "Committee: C(7,4) = 35. Podium: Arrange 3 from committee: P(4,3) = 24.\nTotal: 35 × 24 = 840.",
+      "estimated_seconds": 46,
+      "source": "llm:2026-12-27",
+      "uid": "ha_3f7f3b19b052"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ⊕ y = x×y + 5, evaluate:\n(4 ⊕ 4) + 3",
+      "options": [
+        "28",
+        "29",
+        "24",
+        "21"
+      ],
+      "correct_index": 2,
+      "explanation": "(4 ⊕ 4) = 4×4 + 5 = 21. Adding 3 gives 24.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_be0cad427126"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 180 m train travels at 36 km/h.\nHow many seconds does it take to completely cross a 150 m platform?",
+      "options": [
+        "33 sec",
+        "15 sec",
+        "18 sec",
+        "38 sec"
+      ],
+      "correct_index": 0,
+      "explanation": "Speed = 36×(5/18) = 10 m/s. Total distance = 180+150 = 330 m. Time = 330/10 = 33 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_3ddf53de61f3"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Cost & Selling Price",
+      "question": "An item is sold for €300 at a profit of 20%.\nWhat was its original cost price?",
+      "options": [
+        "€200",
+        "€300",
+        "€250",
+        "€240"
+      ],
+      "correct_index": 2,
+      "explanation": "CP = SP / (1 + 20/100) = 300 / 1.2 = €250.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_0f1a8966f5b8"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Aggregate Growth Rate",
+      "question": "Units sold by department:\nLogistics  | Q1: 130 | Q2: 140\nCustomer S | Q1: 150 | Q2: 140\nDesign     | Q1:  90 | Q2: 120\nQuality As | Q1:  90 | Q2: 130\n\nWhat is the overall % change from Q1 total to Q2 total?",
+      "options": [
+        "19.2%",
+        "15.2%",
+        "13.2%",
+        "11.2%"
+      ],
+      "correct_index": 1,
+      "explanation": "Q1 total = 460, Q2 total = 530. % change = (530 − 460)/460 × 100 ≈ 15.2%.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_e62248566475"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): Doubling the edge length of a cube makes its volume 8 times larger.\n\nReason (R): Volume of a cube scales as edge length cubed (s³).",
+      "options": [
+        "Both A and R are true, but R does not explain A",
+        "Both A and R are true, and R explains A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_index": 1,
+      "explanation": "(2s)³ = 8s³, directly explaining A.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_c0e87db09b27"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "Define x ◆ y = 2(x + y).\nWhat is (14 ◆ 9) − 2?",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "53"
+      ],
+      "correct_index": 1,
+      "explanation": "14 ◆ 9 = 2(14+9) = 46. Subtracting 2 gives 44.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_268d63b8545f"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Successive Discounts & Profit",
+      "question": "A pen at Bluepeak Analytics has marked price 1. The shop offers 16% off, then an extra 12% off on the reduced price. If the cost price is 0, what is the profit?",
+      "options": [
+        "€ 0.72",
+        "€ 0.84",
+        "€ 0.66",
+        "€ 0.74"
+      ],
+      "correct_index": 3,
+      "explanation": "Marked price: 1. First discount: 16% → 0.84. Second discount: 12% → 0.74. Profit = 0.74 - Cost price (0) = 0.74.",
+      "estimated_seconds": 49,
+      "source": "llm:2026-12-27",
+      "uid": "ha_06d0493b0bde"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Circular Seating",
+      "question": "Six friends (Benjamin, Kabir, Layla, Marco, Maya, Zara) sit around a circular table facing the center:\n• Layla sits directly opposite Kabir.\n• Zara sits immediately to the right of Layla.\n• Marco sits immediately to the left of Layla.\n• Benjamin sits directly opposite Marco.\n• Maya sits between Kabir and Marco.\n\nWho sits immediately to the right of Kabir?",
+      "options": [
+        "Layla",
+        "Maya",
+        "Benjamin",
+        "Zara"
+      ],
+      "correct_index": 1,
+      "explanation": "Clockwise order around the circle is Layla, Marco, Maya, Kabir, Benjamin, Zara. Therefore the answer is Maya.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ha_d2b6a161607f"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of $10000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "$25",
+        "$1000",
+        "$12",
+        "$50"
+      ],
+      "correct_index": 0,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 10000 × (5/100)² = $25.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_3e4a73c49773"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Mei − Emma ÷ Meera\", how is Mei related to Meera?",
+      "options": [
+        "Aunt",
+        "Mother",
+        "Grandmother",
+        "Sister"
+      ],
+      "correct_index": 1,
+      "explanation": "Mei is the mother of Emma, and Emma is the sister of Meera, so Mei is Meera's mother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_9f8c1c398af2"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): Every integer divisible by 6 is divisible by both 2 and 3.\n\nReason (R): 6 = 2 × 3, where 2 and 3 are coprime.",
+      "options": [
+        "Both A and R are true, and R explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is false, but R is true",
+        "A is true, but R is false"
+      ],
+      "correct_index": 0,
+      "explanation": "Being coprime means divisibility by 6 is equivalent to divisibility by both 2 and 3.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_973107af060c"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Combined Rate",
+      "question": "Sneha takes 24 days and Isabella takes 40 days to finish a job.\nHow many days will they need working together?",
+      "options": [
+        "11 days",
+        "15 days",
+        "32 days",
+        "19 days"
+      ],
+      "correct_index": 1,
+      "explanation": "1/24 + 1/40 = 1/15, so together they finish in 15 days.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_ad488900603a"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Committee & Podium Arrangement",
+      "question": "In Engineering, Varun, Sneha, Manish, Wei, Aarav, Ji-Hoon, Freya are eligible. How many ways can you select a committee of 5 members and then assign 3 distinct awards among them?",
+      "options": [
+        "441",
+        "210",
+        "1260",
+        "21"
+      ],
+      "correct_index": 2,
+      "explanation": "Committee: C(7,5) = 21. Podium: Arrange 3 from committee: P(5,3) = 60.\nTotal: 21 × 60 = 1260.",
+      "estimated_seconds": 54,
+      "source": "llm:2026-12-27",
+      "uid": "ha_ce88c99e0013"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Combined Rate",
+      "question": "Leo can complete a project in 12 days, and Simran can complete it in 20 days.\nWorking together, how long will they take?",
+      "options": [
+        "16 days",
+        "9.9 days",
+        "11 days",
+        "7.5 days"
+      ],
+      "correct_index": 3,
+      "explanation": "Combined daily rate = 1/12 + 1/20 = 2/15. Total time = 7.5 days.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_935480327f8c"
     },
     {
       "topic": "Commercial Math",
       "subtopic": "Successive Discounts",
-      "question": "A retailer offers two successive discounts of 30% and 20%.\nWhat single equivalent discount percentage matches them?",
+      "question": "A retailer offers two successive discounts of 30% and 30%.\nWhat single equivalent discount percentage matches them?",
       "options": [
-        "50%",
-        "44%",
-        "45%",
-        "10%"
+        "5%",
+        "60%",
+        "55%",
+        "51%"
       ],
-      "correct_index": 1,
-      "explanation": "Effective discount = d1 + d2 − (d1×d2)/100 = 30 + 20 − 6 = 44%.",
+      "correct_index": 3,
+      "explanation": "Effective discount = d1 + d2 − (d1×d2)/100 = 30 + 30 − 9 = 51%.",
       "estimated_seconds": 40,
       "source": "evergreen",
-      "uid": "ha_97993183d6ef"
+      "uid": "ha_962d38bd9536"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Circular Seating",
+      "question": "Six friends (Hannah, Leo, Samuel, Simran, Varun, Zara) sit around a circular table facing the center:\n• Varun sits directly opposite Zara.\n• Samuel sits immediately to the right of Varun.\n• Leo sits immediately to the left of Varun.\n• Hannah sits directly opposite Leo.\n• Simran sits between Zara and Leo.\n\nWho sits immediately between Samuel and Zara?",
+      "options": [
+        "Varun",
+        "Simran",
+        "Leo",
+        "Hannah"
+      ],
+      "correct_index": 3,
+      "explanation": "Clockwise order around the circle is Varun, Leo, Simran, Zara, Hannah, Samuel. Therefore the answer is Hannah.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ha_a17891c4d8c9"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): The probability of rolling a 7 on one standard die is 0.\n\nReason (R): The median of {2, 4, 6} is 4.",
+      "options": [
+        "Both A and R are true, but R does not explain A",
+        "Both A and R are true, and R explains A",
+        "A is false, but R is true",
+        "A is true, but R is false"
+      ],
+      "correct_index": 0,
+      "explanation": "Both statements are true facts, but R has nothing to do with A.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_5fe9b39ac343"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Successive Discounts & Profit",
+      "question": "A sneakers at Evergreen Mills has marked price 69. The shop offers 17% off, then an extra 7% off on the reduced price. If the cost price is 48, what is the profit?",
+      "options": [
+        "£ 9.27",
+        "£ 5.26",
+        "£ 4.44",
+        "£ 2.86"
+      ],
+      "correct_index": 1,
+      "explanation": "Marked price: 69. First discount: 17% → 57.27. Second discount: 7% → 53.26. Profit = 53.26 - Cost price (48) = 5.26.",
+      "estimated_seconds": 54,
+      "source": "llm:2026-12-27",
+      "uid": "ha_fdcfab2e07b3"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Circular Seating",
+      "question": "Six friends (Amelia, Freya, Hana, Min-Jun, Omar, Zara) sit around a circular table facing the center:\n• Omar sits directly opposite Zara.\n• Freya sits immediately to the right of Omar.\n• Hana sits immediately to the left of Omar.\n• Min-Jun sits directly opposite Hana.\n• Amelia sits between Zara and Hana.\n\nWho sits immediately to the left of Min-Jun?",
+      "options": [
+        "Min-Jun",
+        "Hana",
+        "Zara",
+        "Freya"
+      ],
+      "correct_index": 2,
+      "explanation": "Clockwise order around the circle is Omar, Hana, Amelia, Zara, Min-Jun, Freya. Therefore the answer is Zara.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ha_f21fa558b04a"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Dosage Calculation (UCAT)",
+      "question": "A patient weighs 80 kg and is prescribed 12 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
+      "options": [
+        "960 mg",
+        "2000 mg",
+        "2220 mg",
+        "1920 mg"
+      ],
+      "correct_index": 3,
+      "explanation": "Per dose = 80 × 12 = 960 mg. Over 2 dose(s) = 1920 mg.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_47777ab523b3"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Two Dice",
+      "question": "Two fair six-sided dice are rolled together.\nWhat is the probability that their sum is at least 9?",
+      "options": [
+        "13/18",
+        "5/17",
+        "5/18",
+        "1/3"
+      ],
+      "correct_index": 2,
+      "explanation": "There are 10 favorable outcomes out of 36 total pairs, reducing to 5/18.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_fb1a5f563003"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "IV Infusion Rate (UCAT)",
+      "question": "A clinician must infuse 1500 mL of saline evenly over 10 hours.\nWhat pump rate (in mL/hr) should be set?",
+      "options": [
+        "125 mL/hr",
+        "136 mL/hr",
+        "175 mL/hr",
+        "150 mL/hr"
+      ],
+      "correct_index": 3,
+      "explanation": "Rate = Total Volume / Hours = 1500 / 10 = 150 mL/hr.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "ha_d672a3b52f15"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Circular Seating",
+      "question": "Six friends (Dev, Hana, Hannah, Kofi, Omar, Rahul) sit around a circular table facing the center:\n• Hannah sits directly opposite Omar.\n• Hana sits immediately to the right of Hannah.\n• Dev sits immediately to the left of Hannah.\n• Kofi sits directly opposite Dev.\n• Rahul sits between Omar and Dev.\n\nWho sits immediately between Hana and Omar?",
+      "options": [
+        "Kofi",
+        "Hana",
+        "Rahul",
+        "Hannah"
+      ],
+      "correct_index": 0,
+      "explanation": "Clockwise order around the circle is Hannah, Dev, Rahul, Omar, Kofi, Hana. Therefore the answer is Kofi.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ha_1bfa517ad087"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 300 m train travels at 90 km/h.\nHow many seconds does it take to completely cross a 75 m platform?",
+      "options": [
+        "3 sec",
+        "20 sec",
+        "12 sec",
+        "15 sec"
+      ],
+      "correct_index": 3,
+      "explanation": "Speed = 90×(5/18) = 25 m/s. Total distance = 300+75 = 375 m. Time = 375/25 = 15 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_7a65a4fec076"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ◆ y = x² − y², what is the value of 13 ◆ 11?",
+      "options": [
+        "48",
+        "50",
+        "43",
+        "51"
+      ],
+      "correct_index": 0,
+      "explanation": "13² − 11² = 169 − 121 = 48.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_ce85236d9447"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 240 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 75 m platform?",
+      "options": [
+        "5 sec",
+        "16 sec",
+        "21 sec",
+        "26 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Speed = 54×(5/18) = 15 m/s. Total distance = 240+75 = 315 m. Time = 315/15 = 21 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_c68a394dfce1"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Cost & Selling Price",
+      "question": "An item is sold for €1380 at a profit of 15%.\nWhat was its original cost price?",
+      "options": [
+        "€1150",
+        "€1200",
+        "€1173",
+        "€1250"
+      ],
+      "correct_index": 1,
+      "explanation": "CP = SP / (1 + 15/100) = 1380 / 1.15 = €1200.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_976750cf9bd4"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 20% acid solution be mixed with a 65% acid solution to obtain a 37% acid solution?",
+      "options": [
+        "5:3",
+        "7:4",
+        "28:17",
+        "14:9"
+      ],
+      "correct_index": 2,
+      "explanation": "By alligation, ratio = (65−37) : (37−20) = 28:17 = 28:17.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_0a6ecb44d910"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): Every square is a rectangle.\n\nReason (R): Every prime number greater than 2 is odd.",
+      "options": [
+        "Both A and R are true, but R does not explain A",
+        "A is false, but R is true",
+        "A is true, but R is false",
+        "Both A and R are true, and R explains A"
+      ],
+      "correct_index": 0,
+      "explanation": "Both statements are mathematically true, but unrelated.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_1a05a4522f56"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Ratio Comparison",
+      "question": "Units sold by department:\nCustomer S | Q1:  50 | Q2:  80\nResearch   | Q1: 140 | Q2: 130\nEngineerin | Q1: 120 | Q2: 100\nOperations | Q1:  90 | Q2: 130\n\nWhat is the simplified Q2 ratio of Research to Customer Support?",
+      "options": [
+        "7:5",
+        "13:8",
+        "13:9",
+        "26:9"
+      ],
+      "correct_index": 1,
+      "explanation": "Q2 values are 130 and 80. Dividing by GCD(130, 80) = 10 gives 13:8.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_1ee3f89181e4"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 3 red, 3 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
+      "options": [
+        "1/13",
+        "1/12",
+        "11/12",
+        "1/6"
+      ],
+      "correct_index": 1,
+      "explanation": "P = (3/9) × (2/8) = 1/12.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_bf3ee4830b9c"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Ratio Comparison",
+      "question": "Units sold by department:\nResearch   | Q1: 110 | Q2: 120\nProduct    | Q1: 120 | Q2: 130\nLogistics  | Q1: 110 | Q2:  90\nQuality As | Q1:  40 | Q2:  80\n\nWhat is the simplified Q2 ratio of Product to Research?",
+      "options": [
+        "7:6",
+        "13:12",
+        "15:13",
+        "13:11"
+      ],
+      "correct_index": 1,
+      "explanation": "Q2 values are 130 and 120. Dividing by GCD(130, 120) = 10 gives 13:12.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_c81dd9adf101"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Combinations",
+      "question": "At Harborview Tech, 8 candidates from Research apply for a jury of 4 people (order does not matter).\nIn how many different ways can it be formed?",
+      "options": [
+        "1680",
+        "32",
+        "78",
+        "70"
+      ],
+      "correct_index": 3,
+      "explanation": "C(8, 4) = 8!/(4!·4!) = 70.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_48901ee5071c"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Diagnostic Sensitivity (UCAT)",
+      "question": "Out of 400 patients screened, 20% actually have a condition.\nA test with 90% sensitivity is used.\nHow many affected patients test POSITIVE?",
+      "options": [
+        "82",
+        "72",
+        "360",
+        "80"
+      ],
+      "correct_index": 1,
+      "explanation": "Affected = 20% of 400 = 80. True positives = 90% of 80 = 72.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_34a35c622aa1"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Ordered Selections",
+      "question": "8 finalists compete at the train station.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
+      "options": [
+        "56",
+        "512",
+        "344",
+        "336"
+      ],
+      "correct_index": 3,
+      "explanation": "Order matters: P(8, 3) = 8!/(5!) = 336.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_3665c9380832"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. Some squares are rectangles.\n2. No rectangles are polygons.\n\nConclusions:\nI. All squares are polygons.\nII. Some squares are not polygons.",
+      "options": [
+        "Only I follows",
+        "Neither I nor II follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "correct_index": 2,
+      "explanation": "The squares that are rectangles cannot be polygons, so Some squares are not polygons (II). Thus I is impossible.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_484062e06aa2"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Boats & Streams",
+      "question": "A boat travels 46 km downstream in 2 hours.\nIf the river current is 5 km/h, what is the boat's speed upstream?",
+      "options": [
+        "6 km/h",
+        "23 km/h",
+        "18 km/h",
+        "13 km/h"
+      ],
+      "correct_index": 3,
+      "explanation": "Downstream speed = 46/2 = 23 km/h. Still-water speed = 23−5 = 18 km/h. Upstream = 18−5 = 13 km/h.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_fcb8060ad557"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Combined Rate",
+      "question": "Farah can complete a project in 12 days, and Emma can complete it in 18 days.\nWorking together, how long will they take?",
+      "options": [
+        "7.2 days",
+        "15 days",
+        "11 days",
+        "8.36 days"
+      ],
+      "correct_index": 0,
+      "explanation": "Combined daily rate = 1/12 + 1/18 = 5/36. Total time = 7.2 days.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_5edfe9987b79"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ⊕ y = x² − y², what is the value of 9 ⊕ 7?",
+      "options": [
+        "28",
+        "34",
+        "36",
+        "32"
+      ],
+      "correct_index": 3,
+      "explanation": "9² − 7² = 81 − 49 = 32.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_5522fef53b7a"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Arjun, Elena, Meera, Priya, Wei) sit in a single row left-to-right:\n• Priya sits at the far left end.\n• Arjun sits directly in the middle.\n• Wei sits immediately to the right of Priya.\n• Elena sits at the far right end.\n\nWho sits 2nd from right?",
+      "options": [
+        "Elena",
+        "Meera",
+        "Wei",
+        "Priya"
+      ],
+      "correct_index": 1,
+      "explanation": "From the clues, the unique order left-to-right is: Priya - Wei - Arjun - Meera - Elena. So Meera sits 2nd from right.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_bacd1dcf30d4"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 240 m train travels at 108 km/h.\nHow many seconds does it take to completely cross a 600 m platform?",
+      "options": [
+        "28 sec",
+        "33 sec",
+        "20 sec",
+        "8 sec"
+      ],
+      "correct_index": 0,
+      "explanation": "Speed = 108×(5/18) = 30 m/s. Total distance = 240+600 = 840 m. Time = 840/30 = 28 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_82094e2d6990"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "IV Infusion Rate (UCAT)",
+      "question": "A clinician must infuse 750 mL of saline evenly over 2 hours.\nWhat pump rate (in mL/hr) should be set?",
+      "options": [
+        "350 mL/hr",
+        "400 mL/hr",
+        "250 mL/hr",
+        "375 mL/hr"
+      ],
+      "correct_index": 3,
+      "explanation": "Rate = Total Volume / Hours = 750 / 2 = 375 mL/hr.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "ha_fa16669dc0e6"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "IV Infusion Rate (UCAT)",
+      "question": "A clinician must infuse 750 mL of saline evenly over 6 hours.\nWhat pump rate (in mL/hr) should be set?",
+      "options": [
+        "107 mL/hr",
+        "125 mL/hr",
+        "150 mL/hr",
+        "100 mL/hr"
+      ],
+      "correct_index": 1,
+      "explanation": "Rate = Total Volume / Hours = 750 / 6 = 125 mL/hr.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "ha_677038cf65b2"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Combinations",
+      "question": "At Evergreen Mills, 9 candidates from Quality Assurance apply for a committee of 2 people (order does not matter).\nIn how many different ways can it be formed?",
+      "options": [
+        "72",
+        "36",
+        "45",
+        "18"
+      ],
+      "correct_index": 1,
+      "explanation": "C(9, 2) = 9!/(2!·7!) = 36.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_73797239f8a5"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Linear Arrangements",
+      "question": "In how many distinct ways can 4 distinct books be arranged in a single row on display?",
+      "options": [
+        "24",
+        "6",
+        "12",
+        "16"
+      ],
+      "correct_index": 0,
+      "explanation": "Number of permutations of 4 distinct items is 4! = 24.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "ha_93c536fcd7b5"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 20% acid solution be mixed with a 45% acid solution to obtain a 26% acid solution?",
+      "options": [
+        "19:6",
+        "3:1",
+        "19:7",
+        "6:19"
+      ],
+      "correct_index": 0,
+      "explanation": "By alligation, ratio = (45−26) : (26−20) = 19:6 = 19:6.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_f243d2cab314"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 4 red, 5 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+      "options": [
+        "1/11",
+        "2/11",
+        "9/11",
+        "3/11"
+      ],
+      "correct_index": 1,
+      "explanation": "P = (5/11) × (4/10) = 2/11.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_eef11d5da46d"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Dosage Calculation (UCAT)",
+      "question": "A patient weighs 40 kg and is prescribed 2 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
+      "options": [
+        "160 mg",
+        "200 mg",
+        "80 mg",
+        "208 mg"
+      ],
+      "correct_index": 0,
+      "explanation": "Per dose = 40 × 2 = 80 mg. Over 2 dose(s) = 160 mg.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_912d372ef5af"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 3 red, 3 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+      "options": [
+        "1/4",
+        "2/11",
+        "1/11",
+        "2/13"
+      ],
+      "correct_index": 1,
+      "explanation": "P = (5/11) × (4/10) = 2/11.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_a5104aad6a8e"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 30% acid solution be mixed with a 50% acid solution to obtain a 36% acid solution?",
+      "options": [
+        "8:5",
+        "8:3",
+        "9:4",
+        "7:3"
+      ],
+      "correct_index": 3,
+      "explanation": "By alligation, ratio = (50−36) : (36−30) = 14:6 = 7:3.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_034d70967897"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Combined Rate",
+      "question": "Olivia can complete a project in 12 days, and Aanya can complete it in 20 days.\nWorking together, how long will they take?",
+      "options": [
+        "11 days",
+        "16 days",
+        "7.5 days",
+        "8.7 days"
+      ],
+      "correct_index": 2,
+      "explanation": "Combined daily rate = 1/12 + 1/20 = 2/15. Total time = 7.5 days.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_b8a612261e42"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Dev, Lucas, Sofia, Vikram, Yusuf) sit in a single row left-to-right:\n• Sofia sits at the far left end.\n• Vikram sits directly in the middle.\n• Lucas sits immediately to the right of Sofia.\n• Dev sits at the far right end.\n\nWho sits in the middle?",
+      "options": [
+        "Lucas",
+        "Dev",
+        "Yusuf",
+        "Vikram"
+      ],
+      "correct_index": 3,
+      "explanation": "From the clues, the unique order left-to-right is: Sofia - Lucas - Vikram - Yusuf - Dev. So Vikram sits in the middle.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_260a36c7aadd"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): The product of two negative numbers is negative.\n\nReason (R): Multiplying by −1 reverses sign on the number line.",
+      "options": [
+        "Both A and R are true, but R does not explain A",
+        "A is false, but R is true",
+        "Both A and R are true, and R explains A",
+        "A is true, but R is false"
+      ],
+      "correct_index": 1,
+      "explanation": "A is false (negative × negative = positive); R is true.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_412452de3db2"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): A triangle with sides 3, 4, and 5 is right-angled.\n\nReason (R): 3² + 4² equals 5².",
+      "options": [
+        "A is true, but R is false",
+        "A is false, but R is true",
+        "Both A and R are true, but R does not explain A",
+        "Both A and R are true, and R explains A"
+      ],
+      "correct_index": 3,
+      "explanation": "By the converse of Pythagoras' theorem, 9 + 16 = 25 confirms a right angle.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_a95dd5ffd2a6"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Ordered Selections",
+      "question": "7 finalists compete at the farmers market.\nIn how many distinct ways can 1st and 2nd prizes be awarded?",
+      "options": [
+        "49",
+        "39",
+        "42",
+        "21"
+      ],
+      "correct_index": 2,
+      "explanation": "Order matters: P(7, 2) = 7!/(5!) = 42.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_9efa27fc2acf"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Successive Discounts & Profit",
+      "question": "A tripod at Meridian Solar has marked price 38. The shop offers 10% off, then an extra 15% off on the reduced price. If the cost price is 24, what is the profit?",
+      "options": [
+        "₹ 10.2",
+        "₹ 3.87",
+        "₹ 4.5",
+        "₹ 5.07"
+      ],
+      "correct_index": 3,
+      "explanation": "Marked price: 38. First discount: 10% → 34.20. Second discount: 15% → 29.07. Profit = 29.07 - Cost price (24) = 5.07.",
+      "estimated_seconds": 63,
+      "source": "llm:2026-12-27",
+      "uid": "ha_cd626f6349ad"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation & Ratio",
+      "question": "farmers market contains a solution with 61% salt, and airport terminal contains one with 32% salt. To obtain a mixture with 36% salt, in what ratio should you mix the 61% solution (farmers market) with the 32% solution (airport terminal)? (Give ratio as 61%:32%)",
+      "options": [
+        "21:21",
+        "25:4",
+        "29:29",
+        "4:25"
+      ],
+      "correct_index": 1,
+      "explanation": "Let solution A (farmers market) have 61% salt, solution B (airport terminal) 32% salt.\nRequired: 36% salt.\nAlligation rule: Mix A:B = (perc_high-req):(req-perc_low) = (61-36):(36-32) = 25:4.\nThus, mix 25 parts of '61%' solution (farmers market) with 4 parts of '32%' solution (airport terminal) — ratio 25:4.",
+      "estimated_seconds": 40,
+      "source": "llm:2026-12-27",
+      "uid": "ha_fcda909e4789"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): Increasing a price by 20% and then decreasing it by 20% lowers the price.\n\nReason (R): The 20% decrease is applied to the larger, already-increased price.",
+      "options": [
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "Both A and R are true, and R explains A",
+        "A is false, but R is true"
+      ],
+      "correct_index": 2,
+      "explanation": "1.2 × 0.8 = 0.96, because 20% of 120 is 24, larger than 20.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_8ca2d54bffb3"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Boats & Streams",
+      "question": "A boat travels 78 km downstream in 3 hours.\nIf the river current is 4 km/h, what is the boat's speed upstream?",
+      "options": [
+        "12 km/h",
+        "26 km/h",
+        "22 km/h",
+        "18 km/h"
+      ],
+      "correct_index": 3,
+      "explanation": "Downstream speed = 78/3 = 26 km/h. Still-water speed = 26−4 = 22 km/h. Upstream = 22−4 = 18 km/h.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_9aea36820f74"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Sofia − Sophia − Shreya\", how is Sofia related to Shreya?",
+      "options": [
+        "Maternal Grandmother",
+        "Sister",
+        "Mother",
+        "Aunt"
+      ],
+      "correct_index": 0,
+      "explanation": "Sofia is the mother of Sophia, who is the mother of Shreya → maternal grandmother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_e52630e51741"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 6 red, 3 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+      "options": [
+        "3/56",
+        "3/55",
+        "2/55",
+        "4/55"
+      ],
+      "correct_index": 1,
+      "explanation": "P = (3/11) × (2/10) = 3/55.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_0a5bad292a0c"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 10% acid solution be mixed with a 70% acid solution to obtain a 45% acid solution?",
+      "options": [
+        "6:7",
+        "7:5",
+        "5:7",
+        "4:7"
+      ],
+      "correct_index": 2,
+      "explanation": "By alligation, ratio = (70−45) : (45−10) = 25:35 = 5:7.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_da2ae3529613"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "Define x ★ y = 2(x + y).\nWhat is (14 ★ 8) − 6?",
+      "options": [
+        "32",
+        "46",
+        "40",
+        "38"
+      ],
+      "correct_index": 3,
+      "explanation": "14 ★ 8 = 2(14+8) = 44. Subtracting 6 gives 38.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_809c1aec58ce"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 30% acid solution be mixed with a 65% acid solution to obtain a 47% acid solution?",
+      "options": [
+        "18:17",
+        "9:8",
+        "1:1",
+        "17:18"
+      ],
+      "correct_index": 0,
+      "explanation": "By alligation, ratio = (65−47) : (47−30) = 18:17 = 18:17.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_df6855f4a225"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of €8000 at 10% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "€80",
+        "€160",
+        "€40",
+        "€1600"
+      ],
+      "correct_index": 0,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 8000 × (10/100)² = €80.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_02609eeba82d"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Percentage Share",
+      "question": "Units sold by department:\nQuality As | Q1: 120 | Q2: 100\nMarketing  | Q1:  70 | Q2:  90\nDesign     | Q1:  90 | Q2:  80\nLogistics  | Q1:  70 | Q2:  90\n\nWhat percentage of total Q2 units came from Logistics?",
+      "options": [
+        "20%",
+        "30%",
+        "35%",
+        "25%"
+      ],
+      "correct_index": 3,
+      "explanation": "Q2 total = 360. Logistics share = 90/360 × 100 ≈ 25.0%.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_a2ed48f75759"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Cost & Selling Price",
+      "question": "An item is sold for ₹300 at a profit of 20%.\nWhat was its original cost price?",
+      "options": [
+        "₹250",
+        "₹200",
+        "₹300",
+        "₹240"
+      ],
+      "correct_index": 0,
+      "explanation": "CP = SP / (1 + 20/100) = 300 / 1.2 = ₹250.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_6cf73a5da928"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Amelia − Tanvi − Isabella\", how is Amelia related to Isabella?",
+      "options": [
+        "Sister",
+        "Maternal Grandmother",
+        "Mother",
+        "Aunt"
+      ],
+      "correct_index": 1,
+      "explanation": "Amelia is the mother of Tanvi, who is the mother of Isabella → maternal grandmother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_1df146668294"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): Human arteries generally carry blood away from the heart.\n\nReason (R): Capillaries have thick muscular walls to pump blood.",
+      "options": [
+        "A is false, but R is true",
+        "Both A and R are true, and R explains A",
+        "A is true, but R is false",
+        "Both A and R are true, but R does not explain A"
+      ],
+      "correct_index": 2,
+      "explanation": "A is true, whereas capillaries are actually single-cell thin for exchange.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_7f2656dd55b8"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Committee & Podium Arrangement",
+      "question": "In Logistics, Dev, Siddharth, Vikram, Yusuf, Leo, Pooja, Sophia are eligible. How many ways can you select a committee of 4 members and then assign 3 distinct awards among them?",
+      "options": [
+        "840",
+        "210",
+        "35",
+        "44100"
+      ],
+      "correct_index": 0,
+      "explanation": "Committee: C(7,4) = 35. Podium: Arrange 3 from committee: P(4,3) = 24.\nTotal: 35 × 24 = 840.",
+      "estimated_seconds": 53,
+      "source": "llm:2026-12-27",
+      "uid": "ha_431e3141ce8b"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Ishita − Chloe ÷ Lucas\", how is Ishita related to Lucas?",
+      "options": [
+        "Grandmother",
+        "Sister",
+        "Aunt",
+        "Mother"
+      ],
+      "correct_index": 3,
+      "explanation": "Ishita is the mother of Chloe, and Chloe is the sister of Lucas, so Ishita is Lucas's mother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_32f8220e493e"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 180 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 105 m platform?",
+      "options": [
+        "12 sec",
+        "7 sec",
+        "19 sec",
+        "24 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Speed = 54×(5/18) = 15 m/s. Total distance = 180+105 = 285 m. Time = 285/15 = 19 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_8b621171eb92"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Aggregate Growth Rate",
+      "question": "Units sold by department:\nProduct    | Q1:  40 | Q2:  50\nQuality As | Q1:  70 | Q2: 110\nDesign     | Q1: 110 | Q2: 120\nLogistics  | Q1: 130 | Q2: 150\n\nWhat is the overall % change from Q1 total to Q2 total?",
+      "options": [
+        "26.9%",
+        "22.9%",
+        "18.9%",
+        "18.6%"
+      ],
+      "correct_index": 1,
+      "explanation": "Q1 total = 350, Q2 total = 430. % change = (430 − 350)/350 × 100 ≈ 22.9%.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_872c3268ad03"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 20% acid solution be mixed with a 45% acid solution to obtain a 34% acid solution?",
+      "options": [
+        "13:15",
+        "22:15",
+        "3:4",
+        "11:14"
+      ],
+      "correct_index": 3,
+      "explanation": "By alligation, ratio = (45−34) : (34−20) = 11:14 = 11:14.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_302b6d4573d3"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All metals are conductors.\n2. No conductors are solids.\n\nConclusions:\nI. No metals are solids.\nII. Some solids are metals.",
+      "options": [
+        "Both I and II follow",
+        "Only II follows",
+        "Neither I nor II follows",
+        "Only I follows"
+      ],
+      "correct_index": 3,
+      "explanation": "Since metals is wholly inside conductors and conductors is disjoint from solids, no metals can be solids.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_2e26299c1037"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Boats & Streams",
+      "question": "A boat travels 50 km downstream in 2 hours.\nIf the river current is 5 km/h, what is the boat's speed upstream?",
+      "options": [
+        "25 km/h",
+        "8 km/h",
+        "20 km/h",
+        "15 km/h"
+      ],
+      "correct_index": 3,
+      "explanation": "Downstream speed = 50/2 = 25 km/h. Still-water speed = 25−5 = 20 km/h. Upstream = 20−5 = 15 km/h.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_ae6f12367951"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Committee & Podium Arrangement",
+      "question": "In Product, Arjun, Freya, Olivia, Aarav, Simran, Kabir, Pooja are eligible. How many ways can you select a committee of 3 members and then assign 3 distinct awards among them?",
+      "options": [
+        "44100",
+        "1225",
+        "210",
+        "35"
+      ],
+      "correct_index": 2,
+      "explanation": "Committee: C(7,3) = 35. Podium: Arrange 3 from committee: P(3,3) = 6.\nTotal: 35 × 6 = 210.",
+      "estimated_seconds": 44,
+      "source": "llm:2026-12-27",
+      "uid": "ha_a69141a72f55"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Partial Collaboration",
+      "question": "Freya finishes a task in 16 days and Hana in 48 days.\nThey work together for 10 days, then Freya leaves.\nHow many MORE days does Hana need to finish?",
+      "options": [
+        "8 days",
+        "10 days",
+        "6 days",
+        "18 days"
+      ],
+      "correct_index": 0,
+      "explanation": "In 10 days together they finish 5/6 of the work. Remaining 1/6 at rate 1/48/day takes 8 days.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_58cd21e9f803"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "IV Infusion Rate (UCAT)",
+      "question": "A clinician must infuse 600 mL of saline evenly over 6 hours.\nWhat pump rate (in mL/hr) should be set?",
+      "options": [
+        "100 mL/hr",
+        "75 mL/hr",
+        "125 mL/hr",
+        "85 mL/hr"
+      ],
+      "correct_index": 0,
+      "explanation": "Rate = Total Volume / Hours = 600 / 6 = 100 mL/hr.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "ha_97f69fe35612"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Partial Collaboration",
+      "question": "Pooja finishes a task in 20 days and Omar in 30 days.\nThey work together for 10 days, then Pooja leaves.\nHow many MORE days does Omar need to finish?",
+      "options": [
+        "7 days",
+        "3 days",
+        "15 days",
+        "5 days"
+      ],
+      "correct_index": 3,
+      "explanation": "In 10 days together they finish 5/6 of the work. Remaining 1/6 at rate 1/30/day takes 5 days.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_6c0013f5505c"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Amara − Simran − Tariq\", how is Amara related to Tariq?",
+      "options": [
+        "Mother",
+        "Sister",
+        "Maternal Grandmother",
+        "Aunt"
+      ],
+      "correct_index": 2,
+      "explanation": "Amara is the mother of Simran, who is the mother of Tariq → maternal grandmother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_a4e265956df4"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Committee & Podium Arrangement",
+      "question": "In Quality Assurance, Ishita, Aanya, Elena, Siddharth, Sophia, Hana, Freya are eligible. How many ways can you select a committee of 4 members and then assign 3 distinct awards among them?",
+      "options": [
+        "840",
+        "35",
+        "210",
+        "44100"
+      ],
+      "correct_index": 0,
+      "explanation": "Committee: C(7,4) = 35. Podium: Arrange 3 from committee: P(4,3) = 24.\nTotal: 35 × 24 = 840.",
+      "estimated_seconds": 54,
+      "source": "llm:2026-12-27",
+      "uid": "ha_01bd7d5d7053"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): Human red blood cells lack a nucleus at maturity.\n\nReason (R): Enzymes act as biological catalysts.",
+      "options": [
+        "A is false, but R is true",
+        "A is true, but R is false",
+        "Both A and R are true, but R does not explain A",
+        "Both A and R are true, and R explains A"
+      ],
+      "correct_index": 2,
+      "explanation": "Both facts are true in biology, yet unrelated.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_fe8e3304ea9a"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Rohan + Kabir × Tanvi\", how is Rohan related to Tanvi?",
+      "options": [
+        "Grandfather",
+        "Uncle",
+        "Brother",
+        "Father"
+      ],
+      "correct_index": 3,
+      "explanation": "Rohan is the father of Kabir, and Kabir is the brother of Tanvi, so Rohan is Tanvi's father.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_9e84bc76abe1"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ★ y = x×y + 3, evaluate:\n(11 ★ 3) + 5",
+      "options": [
+        "36",
+        "41",
+        "44",
+        "50"
+      ],
+      "correct_index": 1,
+      "explanation": "(11 ★ 3) = 11×3 + 3 = 36. Adding 5 gives 41.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_aa1e08993412"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 240 m train travels at 36 km/h.\nHow many seconds does it take to completely cross a 90 m platform?",
+      "options": [
+        "24 sec",
+        "38 sec",
+        "33 sec",
+        "9 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Speed = 36×(5/18) = 10 m/s. Total distance = 240+90 = 330 m. Time = 330/10 = 33 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_31cac0b4a781"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of $10000 at 15% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "$225",
+        "$3000",
+        "$450",
+        "$112"
+      ],
+      "correct_index": 0,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 10000 × (15/100)² = $225.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_04e611dfc837"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 5 red, 6 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+      "options": [
+        "1/78",
+        "1/79",
+        "2/79",
+        "1/39"
+      ],
+      "correct_index": 0,
+      "explanation": "P = (2/13) × (1/12) = 1/78.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_a311e13a8214"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Committee & Podium Arrangement",
+      "question": "In Quality Assurance, Manish, Maya, Neha, Mei, Meera, Sneha, Hana are eligible. How many ways can you select a committee of 5 members and then assign 3 distinct awards among them?",
+      "options": [
+        "441",
+        "44100",
+        "21",
+        "1260"
+      ],
+      "correct_index": 3,
+      "explanation": "Committee: C(7,5) = 21. Podium: Arrange 3 from committee: P(5,3) = 60.\nTotal: 21 × 60 = 1260.",
+      "estimated_seconds": 45,
+      "source": "llm:2026-12-27",
+      "uid": "ha_f4bfa1ea7668"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Tanvi − Riya ÷ Rahul\", how is Tanvi related to Rahul?",
+      "options": [
+        "Aunt",
+        "Sister",
+        "Mother",
+        "Grandmother"
+      ],
+      "correct_index": 2,
+      "explanation": "Tanvi is the mother of Riya, and Riya is the sister of Rahul, so Tanvi is Rahul's mother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_30cad9c8f4ef"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): The square root of 2 cannot be written as p/q with integers p, q (q≠0).\n\nReason (R): No integer square is equal to twice another integer square.",
+      "options": [
+        "A is true, but R is false",
+        "Both A and R are true, but R does not explain A",
+        "A is false, but R is true",
+        "Both A and R are true, and R explains A"
+      ],
+      "correct_index": 3,
+      "explanation": "That prime-factor parity contradiction is the classic proof that √2 is irrational.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_a79bcb3ebac8"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI",
+      "question": "Daniel invests 3703 at 6% per annum. What is the difference between compound and simple interest after 2 years?",
+      "options": [
+        "£444.36",
+        "£457.69",
+        "£20",
+        "£13.33"
+      ],
+      "correct_index": 3,
+      "explanation": "SI for 2 years: 3703×6×2/100 = 444.36.\nCI: 3703×((1+6/100)^2-1) = 457.69.\nDifference: 457.69 - 444.36 = 13.33.",
+      "estimated_seconds": 56,
+      "source": "llm:2026-12-27",
+      "uid": "ha_6227feb90894"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "Define x ⊕ y = 2(x + y).\nWhat is (7 ⊕ 5) − 5?",
+      "options": [
+        "19",
+        "14",
+        "23",
+        "24"
+      ],
+      "correct_index": 0,
+      "explanation": "7 ⊕ 5 = 2(7+5) = 24. Subtracting 5 gives 19.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_38bdfe3c1e21"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 6 red, 6 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+      "options": [
+        "2/91",
+        "1/91",
+        "1/92",
+        "1/46"
+      ],
+      "correct_index": 1,
+      "explanation": "P = (2/14) × (1/13) = 1/91.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_05cf27667d27"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Ratio Comparison",
+      "question": "Units sold by department:\nResearch   | Q1:  80 | Q2: 110\nQuality As | Q1: 100 | Q2: 120\nOperations | Q1: 150 | Q2: 160\nLogistics  | Q1: 100 | Q2: 130\n\nWhat is the simplified Q2 ratio of Quality Assurance to Operations?",
+      "options": [
+        "2:3",
+        "4:3",
+        "1:1",
+        "3:4"
+      ],
+      "correct_index": 3,
+      "explanation": "Q2 values are 120 and 160. Dividing by GCD(120, 160) = 40 gives 3:4.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_82fd1c0b9ceb"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Partial Start/Leave",
+      "question": "Shreya and Vikram are carpenter tasked with assembling desks for Nairobi Public Library. They start together, but after 3 days, Vikram leaves. Shreya alone completes the rest in 3.55 days. If Shreya alone can finish in 9 days and Vikram in 11 days, how many days did the whole job take?",
+      "options": [
+        "4.95 days",
+        "6.55 days",
+        "6.22 days",
+        "7.33 days"
+      ],
+      "correct_index": 1,
+      "explanation": "Shreya and Vikram work rates: 1/9 and 1/11 per day.\nBoth work 3 days: work = 3×(1/9+1/11) = 0.61.\nRemaining work: 0.39. Shreya alone: 0.39/(1/9) = 3.55 days.\nTotal time: 3 + 3.55 = 6.55 days.",
+      "estimated_seconds": 65,
+      "source": "llm:2026-12-27",
+      "uid": "ha_2c8f20de0bcb"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Mateo + Diego × Aditya\", how is Mateo related to Aditya?",
+      "options": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Grandfather"
+      ],
+      "correct_index": 2,
+      "explanation": "Mateo is the father of Diego, and Diego is the brother of Aditya, so Mateo is Aditya's father.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_c779b19a4e10"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 30% acid solution be mixed with a 65% acid solution to obtain a 54% acid solution?",
+      "options": [
+        "11:24",
+        "1:2",
+        "24:11",
+        "11:25"
+      ],
+      "correct_index": 0,
+      "explanation": "By alligation, ratio = (65−54) : (54−30) = 11:24 = 11:24.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_c59fa18815ad"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Ratio Comparison",
+      "question": "Units sold by department:\nQuality As | Q1: 160 | Q2: 190\nEngineerin | Q1: 120 | Q2: 110\nFinance    | Q1: 150 | Q2: 130\nMarketing  | Q1: 130 | Q2: 120\n\nWhat is the simplified Q2 ratio of Engineering to Quality Assurance?",
+      "options": [
+        "11:10",
+        "11:18",
+        "4:7",
+        "11:19"
+      ],
+      "correct_index": 3,
+      "explanation": "Q2 values are 110 and 190. Dividing by GCD(110, 190) = 10 gives 11:19.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_53d63078edc6"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Circular Seating",
+      "question": "Six friends (Aanya, Diya, Emma, Noah, Sneha, Sofia) sit around a circular table facing the center:\n• Noah sits directly opposite Sneha.\n• Aanya sits immediately to the right of Noah.\n• Sofia sits immediately to the left of Noah.\n• Diya sits directly opposite Sofia.\n• Emma sits between Sneha and Sofia.\n\nWho sits immediately to the right of Sneha?",
+      "options": [
+        "Diya",
+        "Aanya",
+        "Emma",
+        "Noah"
+      ],
+      "correct_index": 2,
+      "explanation": "Clockwise order around the circle is Noah, Sofia, Emma, Sneha, Diya, Aanya. Therefore the answer is Emma.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ha_46907a1679e3"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI",
+      "question": "Leo invests 5384 at 8% per annum. What is the difference between compound and simple interest after 2 years?",
+      "options": [
+        "£51.69",
+        "£861.44",
+        "£34.46",
+        "£895.9"
+      ],
+      "correct_index": 2,
+      "explanation": "SI for 2 years: 5384×8×2/100 = 861.44.\nCI: 5384×((1+8/100)^2-1) = 895.90.\nDifference: 895.90 - 861.44 = 34.46.",
+      "estimated_seconds": 63,
+      "source": "llm:2026-12-27",
+      "uid": "ha_a06397121b1b"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Cost & Selling Price",
+      "question": "An item is sold for £260 at a profit of 30%.\nWhat was its original cost price?",
+      "options": [
+        "£150",
+        "£250",
+        "£182",
+        "£200"
+      ],
+      "correct_index": 3,
+      "explanation": "CP = SP / (1 + 30/100) = 260 / 1.3 = £200.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_ebdb733122bd"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of £2000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "£10",
+        "£5",
+        "£2",
+        "£200"
+      ],
+      "correct_index": 1,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 2000 × (5/100)² = £5.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_b31e1dc791a7"
     },
     {
       "topic": "Syllogisms",
       "subtopic": "Two-Premise Deduction",
       "question": "Statements:\n1. All sparrows are birds.\n2. All birds are vertebrates.\n\nConclusions:\nI. All sparrows are vertebrates.\nII. All vertebrates are sparrows.",
       "options": [
+        "Only I follows",
         "Both I and II follow",
         "Only II follows",
-        "Only I follows",
         "Neither I nor II follows"
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "sparrows ⊆ birds ⊆ vertebrates guarantees All sparrows are vertebrates (I), but the reverse (II) does not necessarily hold.",
       "estimated_seconds": 50,
       "source": "evergreen",
       "uid": "ha_06a031c714d2"
     },
     {
-      "topic": "Blood Relations",
-      "subtopic": "Coded Family Tree",
-      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Hana ÷ Jonas + Olivia\", how is Hana related to Olivia?",
-      "options": [
-        "Maternal Aunt",
-        "Mother",
-        "Paternal Aunt",
-        "Sister"
-      ],
-      "correct_index": 2,
-      "explanation": "Hana is the sister of Jonas, who is the father of Olivia → paternal aunt.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_d83b989f90ce"
-    },
-    {
-      "topic": "Verbal Reasoning",
-      "subtopic": "Coded Operators",
-      "question": "Define x ★ y = 2(x + y).\nWhat is (6 ★ 2) − 6?",
-      "options": [
-        "10",
-        "4",
-        "12",
-        "15"
-      ],
-      "correct_index": 0,
-      "explanation": "6 ★ 2 = 2(6+2) = 16. Subtracting 6 gives 10.",
-      "estimated_seconds": 40,
-      "source": "evergreen",
-      "uid": "ha_480e4bc1ab27"
-    },
-    {
-      "topic": "Probability",
-      "subtopic": "Without Replacement",
-      "question": "A bag has 3 red, 5 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
-      "options": [
-        "2/13",
-        "5/38",
-        "34/39",
-        "5/39"
-      ],
-      "correct_index": 3,
-      "explanation": "P = (5/13) × (4/12) = 5/39.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ha_16f978bb494b"
-    },
-    {
-      "topic": "Mixtures",
-      "subtopic": "Alligation Ratio",
-      "question": "In what ratio must a 10% acid solution be mixed with a 75% acid solution to obtain a 31% acid solution?",
-      "options": [
-        "44:21",
-        "15:7",
-        "23:11",
-        "11:5"
-      ],
-      "correct_index": 0,
-      "explanation": "By alligation, ratio = (75−31) : (31−10) = 44:21 = 44:21.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_af1b875adb8a"
-    },
-    {
-      "topic": "Logical Deduction",
-      "subtopic": "Circular Seating",
-      "question": "Six friends (Amara, Daniel, Dev, Freya, Ji-Hoon, Jonas) sit around a circular table facing the center:\n• Dev sits directly opposite Amara.\n• Freya sits immediately to the right of Dev.\n• Jonas sits immediately to the left of Dev.\n• Daniel sits directly opposite Jonas.\n• Ji-Hoon sits between Amara and Jonas.\n\nWho sits immediately between Freya and Amara?",
-      "options": [
-        "Freya",
-        "Ji-Hoon",
-        "Daniel",
-        "Amara"
-      ],
-      "correct_index": 2,
-      "explanation": "Clockwise order around the circle is Dev, Jonas, Ji-Hoon, Amara, Daniel, Freya. Therefore the answer is Daniel.",
-      "estimated_seconds": 65,
-      "source": "evergreen",
-      "uid": "ha_488e4b632271"
-    },
-    {
-      "topic": "Blood Relations",
-      "subtopic": "Coded Family Tree",
-      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Varun × Isabella − Nikhil\", how is Varun related to Nikhil?",
-      "options": [
-        "Cousin",
-        "Paternal Uncle",
-        "Father",
-        "Maternal Uncle"
-      ],
-      "correct_index": 3,
-      "explanation": "Varun is the brother of Isabella, who is the mother of Nikhil → maternal uncle.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_2b449f8d32f2"
-    },
-    {
-      "topic": "Logical Deduction",
-      "subtopic": "Circular Seating",
-      "question": "Six friends (Farah, Ji-Hoon, Kabir, Olivia, Priya, Sophia) sit around a circular table facing the center:\n• Kabir sits directly opposite Ji-Hoon.\n• Sophia sits immediately to the right of Kabir.\n• Olivia sits immediately to the left of Kabir.\n• Farah sits directly opposite Olivia.\n• Priya sits between Ji-Hoon and Olivia.\n\nWho sits immediately between Sophia and Ji-Hoon?",
-      "options": [
-        "Sophia",
-        "Ji-Hoon",
-        "Kabir",
-        "Farah"
-      ],
-      "correct_index": 3,
-      "explanation": "Clockwise order around the circle is Kabir, Olivia, Priya, Ji-Hoon, Farah, Sophia. Therefore the answer is Farah.",
-      "estimated_seconds": 65,
-      "source": "evergreen",
-      "uid": "ha_510076df4358"
-    },
-    {
-      "topic": "Finance",
-      "subtopic": "SI vs CI (2 Years)",
-      "question": "On a principal of £15000 at 10% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-      "options": [
-        "£150",
-        "£3000",
-        "£75",
-        "£300"
-      ],
-      "correct_index": 0,
-      "explanation": "For 2 years, CI − SI = P × (R/100)² = 15000 × (10/100)² = £150.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_1e3e00de734d"
-    },
-    {
-      "topic": "Logical Deduction",
-      "subtopic": "Circular Seating",
-      "question": "Six friends (Ji-Hoon, Karan, Lucas, Marco, Rahul, Yusuf) sit around a circular table facing the center:\n• Marco sits directly opposite Karan.\n• Rahul sits immediately to the right of Marco.\n• Yusuf sits immediately to the left of Marco.\n• Ji-Hoon sits directly opposite Yusuf.\n• Lucas sits between Karan and Yusuf.\n\nWho sits directly opposite Rahul?",
-      "options": [
-        "Ji-Hoon",
-        "Lucas",
-        "Marco",
-        "Karan"
-      ],
-      "correct_index": 1,
-      "explanation": "Clockwise order around the circle is Marco, Yusuf, Lucas, Karan, Ji-Hoon, Rahul. Therefore the answer is Lucas.",
-      "estimated_seconds": 65,
-      "source": "evergreen",
-      "uid": "ha_a5b42d387d4d"
-    },
-    {
-      "topic": "Mixtures",
-      "subtopic": "Alligation Ratio",
-      "question": "In what ratio must a 15% acid solution be mixed with a 50% acid solution to obtain a 45% acid solution?",
-      "options": [
-        "1:4",
-        "1:6",
-        "2:7",
-        "6:1"
-      ],
-      "correct_index": 1,
-      "explanation": "By alligation, ratio = (50−45) : (45−15) = 5:30 = 1:6.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_926b517332cf"
-    },
-    {
-      "topic": "Data Interpretation",
-      "subtopic": "Table Ratio Comparison",
-      "question": "Units sold by department:\nCustomer S | Q1: 150 | Q2: 140\nQuality As | Q1: 140 | Q2: 160\nResearch   | Q1: 140 | Q2: 170\nDesign     | Q1: 110 | Q2: 100\n\nWhat is the simplified Q2 ratio of Research to Customer Support?",
-      "options": [
-        "8:7",
-        "9:8",
-        "17:14",
-        "14:17"
-      ],
-      "correct_index": 2,
-      "explanation": "Q2 values are 170 and 140. Dividing by GCD(170, 140) = 10 gives 17:14.",
-      "estimated_seconds": 45,
-      "source": "evergreen",
-      "uid": "ha_6078ab577db2"
-    },
-    {
-      "topic": "Commercial Math",
-      "subtopic": "Cost & Selling Price",
-      "question": "An item is sold for €750 at a profit of 25%.\nWhat was its original cost price?",
-      "options": [
-        "€600",
-        "€650",
-        "€550",
-        "€563"
-      ],
-      "correct_index": 0,
-      "explanation": "CP = SP / (1 + 25/100) = 750 / 1.25 = €600.",
-      "estimated_seconds": 45,
-      "source": "evergreen",
-      "uid": "ha_55591aef25e1"
-    },
-    {
       "topic": "Assertion & Reason",
       "subtopic": "NEET / CUET Format",
-      "question": "Assertion (A): Water boils at 100°C at standard sea-level pressure.\n\nReason (R): At sea level, atmospheric pressure is 1 atm.",
+      "question": "Assertion (A): The sum of angles in a Euclidean triangle is 180°.\n\nReason (R): A triangle can have two obtuse angles.",
       "options": [
         "A is true, but R is false",
-        "Both A and R are true, and R explains A",
         "A is false, but R is true",
-        "Both A and R are true, but R does not explain A"
+        "Both A and R are true, but R does not explain A",
+        "Both A and R are true, and R explains A"
       ],
-      "correct_index": 3,
-      "explanation": "Both statements are true, though 1 atm alone doesn't explain the hydrogen-bonding energy required for boiling.",
+      "correct_index": 0,
+      "explanation": "A is true, while R is false because two obtuse angles already exceed 180°.",
       "estimated_seconds": 45,
       "source": "evergreen",
-      "uid": "ha_d0a59d96de88"
+      "uid": "ha_bf47c960cb3a"
     },
     {
       "topic": "Syllogisms",
       "subtopic": "Two-Premise Deduction",
       "question": "Statements:\n1. All roses are flowers.\n2. All flowers are plants.\n\nConclusions:\nI. All roses are plants.\nII. All plants are roses.",
       "options": [
-        "Only II follows",
         "Both I and II follow",
+        "Neither I nor II follows",
         "Only I follows",
-        "Neither I nor II follows"
+        "Only II follows"
       ],
       "correct_index": 2,
       "explanation": "roses ⊆ flowers ⊆ plants guarantees All roses are plants (I), but the reverse (II) does not necessarily hold.",
@@ -359,409 +2167,1257 @@
       "uid": "ha_fd11e971212c"
     },
     {
-      "topic": "Combinatorics",
-      "subtopic": "Combinations",
-      "question": "At Northstar Logistics, 8 candidates from Operations apply for a jury of 2 people (order does not matter).\nIn how many different ways can it be formed?",
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 6 red, 5 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
       "options": [
-        "56",
-        "28",
-        "16",
-        "36"
-      ],
-      "correct_index": 1,
-      "explanation": "C(8, 2) = 8!/(2!·6!) = 28.",
-      "estimated_seconds": 45,
-      "source": "evergreen",
-      "uid": "ha_c194d764e981"
-    },
-    {
-      "topic": "Clinical Reasoning",
-      "subtopic": "IV Infusion Rate (UCAT)",
-      "question": "A clinician must infuse 750 mL of saline evenly over 5 hours.\nWhat pump rate (in mL/hr) should be set?",
-      "options": [
-        "175 mL/hr",
-        "150 mL/hr",
-        "118 mL/hr",
-        "125 mL/hr"
-      ],
-      "correct_index": 1,
-      "explanation": "Rate = Total Volume / Hours = 750 / 5 = 150 mL/hr.",
-      "estimated_seconds": 35,
-      "source": "evergreen",
-      "uid": "ha_2fa5fe8920d2"
-    },
-    {
-      "topic": "Assertion & Reason",
-      "subtopic": "NEET / CUET Format",
-      "question": "Assertion (A): A leap year always occurs every 4 years without exception.\n\nReason (R): Century years not divisible by 400 (like 1900) are not leap years.",
-      "options": [
-        "A is true, but R is false",
-        "Both A and R are true, and R explains A",
-        "A is false, but R is true",
-        "Both A and R are true, but R does not explain A"
+        "15/92",
+        "5/31",
+        "15/91",
+        "4/23"
       ],
       "correct_index": 2,
-      "explanation": "A is false because of the 400-year rule stated accurately in R.",
-      "estimated_seconds": 45,
-      "source": "evergreen",
-      "uid": "ha_843f5de4a18c"
-    },
-    {
-      "topic": "Verbal Reasoning",
-      "subtopic": "Coded Operators",
-      "question": "If x ⊕ y = x×y + 4, evaluate:\n(7 ⊕ 2) + 4",
-      "options": [
-        "22",
-        "24",
-        "18",
-        "26"
-      ],
-      "correct_index": 0,
-      "explanation": "(7 ⊕ 2) = 7×2 + 4 = 18. Adding 4 gives 22.",
-      "estimated_seconds": 40,
-      "source": "evergreen",
-      "uid": "ha_0cfc61769b98"
-    },
-    {
-      "topic": "Clinical Reasoning",
-      "subtopic": "Diagnostic Sensitivity (UCAT)",
-      "question": "Out of 800 patients screened, 25% actually have a condition.\nA test with 95% sensitivity is used.\nHow many affected patients test POSITIVE?",
-      "options": [
-        "760",
-        "200",
-        "222",
-        "190"
-      ],
-      "correct_index": 3,
-      "explanation": "Affected = 25% of 800 = 200. True positives = 95% of 200 = 190.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_cfbce6f94267"
-    },
-    {
-      "topic": "Commercial Math",
-      "subtopic": "Cost & Selling Price",
-      "question": "An item is sold for $240 at a profit of 20%.\nWhat was its original cost price?",
-      "options": [
-        "$150",
-        "$192",
-        "$250",
-        "$200"
-      ],
-      "correct_index": 3,
-      "explanation": "CP = SP / (1 + 20/100) = 240 / 1.2 = $200.",
-      "estimated_seconds": 45,
-      "source": "evergreen",
-      "uid": "ha_431603c6dea9"
-    },
-    {
-      "topic": "Time & Work",
-      "subtopic": "Combined Rate",
-      "question": "Diya can complete a project in 15 days, and Dev can complete it in 30 days.\nWorking together, how long will they take?",
-      "options": [
-        "45 days",
-        "15 days",
-        "22 days",
-        "10 days"
-      ],
-      "correct_index": 3,
-      "explanation": "Combined daily rate = 1/15 + 1/30 = 1/10. Total time = 10 days.",
-      "estimated_seconds": 45,
-      "source": "evergreen",
-      "uid": "ha_1e0369c7cac9"
-    },
-    {
-      "topic": "Logical Deduction",
-      "subtopic": "Linear Seating",
-      "question": "Five friends (Ethan, Hana, Layla, Tariq, Zara) sit in a single row left-to-right:\n• Zara sits at the far left end.\n• Ethan sits directly in the middle.\n• Hana sits immediately to the right of Zara.\n• Tariq sits at the far right end.\n\nWho sits 2nd from right?",
-      "options": [
-        "Layla",
-        "Zara",
-        "Tariq",
-        "Ethan"
-      ],
-      "correct_index": 0,
-      "explanation": "From the clues, the unique order left-to-right is: Zara - Hana - Ethan - Layla - Tariq. So Layla sits 2nd from right.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_e2a0f67e14a3"
-    },
-    {
-      "topic": "Finance",
-      "subtopic": "SI vs CI (2 Years)",
-      "question": "On a principal of $20000 at 8% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-      "options": [
-        "$128",
-        "$256",
-        "$3200",
-        "$64"
-      ],
-      "correct_index": 0,
-      "explanation": "For 2 years, CI − SI = P × (R/100)² = 20000 × (8/100)² = $128.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_e107eb40e82e"
-    },
-    {
-      "topic": "Assertion & Reason",
-      "subtopic": "NEET / CUET Format",
-      "question": "Assertion (A): Increasing a price by 20% and then decreasing it by 20% lowers the price.\n\nReason (R): The 20% decrease is applied to the larger, already-increased price.",
-      "options": [
-        "Both A and R are true, but R does not explain A",
-        "Both A and R are true, and R explains A",
-        "A is true, but R is false",
-        "A is false, but R is true"
-      ],
-      "correct_index": 1,
-      "explanation": "1.2 × 0.8 = 0.96, because 20% of 120 is 24, larger than 20.",
-      "estimated_seconds": 45,
-      "source": "evergreen",
-      "uid": "ha_8ca2d54bffb3"
-    },
-    {
-      "topic": "Time & Work",
-      "subtopic": "Combined Rate",
-      "question": "Hana can complete a project in 12 days, and Varun can complete it in 24 days.\nWorking together, how long will they take?",
-      "options": [
-        "18 days",
-        "12 days",
-        "8 days",
-        "36 days"
-      ],
-      "correct_index": 2,
-      "explanation": "Combined daily rate = 1/12 + 1/24 = 1/8. Total time = 8 days.",
-      "estimated_seconds": 45,
-      "source": "evergreen",
-      "uid": "ha_7ccc46bc1a98"
-    },
-    {
-      "topic": "Data Interpretation",
-      "subtopic": "Aggregate Growth Rate",
-      "question": "Units sold by department:\nEngineerin | Q1:  70 | Q2: 100\nQuality As | Q1: 160 | Q2: 190\nMarketing  | Q1: 160 | Q2: 200\nLogistics  | Q1: 150 | Q2: 130\n\nWhat is the overall % change from Q1 total to Q2 total?",
-      "options": [
-        "12.9%",
-        "10.8%",
-        "14.8%",
-        "18.8%"
-      ],
-      "correct_index": 2,
-      "explanation": "Q1 total = 540, Q2 total = 620. % change = (620 − 540)/540 × 100 ≈ 14.8%.",
-      "estimated_seconds": 60,
-      "source": "evergreen",
-      "uid": "ha_c91cf04a7e8c"
-    },
-    {
-      "topic": "Data Interpretation",
-      "subtopic": "Table Percentage Share",
-      "question": "Units sold by department:\nCustomer S | Q1: 110 | Q2: 140\nEngineerin | Q1:  60 | Q2:  90\nOperations | Q1: 140 | Q2: 170\nQuality As | Q1:  90 | Q2: 110\n\nWhat percentage of total Q2 units came from Customer Support?",
-      "options": [
-        "32.5%",
-        "38.5%",
-        "22.5%",
-        "27.5%"
-      ],
-      "correct_index": 3,
-      "explanation": "Q2 total = 510. Customer Support share = 140/510 × 100 ≈ 27.5%.",
+      "explanation": "P = (6/14) × (5/13) = 15/91.",
       "estimated_seconds": 55,
       "source": "evergreen",
-      "uid": "ha_4724e337aefc"
+      "uid": "ha_214b7a576bcd"
     },
     {
-      "topic": "Probability",
-      "subtopic": "Two Dice",
-      "question": "Two fair six-sided dice are rolled together.\nWhat is the probability that their sum is at least 10?",
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): If x² = 25, then x must equal 5.\n\nReason (R): Both 5² and (−5)² equal 25.",
       "options": [
-        "5/6",
-        "1/6",
-        "1/8",
-        "2/7"
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true",
+        "Both A and R are true, and R explains A"
       ],
-      "correct_index": 1,
-      "explanation": "There are 6 favorable outcomes out of 36 total pairs, reducing to 1/6.",
+      "correct_index": 2,
+      "explanation": "A is false since x can also be −5; R correctly states why.",
       "estimated_seconds": 45,
       "source": "evergreen",
-      "uid": "ha_58f06299dcee"
+      "uid": "ha_fdd3e57147fb"
     },
     {
       "topic": "Probability",
       "subtopic": "Without Replacement",
-      "question": "A bag has 4 red, 6 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+      "question": "A bag has 4 red, 4 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
       "options": [
-        "6/23",
-        "5/22",
-        "5/23",
-        "5/24"
-      ],
-      "correct_index": 1,
-      "explanation": "P = (6/12) × (5/11) = 5/22.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ha_7a6dc4592634"
-    },
-    {
-      "topic": "Motion",
-      "subtopic": "Boats & Streams",
-      "question": "A boat travels 26 km downstream in 2 hours.\nIf the river current is 2 km/h, what is the boat's speed upstream?",
-      "options": [
-        "9 km/h",
-        "13 km/h",
-        "11 km/h",
-        "5 km/h"
-      ],
-      "correct_index": 0,
-      "explanation": "Downstream speed = 26/2 = 13 km/h. Still-water speed = 13−2 = 11 km/h. Upstream = 11−2 = 9 km/h.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_f72b6c138e0a"
-    },
-    {
-      "topic": "Syllogisms",
-      "subtopic": "Two-Premise Deduction",
-      "question": "Statements:\n1. All metals are conductors.\n2. No conductors are solids.\n\nConclusions:\nI. No metals are solids.\nII. Some solids are metals.",
-      "options": [
-        "Both I and II follow",
-        "Only I follows",
-        "Neither I nor II follows",
-        "Only II follows"
-      ],
-      "correct_index": 1,
-      "explanation": "Since metals is wholly inside conductors and conductors is disjoint from solids, no metals can be solids.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_2e26299c1037"
-    },
-    {
-      "topic": "Combinatorics",
-      "subtopic": "Ordered Selections",
-      "question": "8 finalists compete at the cafe.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
-      "options": [
-        "344",
-        "56",
-        "512",
-        "336"
-      ],
-      "correct_index": 3,
-      "explanation": "Order matters: P(8, 3) = 8!/(5!) = 336.",
-      "estimated_seconds": 45,
-      "source": "evergreen",
-      "uid": "ha_d4c2d6f865dc"
-    },
-    {
-      "topic": "Data Interpretation",
-      "subtopic": "Table Percentage Share",
-      "question": "Units sold by department:\nOperations | Q1: 160 | Q2: 190\nQuality As | Q1: 140 | Q2: 160\nMarketing  | Q1: 120 | Q2: 100\nFinance    | Q1:  50 | Q2:  40\n\nWhat percentage of total Q2 units came from Finance?",
-      "options": [
-        "3.2%",
-        "8.2%",
-        "10.6%",
-        "13.2%"
-      ],
-      "correct_index": 1,
-      "explanation": "Q2 total = 490. Finance share = 40/490 × 100 ≈ 8.2%.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ha_efe423dbe792"
-    },
-    {
-      "topic": "Blood Relations",
-      "subtopic": "Coded Family Tree",
-      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Amara ÷ Benjamin + Rishi\", how is Amara related to Rishi?",
-      "options": [
-        "Mother",
-        "Sister",
-        "Paternal Aunt",
-        "Maternal Aunt"
+        "1/19",
+        "1/14",
+        "3/55",
+        "1/18"
       ],
       "correct_index": 2,
-      "explanation": "Amara is the sister of Benjamin, who is the father of Rishi → paternal aunt.",
-      "estimated_seconds": 50,
+      "explanation": "P = (3/11) × (2/10) = 3/55.",
+      "estimated_seconds": 55,
       "source": "evergreen",
-      "uid": "ha_9dcc82ca394e"
-    },
-    {
-      "topic": "Finance",
-      "subtopic": "SI vs CI (2 Years)",
-      "question": "On a principal of €30000 at 15% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-      "options": [
-        "€675",
-        "€337",
-        "€9000",
-        "€1350"
-      ],
-      "correct_index": 0,
-      "explanation": "For 2 years, CI − SI = P × (R/100)² = 30000 × (15/100)² = €675.",
-      "estimated_seconds": 50,
-      "source": "evergreen",
-      "uid": "ha_849110ba2c66"
+      "uid": "ha_59a52487a785"
     },
     {
       "topic": "Verbal Reasoning",
       "subtopic": "Coded Operators",
-      "question": "If x ⊕ y = x×y + 3, evaluate:\n(7 ⊕ 5) + 6",
+      "question": "Define x ◆ y = 2(x + y).\nWhat is (5 ◆ 6) − 6?",
       "options": [
-        "49",
-        "44",
-        "47",
-        "38"
+        "10",
+        "16",
+        "17",
+        "22"
       ],
       "correct_index": 1,
-      "explanation": "(7 ⊕ 5) = 7×5 + 3 = 38. Adding 6 gives 44.",
+      "explanation": "5 ◆ 6 = 2(5+6) = 22. Subtracting 6 gives 16.",
       "estimated_seconds": 40,
       "source": "evergreen",
-      "uid": "ha_51568bbf3062"
+      "uid": "ha_9f4e7e0e8b52"
     },
     {
       "topic": "Assertion & Reason",
       "subtopic": "NEET / CUET Format",
-      "question": "Assertion (A): The area of a circle doubles when its radius doubles.\n\nReason (R): Area of a circle is proportional to r².",
+      "question": "Assertion (A): The sum of the interior angles of a hexagon is 720°.\n\nReason (R): An n-sided polygon has interior angle sum (n − 2) × 180°.",
       "options": [
-        "Both A and R are true, and R explains A",
         "A is true, but R is false",
+        "A is false, but R is true",
         "Both A and R are true, but R does not explain A",
-        "A is false, but R is true"
+        "Both A and R are true, and R explains A"
       ],
       "correct_index": 3,
-      "explanation": "When radius doubles, area becomes 4× larger (not 2×), because A = πr².",
+      "explanation": "Setting n = 6 gives (6 − 2) × 180° = 720° directly.",
       "estimated_seconds": 45,
       "source": "evergreen",
-      "uid": "ha_6e4db07f2f9d"
+      "uid": "ha_6fb21c79c4f5"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All sedans are cars.\n2. All cars are vehicles.\n\nConclusions:\nI. All sedans are vehicles.\nII. All vehicles are sedans.",
+      "options": [
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows",
+        "Only I follows"
+      ],
+      "correct_index": 3,
+      "explanation": "sedans ⊆ cars ⊆ vehicles guarantees All sedans are vehicles (I), but the reverse (II) does not necessarily hold.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_3f497e600b55"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All squares are rectangles.\n2. All rectangles are polygons.\n\nConclusions:\nI. All squares are polygons.\nII. All polygons are squares.",
+      "options": [
+        "Neither I nor II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "correct_index": 2,
+      "explanation": "squares ⊆ rectangles ⊆ polygons guarantees All squares are polygons (I), but the reverse (II) does not necessarily hold.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_760dfc8f1edb"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All squares are rectangles.\n2. No rectangles are polygons.\n\nConclusions:\nI. No squares are polygons.\nII. Some polygons are squares.",
+      "options": [
+        "Neither I nor II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "correct_index": 2,
+      "explanation": "Since squares is wholly inside rectangles and rectangles is disjoint from polygons, no squares can be polygons.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_9e4b8d82061f"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Elena − Amara ÷ Suresh\", how is Elena related to Suresh?",
+      "options": [
+        "Mother",
+        "Grandmother",
+        "Aunt",
+        "Sister"
+      ],
+      "correct_index": 0,
+      "explanation": "Elena is the mother of Amara, and Amara is the sister of Suresh, so Elena is Suresh's mother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_fced029f7d13"
     },
     {
       "topic": "Time & Work",
-      "subtopic": "Combined Rate",
-      "question": "Kenji can complete a project in 12 days, and Sophia can complete it in 18 days.\nWorking together, how long will they take?",
+      "subtopic": "Partial Start/Leave",
+      "question": "Samuel and Neha are pharmacist tasked with cleaning the auditorium of Boston College. They start together, but after 5 days, Neha leaves. Samuel alone completes the rest in 4.9 days. If Samuel alone can finish in 13 days and Neha in 21 days, how many days did the whole job take?",
       "options": [
-        "11 days",
-        "15 days",
-        "7.2 days",
-        "5.46 days"
+        "9.46 days",
+        "12.92 days",
+        "9.9 days",
+        "8.03 days"
       ],
       "correct_index": 2,
-      "explanation": "Combined daily rate = 1/12 + 1/18 = 5/36. Total time = 7.2 days.",
-      "estimated_seconds": 45,
+      "explanation": "Samuel and Neha work rates: 1/13 and 1/21 per day.\nBoth work 5 days: work = 5×(1/13+1/21) = 0.62.\nRemaining work: 0.38. Samuel alone: 0.38/(1/13) = 4.90 days.\nTotal time: 5 + 4.90 = 9.90 days.",
+      "estimated_seconds": 64,
+      "source": "llm:2026-12-27",
+      "uid": "ha_bc55e874d76e"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Boats & Streams",
+      "question": "A boat travels 72 km downstream in 4 hours.\nIf the river current is 6 km/h, what is the boat's speed upstream?",
+      "options": [
+        "12 km/h",
+        "18 km/h",
+        "6 km/h",
+        "1 km/h"
+      ],
+      "correct_index": 2,
+      "explanation": "Downstream speed = 72/4 = 18 km/h. Still-water speed = 18−6 = 12 km/h. Upstream = 12−6 = 6 km/h.",
+      "estimated_seconds": 50,
       "source": "evergreen",
-      "uid": "ha_0a25bb280b34"
+      "uid": "ha_53f72138d125"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 3 red, 3 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+      "options": [
+        "1/6",
+        "1/14",
+        "2/13",
+        "1/12"
+      ],
+      "correct_index": 3,
+      "explanation": "P = (3/9) × (2/8) = 1/12.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_4e2e87d6f7c6"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Percentage Share",
+      "question": "Units sold by department:\nEngineerin | Q1:  80 | Q2:  90\nDesign     | Q1: 100 | Q2: 140\nCustomer S | Q1:  60 | Q2: 100\nMarketing  | Q1:  40 | Q2:  60\n\nWhat percentage of total Q2 units came from Marketing?",
+      "options": [
+        "15.4%",
+        "14.3%",
+        "10.4%",
+        "20.4%"
+      ],
+      "correct_index": 0,
+      "explanation": "Q2 total = 390. Marketing share = 60/390 × 100 ≈ 15.4%.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_054469e15566"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All doctors are graduates.\n2. All graduates are professionals.\n\nConclusions:\nI. All doctors are professionals.\nII. All professionals are doctors.",
+      "options": [
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 2,
+      "explanation": "doctors ⊆ graduates ⊆ professionals guarantees All doctors are professionals (I), but the reverse (II) does not necessarily hold.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_79aed4840e80"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of ₹10000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "₹50",
+        "₹1000",
+        "₹12",
+        "₹25"
+      ],
+      "correct_index": 3,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 10000 × (5/100)² = ₹25.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_0e1b127933fa"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Successive Discounts & Profit",
+      "question": "A backpack at Northstar Logistics has marked price 33. The shop offers 17% off, then an extra 7% off on the reduced price. If the cost price is 24, what is the profit?",
+      "options": [
+        "₹ 3.39",
+        "₹ 1.08",
+        "₹ 1.47",
+        "₹ 0.27"
+      ],
+      "correct_index": 2,
+      "explanation": "Marked price: 33. First discount: 17% → 27.39. Second discount: 7% → 25.47. Profit = 25.47 - Cost price (24) = 1.47.",
+      "estimated_seconds": 67,
+      "source": "llm:2026-12-27",
+      "uid": "ha_7a71755cbc9f"
     },
     {
       "topic": "Combinatorics",
       "subtopic": "Combinations",
-      "question": "At Horizon Freight, 7 candidates from Product apply for a jury of 2 people (order does not matter).\nIn how many different ways can it be formed?",
+      "question": "At Horizon Freight, 8 candidates from Engineering apply for a delegation of 4 people (order does not matter).\nIn how many different ways can it be formed?",
       "options": [
-        "42",
-        "28",
-        "14",
+        "32",
+        "1680",
+        "78",
+        "70"
+      ],
+      "correct_index": 3,
+      "explanation": "C(8, 4) = 8!/(4!·4!) = 70.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_e13c1faced94"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Partial Start/Leave",
+      "question": "Diya and Freya are farmer tasked with decorating the main hall in Nairobi. They start together, but after 2 days, Freya leaves. Diya alone completes the rest in 4.77 days. If Diya alone can finish in 8 days and Freya in 13 days, how many days did the whole job take?",
+      "options": [
+        "6.77 days",
+        "6.34 days",
+        "4.95 days",
+        "9.75 days"
+      ],
+      "correct_index": 0,
+      "explanation": "Diya and Freya work rates: 1/8 and 1/13 per day.\nBoth work 2 days: work = 2×(1/8+1/13) = 0.40.\nRemaining work: 0.60. Diya alone: 0.60/(1/8) = 4.77 days.\nTotal time: 2 + 4.77 = 6.77 days.",
+      "estimated_seconds": 63,
+      "source": "llm:2026-12-27",
+      "uid": "ha_043e398a3b13"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "IV Infusion Rate (UCAT)",
+      "question": "A clinician must infuse 1200 mL of saline evenly over 3 hours.\nWhat pump rate (in mL/hr) should be set?",
+      "options": [
+        "400 mL/hr",
+        "425 mL/hr",
+        "375 mL/hr",
+        "300 mL/hr"
+      ],
+      "correct_index": 0,
+      "explanation": "Rate = Total Volume / Hours = 1200 / 3 = 400 mL/hr.",
+      "estimated_seconds": 35,
+      "source": "evergreen",
+      "uid": "ha_fb0de124dd32"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of ₹5000 at 20% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "₹400",
+        "₹200",
+        "₹100",
+        "₹2000"
+      ],
+      "correct_index": 1,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 5000 × (20/100)² = ₹200.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_934c6e963224"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Partial Collaboration",
+      "question": "Manish finishes a task in 15 days and Maya in 30 days.\nThey work together for 3 days, then Manish leaves.\nHow many MORE days does Maya need to finish?",
+      "options": [
+        "21 days",
+        "24 days",
+        "23 days",
+        "19 days"
+      ],
+      "correct_index": 0,
+      "explanation": "In 3 days together they finish 3/10 of the work. Remaining 7/10 at rate 1/30/day takes 21 days.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_b6c23df28935"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI",
+      "question": "Diya invests 3911 at 6% per annum. What is the difference between compound and simple interest after 2 years?",
+      "options": [
+        "$14.08",
+        "$469.32",
+        "$21.12",
+        "$483.4"
+      ],
+      "correct_index": 0,
+      "explanation": "SI for 2 years: 3911×6×2/100 = 469.32.\nCI: 3911×((1+6/100)^2-1) = 483.40.\nDifference: 483.40 - 469.32 = 14.08.",
+      "estimated_seconds": 72,
+      "source": "llm:2026-12-27",
+      "uid": "ha_3cca634704aa"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. Some novels are books.\n2. No books are publications.\n\nConclusions:\nI. All novels are publications.\nII. Some novels are not publications.",
+      "options": [
+        "Only II follows",
+        "Neither I nor II follows",
+        "Only I follows",
+        "Both I and II follow"
+      ],
+      "correct_index": 0,
+      "explanation": "The novels that are books cannot be publications, so Some novels are not publications (II). Thus I is impossible.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_5443c756db8e"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Successive Discounts",
+      "question": "A retailer offers two successive discounts of 20% and 10%.\nWhat single equivalent discount percentage matches them?",
+      "options": [
+        "30%",
+        "10%",
+        "28%",
+        "25%"
+      ],
+      "correct_index": 2,
+      "explanation": "Effective discount = d1 + d2 − (d1×d2)/100 = 20 + 10 − 2 = 28%.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_5fd486f71baa"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. Some roses are flowers.\n2. No flowers are plants.\n\nConclusions:\nI. All roses are plants.\nII. Some roses are not plants.",
+      "options": [
+        "Neither I nor II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Only II follows"
+      ],
+      "correct_index": 3,
+      "explanation": "The roses that are flowers cannot be plants, so Some roses are not plants (II). Thus I is impossible.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_e4b76310369e"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 4 red, 2 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+      "options": [
+        "1/7",
+        "13/15",
+        "2/15",
+        "1/15"
+      ],
+      "correct_index": 2,
+      "explanation": "P = (4/10) × (3/9) = 2/15.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_05a1cc0dc122"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): Water boils at 100°C at standard sea-level pressure.\n\nReason (R): At sea level, atmospheric pressure is 1 atm.",
+      "options": [
+        "Both A and R are true, but R does not explain A",
+        "Both A and R are true, and R explains A",
+        "A is false, but R is true",
+        "A is true, but R is false"
+      ],
+      "correct_index": 0,
+      "explanation": "Both statements are true, though 1 atm alone doesn't explain the hydrogen-bonding energy required for boiling.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_d0a59d96de88"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 300 m train travels at 108 km/h.\nHow many seconds does it take to completely cross a 150 m platform?",
+      "options": [
+        "5 sec",
+        "20 sec",
+        "15 sec",
+        "10 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Speed = 108×(5/18) = 30 m/s. Total distance = 300+150 = 450 m. Time = 450/30 = 15 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_fdc3081cf29e"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 300 m train travels at 43 km/h.\nHow many seconds does it take to completely cross a 96 m platform?",
+      "options": [
+        "33 sec",
+        "8 sec",
+        "25 sec",
+        "38 sec"
+      ],
+      "correct_index": 0,
+      "explanation": "Speed = 43×(5/18) = 12 m/s. Total distance = 300+96 = 396 m. Time = 396/12 = 33 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_38ea9560c1e9"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 25% acid solution be mixed with a 75% acid solution to obtain a 38% acid solution?",
+      "options": [
+        "37:13",
+        "38:13",
+        "37:14",
+        "36:13"
+      ],
+      "correct_index": 0,
+      "explanation": "By alligation, ratio = (75−38) : (38−25) = 37:13 = 37:13.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_1e96a35daf18"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Successive Discounts",
+      "question": "A retailer offers two successive discounts of 25% and 10%.\nWhat single equivalent discount percentage matches them?",
+      "options": [
+        "35%",
+        "30%",
+        "15%",
+        "32.5%"
+      ],
+      "correct_index": 3,
+      "explanation": "Effective discount = d1 + d2 − (d1×d2)/100 = 25 + 10 − 2.5 = 32.5%.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_a14b99a8b9b8"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All novels are books.\n2. No books are publications.\n\nConclusions:\nI. No novels are publications.\nII. Some publications are novels.",
+      "options": [
+        "Neither I nor II follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "correct_index": 3,
+      "explanation": "Since novels is wholly inside books and books is disjoint from publications, no novels can be publications.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_294a7e8d1ab1"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of £8000 at 10% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "£160",
+        "£40",
+        "£80",
+        "£1600"
+      ],
+      "correct_index": 2,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 8000 × (10/100)² = £80.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_e5bba15e1987"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Percentage Share",
+      "question": "Units sold by department:\nCustomer S | Q1: 120 | Q2: 130\nLogistics  | Q1:  40 | Q2:  20\nMarketing  | Q1: 130 | Q2: 170\nOperations | Q1: 110 | Q2: 100\n\nWhat percentage of total Q2 units came from Marketing?",
+      "options": [
+        "32.5%",
+        "35.5%",
+        "45.5%",
+        "40.5%"
+      ],
+      "correct_index": 3,
+      "explanation": "Q2 total = 420. Marketing share = 170/420 × 100 ≈ 40.5%.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_5757907e30ea"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Ordered Selections",
+      "question": "6 finalists compete at the greenhouse.\nIn how many distinct ways can 1st and 2nd prizes be awarded?",
+      "options": [
+        "30",
+        "32",
+        "36",
+        "15"
+      ],
+      "correct_index": 0,
+      "explanation": "Order matters: P(6, 2) = 6!/(4!) = 30.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_81eaa49442da"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ◆ y = x×y + 3, evaluate:\n(11 ◆ 6) + 4",
+      "options": [
+        "69",
+        "73",
+        "79",
+        "76"
+      ],
+      "correct_index": 1,
+      "explanation": "(11 ◆ 6) = 11×6 + 3 = 69. Adding 4 gives 73.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_870dfaf286b1"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Circular Seating",
+      "question": "Six friends (Hana, Isabella, Neha, Nikhil, Siddharth, Tanvi) sit around a circular table facing the center:\n• Isabella sits directly opposite Nikhil.\n• Siddharth sits immediately to the right of Isabella.\n• Hana sits immediately to the left of Isabella.\n• Tanvi sits directly opposite Hana.\n• Neha sits between Nikhil and Hana.\n\nWho sits immediately to the right of Nikhil?",
+      "options": [
+        "Neha",
+        "Hana",
+        "Siddharth",
+        "Tanvi"
+      ],
+      "correct_index": 0,
+      "explanation": "Clockwise order around the circle is Isabella, Hana, Neha, Nikhil, Tanvi, Siddharth. Therefore the answer is Neha.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ha_4e725f990a08"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI",
+      "question": "Olivia invests 4062 at 14% per annum. What is the difference between compound and simple interest after 2 years?",
+      "options": [
+        "£1216.98",
+        "£119.42",
+        "£79.62",
+        "£1137.36"
+      ],
+      "correct_index": 2,
+      "explanation": "SI for 2 years: 4062×14×2/100 = 1137.36.\nCI: 4062×((1+14/100)^2-1) = 1216.98.\nDifference: 1216.98 - 1137.36 = 79.62.",
+      "estimated_seconds": 57,
+      "source": "llm:2026-12-27",
+      "uid": "ha_de3c1ba32c1e"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Circular Seating",
+      "question": "Six friends (Hana, Ji-Hoon, Leo, Min-Jun, Neha, Priya) sit around a circular table facing the center:\n• Ji-Hoon sits directly opposite Hana.\n• Min-Jun sits immediately to the right of Ji-Hoon.\n• Neha sits immediately to the left of Ji-Hoon.\n• Leo sits directly opposite Neha.\n• Priya sits between Hana and Neha.\n\nWho sits immediately between Min-Jun and Hana?",
+      "options": [
+        "Leo",
+        "Priya",
+        "Min-Jun",
+        "Neha"
+      ],
+      "correct_index": 0,
+      "explanation": "Clockwise order around the circle is Ji-Hoon, Neha, Priya, Hana, Leo, Min-Jun. Therefore the answer is Leo.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ha_f0e9c1770e42"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Diagnostic Sensitivity (UCAT)",
+      "question": "Out of 400 patients screened, 15% actually have a condition.\nA test with 95% sensitivity is used.\nHow many affected patients test POSITIVE?",
+      "options": [
+        "60",
+        "57",
+        "67",
+        "380"
+      ],
+      "correct_index": 1,
+      "explanation": "Affected = 15% of 400 = 60. True positives = 95% of 60 = 57.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_818fa729fd07"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of £10000 at 8% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "£128",
+        "£32",
+        "£64",
+        "£1600"
+      ],
+      "correct_index": 2,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 10000 × (8/100)² = £64.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_ebaba5d0595c"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI",
+      "question": "Emma invests 3115 at 12% per annum. What is the difference between compound and simple interest after 2 years?",
+      "options": [
+        "£44.86",
+        "£67.28",
+        "£792.46",
+        "£747.6"
+      ],
+      "correct_index": 0,
+      "explanation": "SI for 2 years: 3115×12×2/100 = 747.60.\nCI: 3115×((1+12/100)^2-1) = 792.46.\nDifference: 792.46 - 747.60 = 44.86.",
+      "estimated_seconds": 61,
+      "source": "llm:2026-12-27",
+      "uid": "ha_321576faa11f"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Ordered Selections",
+      "question": "6 finalists compete at the sports complex.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
+      "options": [
+        "216",
+        "20",
+        "120",
+        "126"
+      ],
+      "correct_index": 2,
+      "explanation": "Order matters: P(6, 3) = 6!/(3!) = 120.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_b5c030efed69"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Percentage Share",
+      "question": "Units sold by department:\nCustomer S | Q1: 140 | Q2: 160\nMarketing  | Q1: 110 | Q2: 120\nFinance    | Q1: 130 | Q2: 170\nDesign     | Q1:  60 | Q2:  70\n\nWhat percentage of total Q2 units came from Customer Support?",
+      "options": [
+        "35.8%",
+        "30.8%",
+        "25.8%",
+        "31.8%"
+      ],
+      "correct_index": 1,
+      "explanation": "Q2 total = 520. Customer Support share = 160/520 × 100 ≈ 30.8%.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_bc27a5473eca"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Circular Seating",
+      "question": "Six friends (Freya, Hana, Ji-Hoon, Riya, Sophia, Yusuf) sit around a circular table facing the center:\n• Ji-Hoon sits directly opposite Hana.\n• Riya sits immediately to the right of Ji-Hoon.\n• Yusuf sits immediately to the left of Ji-Hoon.\n• Freya sits directly opposite Yusuf.\n• Sophia sits between Hana and Yusuf.\n\nWho sits immediately to the right of Hana?",
+      "options": [
+        "Freya",
+        "Riya",
+        "Yusuf",
+        "Sophia"
+      ],
+      "correct_index": 3,
+      "explanation": "Clockwise order around the circle is Ji-Hoon, Yusuf, Sophia, Hana, Freya, Riya. Therefore the answer is Sophia.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ha_76a0570b6345"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 4 red, 2 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+      "options": [
+        "1/28",
+        "1/57",
+        "1/54",
+        "1/55"
+      ],
+      "correct_index": 3,
+      "explanation": "P = (2/11) × (1/10) = 1/55.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_cd6e076e4674"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Partial Collaboration",
+      "question": "Diego finishes a task in 24 days and Amara in 40 days.\nThey work together for 9 days, then Diego leaves.\nHow many MORE days does Amara need to finish?",
+      "options": [
+        "16 days",
+        "14 days",
+        "18 days",
+        "25 days"
+      ],
+      "correct_index": 0,
+      "explanation": "In 9 days together they finish 3/5 of the work. Remaining 2/5 at rate 1/40/day takes 16 days.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_bd0b354450a4"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Combined Rate",
+      "question": "Samuel can complete a project in 14 days, and Ishita can complete it in 21 days.\nWorking together, how long will they take?",
+      "options": [
+        "9.74 days",
+        "17.5 days",
+        "13 days",
+        "8.4 days"
+      ],
+      "correct_index": 3,
+      "explanation": "Combined daily rate = 1/14 + 1/21 = 5/42. Total time = 8.4 days.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_f21c23199120"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All roses are flowers.\n2. No flowers are plants.\n\nConclusions:\nI. No roses are plants.\nII. Some plants are roses.",
+      "options": [
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows",
+        "Only I follows"
+      ],
+      "correct_index": 3,
+      "explanation": "Since roses is wholly inside flowers and flowers is disjoint from plants, no roses can be plants.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_609dff9b3f30"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 10% acid solution be mixed with a 45% acid solution to obtain a 17% acid solution?",
+      "options": [
+        "5:1",
+        "3:1",
+        "4:1",
+        "2:1"
+      ],
+      "correct_index": 2,
+      "explanation": "By alligation, ratio = (45−17) : (17−10) = 28:7 = 4:1.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_5246c562ad16"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Committee & Podium Arrangement",
+      "question": "In Design, Wei, Omar, Kofi, Min-Jun, Ananya, Olivia, Nandini are eligible. How many ways can you select a committee of 5 members and then assign 3 distinct awards among them?",
+      "options": [
+        "1260",
+        "441",
+        "21",
+        "44100"
+      ],
+      "correct_index": 0,
+      "explanation": "Committee: C(7,5) = 21. Podium: Arrange 3 from committee: P(5,3) = 60.\nTotal: 21 × 60 = 1260.",
+      "estimated_seconds": 52,
+      "source": "llm:2026-12-27",
+      "uid": "ha_9146713af751"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI",
+      "question": "Priya invests 4754 at 13% per annum. What is the difference between compound and simple interest after 2 years?",
+      "options": [
+        "€1316.38",
+        "€1236.04",
+        "€80.34",
+        "€120.51"
+      ],
+      "correct_index": 2,
+      "explanation": "SI for 2 years: 4754×13×2/100 = 1236.04.\nCI: 4754×((1+13/100)^2-1) = 1316.38.\nDifference: 1316.38 - 1236.04 = 80.34.",
+      "estimated_seconds": 75,
+      "source": "llm:2026-12-27",
+      "uid": "ha_14d1cf8b2d58"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 5 red, 4 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
+      "options": [
+        "2/11",
+        "1/6",
+        "2/13",
+        "1/4"
+      ],
+      "correct_index": 0,
+      "explanation": "P = (5/11) × (4/10) = 2/11.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_48bb04932d9a"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Boats & Streams",
+      "question": "A boat travels 42 km downstream in 2 hours.\nIf the river current is 6 km/h, what is the boat's speed upstream?",
+      "options": [
+        "21 km/h",
+        "15 km/h",
+        "9 km/h",
+        "1 km/h"
+      ],
+      "correct_index": 2,
+      "explanation": "Downstream speed = 42/2 = 21 km/h. Still-water speed = 21−6 = 15 km/h. Upstream = 15−6 = 9 km/h.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_8d00d67cbc28"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Ratio Comparison",
+      "question": "Units sold by department:\nQuality As | Q1:  60 | Q2:  90\nEngineerin | Q1: 110 | Q2: 100\nProduct    | Q1:  70 | Q2:  60\nFinance    | Q1:  80 | Q2:  60\n\nWhat is the simplified Q2 ratio of Quality Assurance to Product?",
+      "options": [
+        "3:1",
+        "5:3",
+        "3:2",
+        "2:1"
+      ],
+      "correct_index": 2,
+      "explanation": "Q2 values are 90 and 60. Dividing by GCD(90, 60) = 30 gives 3:2.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_fa9916d18862"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Successive Discounts",
+      "question": "A retailer offers two successive discounts of 15% and 25%.\nWhat single equivalent discount percentage matches them?",
+      "options": [
+        "40%",
+        "35%",
+        "36.2%",
+        "5%"
+      ],
+      "correct_index": 2,
+      "explanation": "Effective discount = d1 + d2 − (d1×d2)/100 = 15 + 25 − 3.75 = 36.25%.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_7d0f76e82b85"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 250 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 275 m platform?",
+      "options": [
+        "18 sec",
+        "16 sec",
+        "35 sec",
+        "40 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Speed = 54×(5/18) = 15 m/s. Total distance = 250+275 = 525 m. Time = 525/15 = 35 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_edd277008c0a"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 3 red, 2 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+      "options": [
+        "1/5",
+        "3/10",
+        "2/9",
+        "1/9"
+      ],
+      "correct_index": 2,
+      "explanation": "P = (5/10) × (4/9) = 2/9.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_45136d26caff"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Partial Collaboration",
+      "question": "Mei finishes a task in 18 days and Aarav in 36 days.\nThey work together for 6 days, then Mei leaves.\nHow many MORE days does Aarav need to finish?",
+      "options": [
+        "18 days",
+        "16 days",
+        "20 days",
+        "24 days"
+      ],
+      "correct_index": 0,
+      "explanation": "In 6 days together they finish 1/2 of the work. Remaining 1/2 at rate 1/36/day takes 18 days.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_beca65566c45"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Farah ÷ Aarav + Kavya\", how is Farah related to Kavya?",
+      "options": [
+        "Sister",
+        "Paternal Aunt",
+        "Maternal Aunt",
+        "Mother"
+      ],
+      "correct_index": 1,
+      "explanation": "Farah is the sister of Aarav, who is the father of Kavya → paternal aunt.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_a624e931cbfe"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All metals are conductors.\n2. All conductors are solids.\n\nConclusions:\nI. All metals are solids.\nII. All solids are metals.",
+      "options": [
+        "Only II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 1,
+      "explanation": "metals ⊆ conductors ⊆ solids guarantees All metals are solids (I), but the reverse (II) does not necessarily hold.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_706ba8a5ff85"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Diagnostic Sensitivity (UCAT)",
+      "question": "Out of 800 patients screened, 20% actually have a condition.\nA test with 95% sensitivity is used.\nHow many affected patients test POSITIVE?",
+      "options": [
+        "162",
+        "160",
+        "760",
+        "152"
+      ],
+      "correct_index": 3,
+      "explanation": "Affected = 20% of 800 = 160. True positives = 95% of 160 = 152.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_16a7fbace2cd"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Boats & Streams",
+      "question": "A boat travels 92 km downstream in 4 hours.\nIf the river current is 5 km/h, what is the boat's speed upstream?",
+      "options": [
+        "6 km/h",
+        "23 km/h",
+        "13 km/h",
+        "18 km/h"
+      ],
+      "correct_index": 2,
+      "explanation": "Downstream speed = 92/4 = 23 km/h. Still-water speed = 23−5 = 18 km/h. Upstream = 18−5 = 13 km/h.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_4faffaf9d69e"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of $4000 at 15% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "$45",
+        "$1200",
+        "$90",
+        "$180"
+      ],
+      "correct_index": 2,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 4000 × (15/100)² = $90.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_e22b6837c84b"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Cost & Selling Price",
+      "question": "An item is sold for €960 at a profit of 20%.\nWhat was its original cost price?",
+      "options": [
+        "€750",
+        "€768",
+        "€800",
+        "€850"
+      ],
+      "correct_index": 2,
+      "explanation": "CP = SP / (1 + 20/100) = 960 / 1.2 = €800.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_78df73d117e8"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Combined Rate",
+      "question": "Aarav can complete a project in 20 days, and Mateo can complete it in 30 days.\nWorking together, how long will they take?",
+      "options": [
+        "50 days",
+        "25 days",
+        "12 days",
+        "10 days"
+      ],
+      "correct_index": 2,
+      "explanation": "Combined daily rate = 1/20 + 1/30 = 1/12. Total time = 12 days.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_d76546f9c098"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Two Dice",
+      "question": "Two fair six-sided dice are rolled together.\nWhat is the probability that their sum is at least 8?",
+      "options": [
+        "1/3",
+        "5/12",
+        "6/13",
+        "7/12"
+      ],
+      "correct_index": 1,
+      "explanation": "There are 15 favorable outcomes out of 36 total pairs, reducing to 5/12.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_7d1f992488c8"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 25% acid solution be mixed with a 65% acid solution to obtain a 43% acid solution?",
+      "options": [
+        "12:11",
+        "4:3",
+        "11:9",
+        "9:11"
+      ],
+      "correct_index": 2,
+      "explanation": "By alligation, ratio = (65−43) : (43−25) = 22:18 = 11:9.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_0f05958aff02"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 250 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 260 m platform?",
+      "options": [
+        "16 sec",
+        "34 sec",
+        "39 sec",
+        "17 sec"
+      ],
+      "correct_index": 1,
+      "explanation": "Speed = 54×(5/18) = 15 m/s. Total distance = 250+260 = 510 m. Time = 510/15 = 34 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_f0bc128beb1b"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Hana − Sneha − Omar\", how is Hana related to Omar?",
+      "options": [
+        "Aunt",
+        "Maternal Grandmother",
+        "Sister",
+        "Mother"
+      ],
+      "correct_index": 1,
+      "explanation": "Hana is the mother of Sneha, who is the mother of Omar → maternal grandmother.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_14cea054ca4c"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Dosage Calculation (UCAT)",
+      "question": "A patient weighs 60 kg and is prescribed 4 mg/kg per dose (3 doses total/day).\nWhat is the total medication administered per day?",
+      "options": [
+        "480 mg",
+        "240 mg",
+        "780 mg",
+        "720 mg"
+      ],
+      "correct_index": 3,
+      "explanation": "Per dose = 60 × 4 = 240 mg. Over 3 dose(s) = 720 mg.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_22249fd6cd0c"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of ₹5000 at 8% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "₹64",
+        "₹16",
+        "₹800",
+        "₹32"
+      ],
+      "correct_index": 3,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 5000 × (8/100)² = ₹32.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_ff0a43bef60b"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Diego × Wei + Neha\", how is Diego related to Neha?",
+      "options": [
+        "Cousin",
+        "Brother",
+        "Paternal Uncle",
+        "Father"
+      ],
+      "correct_index": 2,
+      "explanation": "Diego is the brother of Wei, who is the father of Neha → paternal uncle.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_976451fc5c60"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "Define x ⊕ y = 2(x + y).\nWhat is (10 ⊕ 8) − 4?",
+      "options": [
+        "35",
+        "40",
+        "32",
+        "28"
+      ],
+      "correct_index": 2,
+      "explanation": "10 ⊕ 8 = 2(10+8) = 36. Subtracting 4 gives 32.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_a64981b890ef"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): A fair coin flipped twice has probability 1/4 of giving two heads.\n\nReason (R): The two coin flips are dependent events.",
+      "options": [
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true",
+        "Both A and R are true, and R explains A"
+      ],
+      "correct_index": 1,
+      "explanation": "A is true (½ × ½ = ¼), while R is false because flips are independent.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_b8ddbaaa6da5"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Grace, Marco, Meera, Nadia, Sneha) sit in a single row left-to-right:\n• Grace sits at the far left end.\n• Marco sits directly in the middle.\n• Nadia sits immediately to the right of Grace.\n• Sneha sits at the far right end.\n\nWho sits 2nd from right?",
+      "options": [
+        "Nadia",
+        "Meera",
+        "Marco",
+        "Sneha"
+      ],
+      "correct_index": 1,
+      "explanation": "From the clues, the unique order left-to-right is: Grace - Nadia - Marco - Meera - Sneha. So Meera sits 2nd from right.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_94beff152633"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "Define x ⊕ y = 2(x + y).\nWhat is (6 ⊕ 6) − 3?",
+      "options": [
+        "27",
+        "18",
+        "23",
         "21"
       ],
       "correct_index": 3,
-      "explanation": "C(7, 2) = 7!/(2!·5!) = 21.",
-      "estimated_seconds": 45,
+      "explanation": "6 ⊕ 6 = 2(6+6) = 24. Subtracting 3 gives 21.",
+      "estimated_seconds": 40,
       "source": "evergreen",
-      "uid": "ha_2a71b61b5820"
+      "uid": "ha_1ffdd0e09848"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Benjamin + Aditya × Varun\", how is Benjamin related to Varun?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correct_index": 0,
+      "explanation": "Benjamin is the father of Aditya, and Aditya is the brother of Varun, so Benjamin is Varun's father.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_3fc6894710ad"
     },
     {
       "topic": "Combinatorics",
       "subtopic": "Linear Arrangements",
-      "question": "In how many distinct ways can 4 distinct books be arranged in a single row on display?",
+      "question": "In how many distinct ways can 4 framed paintings be arranged in a single row on display?",
       "options": [
         "12",
         "24",
@@ -772,39 +3428,583 @@
       "explanation": "Number of permutations of 4 distinct items is 4! = 24.",
       "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "ha_93c536fcd7b5"
+      "uid": "ha_26df7c70278e"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): The number 1 is neither prime nor composite.\n\nReason (R): A prime number must have exactly two distinct positive divisors.",
+      "options": [
+        "A is false, but R is true",
+        "Both A and R are true, and R explains A",
+        "A is true, but R is false",
+        "Both A and R are true, but R does not explain A"
+      ],
+      "correct_index": 1,
+      "explanation": "1 has only one positive divisor, so it fails the definition of prime.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_209b5b3e0ea7"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Percentage Share",
+      "question": "Units sold by department:\nMarketing  | Q1: 140 | Q2: 170\nResearch   | Q1:  50 | Q2:  40\nCustomer S | Q1: 130 | Q2: 110\nQuality As | Q1:  40 | Q2:  50\n\nWhat percentage of total Q2 units came from Marketing?",
+      "options": [
+        "38.9%",
+        "45.9%",
+        "40.9%",
+        "50.9%"
+      ],
+      "correct_index": 1,
+      "explanation": "Q2 total = 370. Marketing share = 170/370 × 100 ≈ 45.9%.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_f164862b4fae"
     },
     {
       "topic": "Commercial Math",
       "subtopic": "Cost & Selling Price",
-      "question": "An item is sold for €500 at a profit of 25%.\nWhat was its original cost price?",
+      "question": "An item is sold for ₹260 at a profit of 30%.\nWhat was its original cost price?",
       "options": [
-        "€350",
-        "€400",
-        "€375",
-        "€450"
+        "₹200",
+        "₹250",
+        "₹182",
+        "₹150"
       ],
-      "correct_index": 1,
-      "explanation": "CP = SP / (1 + 25/100) = 500 / 1.25 = €400.",
+      "correct_index": 0,
+      "explanation": "CP = SP / (1 + 30/100) = 260 / 1.3 = ₹200.",
       "estimated_seconds": 45,
       "source": "evergreen",
-      "uid": "ha_ca2af153ebb0"
+      "uid": "ha_35ce76ec9890"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. Some metals are conductors.\n2. No conductors are solids.\n\nConclusions:\nI. All metals are solids.\nII. Some metals are not solids.",
+      "options": [
+        "Both I and II follow",
+        "Only II follows",
+        "Only I follows",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 1,
+      "explanation": "The metals that are conductors cannot be solids, so Some metals are not solids (II). Thus I is impossible.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_245cd8848a9f"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Amelia ÷ Nadia − Simran\", how is Amelia related to Simran?",
+      "options": [
+        "Maternal Aunt",
+        "Niece",
+        "Mother",
+        "Sister"
+      ],
+      "correct_index": 0,
+      "explanation": "Amelia is the sister of Nadia, who is the mother of Simran → maternal aunt.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_edb78d017d93"
+    },
+    {
+      "topic": "Assertion & Reason",
+      "subtopic": "NEET / CUET Format",
+      "question": "Assertion (A): The area of a circle doubles when its radius doubles.\n\nReason (R): Area of a circle is proportional to r².",
+      "options": [
+        "Both A and R are true, and R explains A",
+        "A is false, but R is true",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false"
+      ],
+      "correct_index": 1,
+      "explanation": "When radius doubles, area becomes 4× larger (not 2×), because A = πr².",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_6e4db07f2f9d"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 30% acid solution be mixed with a 45% acid solution to obtain a 38% acid solution?",
+      "options": [
+        "1:1",
+        "4:5",
+        "3:4",
+        "7:8"
+      ],
+      "correct_index": 3,
+      "explanation": "By alligation, ratio = (45−38) : (38−30) = 7:8 = 7:8.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_715a6f61b7f3"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Liam + Vikram × Tanvi\", how is Liam related to Tanvi?",
+      "options": [
+        "Brother",
+        "Uncle",
+        "Grandfather",
+        "Father"
+      ],
+      "correct_index": 3,
+      "explanation": "Liam is the father of Vikram, and Vikram is the brother of Tanvi, so Liam is Tanvi's father.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_7c31bad9dea8"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Train Crossing Platform",
+      "question": "A 120 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 90 m platform?",
+      "options": [
+        "6 sec",
+        "14 sec",
+        "19 sec",
+        "8 sec"
+      ],
+      "correct_index": 1,
+      "explanation": "Speed = 54×(5/18) = 15 m/s. Total distance = 120+90 = 210 m. Time = 210/15 = 14 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_96ea9398903c"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Ratio Comparison",
+      "question": "Units sold by department:\nMarketing  | Q1:  40 | Q2:  20\nQuality As | Q1: 160 | Q2: 170\nResearch   | Q1: 130 | Q2: 160\nEngineerin | Q1: 130 | Q2: 170\n\nWhat is the simplified Q2 ratio of Marketing to Engineering?",
+      "options": [
+        "1:9",
+        "3:17",
+        "2:17",
+        "1:8"
+      ],
+      "correct_index": 2,
+      "explanation": "Q2 values are 20 and 170. Dividing by GCD(20, 170) = 10 gives 2:17.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_07905417789c"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation & Ratio",
+      "question": "print shop contains a solution with 43% salt, and warehouse contains one with 14% salt. To obtain a mixture with 38% salt, in what ratio should you mix the 43% solution (print shop) with the 14% solution (warehouse)? (Give ratio as 43%:14%)",
+      "options": [
+        "19:19",
+        "29:29",
+        "24:5",
+        "5:24"
+      ],
+      "correct_index": 3,
+      "explanation": "Let solution A (print shop) have 43% salt, solution B (warehouse) 14% salt.\nRequired: 38% salt.\nAlligation rule: Mix A:B = (perc_high-req):(req-perc_low) = (43-38):(38-14) = 5:24.\nThus, mix 5 parts of '43%' solution (print shop) with 24 parts of '14%' solution (warehouse) — ratio 5:24.",
+      "estimated_seconds": 56,
+      "source": "llm:2026-12-27",
+      "uid": "ha_9b3c5dbc5fad"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Aggregate Growth Rate",
+      "question": "Units sold by department:\nMarketing  | Q1: 160 | Q2: 170\nQuality As | Q1: 100 | Q2:  80\nDesign     | Q1: 120 | Q2: 160\nProduct    | Q1: 120 | Q2: 140\n\nWhat is the overall % change from Q1 total to Q2 total?",
+      "options": [
+        "6%",
+        "14%",
+        "9.1%",
+        "10%"
+      ],
+      "correct_index": 3,
+      "explanation": "Q1 total = 500, Q2 total = 550. % change = (550 − 500)/500 × 100 ≈ 10.0%.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ha_6db195cf27b1"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Diagnostic Sensitivity (UCAT)",
+      "question": "Out of 200 patients screened, 5% actually have a condition.\nA test with 95% sensitivity is used.\nHow many affected patients test POSITIVE?",
+      "options": [
+        "190",
+        "10",
+        "9",
+        "19"
+      ],
+      "correct_index": 2,
+      "explanation": "Affected = 5% of 200 = 10. True positives = 95% of 10 = 9.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_ea8e6e346043"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All novels are books.\n2. All books are publications.\n\nConclusions:\nI. All novels are publications.\nII. All publications are novels.",
+      "options": [
+        "Only I follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "novels ⊆ books ⊆ publications guarantees All novels are publications (I), but the reverse (II) does not necessarily hold.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_c9af4744c4b4"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation & Ratio",
+      "question": "cafe contains a solution with 73% alcohol, and science lab contains one with 24% alcohol. To obtain a mixture with 47% alcohol, in what ratio should you mix the 73% solution (cafe) with the 24% solution (science lab)? (Give ratio as 73%:24%)",
+      "options": [
+        "49:49",
+        "23:26",
+        "26:23",
+        "3:3"
+      ],
+      "correct_index": 2,
+      "explanation": "Let solution A (cafe) have 73% alcohol, solution B (science lab) 24% alcohol.\nRequired: 47% alcohol.\nAlligation rule: Mix A:B = (perc_high-req):(req-perc_low) = (73-47):(47-24) = 26:23.\nThus, mix 26 parts of '73%' solution (cafe) with 23 parts of '24%' solution (science lab) — ratio 26:23.",
+      "estimated_seconds": 65,
+      "source": "llm:2026-12-27",
+      "uid": "ha_a4c870f41052"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. Some doctors are graduates.\n2. No graduates are professionals.\n\nConclusions:\nI. All doctors are professionals.\nII. Some doctors are not professionals.",
+      "options": [
+        "Neither I nor II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "correct_index": 3,
+      "explanation": "The doctors that are graduates cannot be professionals, so Some doctors are not professionals (II). Thus I is impossible.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_48d2cee314a7"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Successive Discounts & Profit",
+      "question": "A tennis racket at Oakridge Retail has marked price 48. The shop offers 20% off, then an extra 5% off on the reduced price. If the cost price is 35, what is the profit?",
+      "options": [
+        "₹ 1.36",
+        "₹ 3.4",
+        "₹ 1",
+        "₹ 1.48"
+      ],
+      "correct_index": 3,
+      "explanation": "Marked price: 48. First discount: 20% → 38.40. Second discount: 5% → 36.48. Profit = 36.48 - Cost price (35) = 1.48.",
+      "estimated_seconds": 66,
+      "source": "llm:2026-12-27",
+      "uid": "ha_7959f0f7b373"
     },
     {
       "topic": "Clinical Reasoning",
       "subtopic": "IV Infusion Rate (UCAT)",
-      "question": "A clinician must infuse 750 mL of saline evenly over 3 hours.\nWhat pump rate (in mL/hr) should be set?",
+      "question": "A clinician must infuse 900 mL of saline evenly over 10 hours.\nWhat pump rate (in mL/hr) should be set?",
       "options": [
-        "225 mL/hr",
-        "187 mL/hr",
-        "250 mL/hr",
-        "275 mL/hr"
+        "81 mL/hr",
+        "65 mL/hr",
+        "90 mL/hr",
+        "115 mL/hr"
       ],
       "correct_index": 2,
-      "explanation": "Rate = Total Volume / Hours = 750 / 3 = 250 mL/hr.",
+      "explanation": "Rate = Total Volume / Hours = 900 / 10 = 90 mL/hr.",
       "estimated_seconds": 35,
       "source": "evergreen",
-      "uid": "ha_ec899f3689c7"
+      "uid": "ha_706984b433b8"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "Table Percentage Share",
+      "question": "Units sold by department:\nCustomer S | Q1:  60 | Q2:  40\nResearch   | Q1: 140 | Q2: 160\nQuality As | Q1: 120 | Q2: 160\nProduct    | Q1: 120 | Q2: 140\n\nWhat percentage of total Q2 units came from Quality Assurance?",
+      "options": [
+        "32%",
+        "27.3%",
+        "27%",
+        "37%"
+      ],
+      "correct_index": 0,
+      "explanation": "Q2 total = 500. Quality Assurance share = 160/500 × 100 ≈ 32.0%.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_133c5238d343"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ★ y = x×y + 3, evaluate:\n(10 ★ 3) + 2",
+      "options": [
+        "33",
+        "38",
+        "31",
+        "35"
+      ],
+      "correct_index": 3,
+      "explanation": "(10 ★ 3) = 10×3 + 3 = 33. Adding 2 gives 35.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_be9cf0207c03"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Arjun, Kabir, Kavya, Nandini, Noah) sit in a single row left-to-right:\n• Noah sits at the far left end.\n• Nandini sits directly in the middle.\n• Kavya sits immediately to the right of Noah.\n• Arjun sits at the far right end.\n\nWho sits 2nd from right?",
+      "options": [
+        "Kavya",
+        "Arjun",
+        "Kabir",
+        "Noah"
+      ],
+      "correct_index": 2,
+      "explanation": "From the clues, the unique order left-to-right is: Noah - Kavya - Nandini - Kabir - Arjun. So Kabir sits 2nd from right.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_a840a57cca73"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ◆ y = x×y + 5, evaluate:\n(12 ◆ 5) + 6",
+      "options": [
+        "65",
+        "71",
+        "69",
+        "76"
+      ],
+      "correct_index": 1,
+      "explanation": "(12 ◆ 5) = 12×5 + 5 = 65. Adding 6 gives 71.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_8e55aeedd8d0"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Ordered Selections",
+      "question": "7 finalists compete at the studio.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
+      "options": [
+        "343",
+        "35",
+        "217",
+        "210"
+      ],
+      "correct_index": 3,
+      "explanation": "Order matters: P(7, 3) = 7!/(4!) = 210.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_b143a27ec9a6"
+    },
+    {
+      "topic": "Finance",
+      "subtopic": "SI vs CI (2 Years)",
+      "question": "On a principal of ₹8000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+      "options": [
+        "₹800",
+        "₹20",
+        "₹40",
+        "₹10"
+      ],
+      "correct_index": 1,
+      "explanation": "For 2 years, CI − SI = P × (R/100)² = 8000 × (5/100)² = ₹20.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_3e7771532ae9"
+    },
+    {
+      "topic": "Commercial Math",
+      "subtopic": "Cost & Selling Price",
+      "question": "An item is sold for $1150 at a profit of 15%.\nWhat was its original cost price?",
+      "options": [
+        "$950",
+        "$978",
+        "$1050",
+        "$1000"
+      ],
+      "correct_index": 3,
+      "explanation": "CP = SP / (1 + 15/100) = 1150 / 1.15 = $1000.",
+      "estimated_seconds": 45,
+      "source": "evergreen",
+      "uid": "ha_c8fcbb3430b8"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation Ratio",
+      "question": "In what ratio must a 10% acid solution be mixed with a 60% acid solution to obtain a 19% acid solution?",
+      "options": [
+        "43:10",
+        "41:8",
+        "41:9",
+        "41:10"
+      ],
+      "correct_index": 2,
+      "explanation": "By alligation, ratio = (60−19) : (19−10) = 41:9 = 41:9.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_47ca75f1106d"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Dosage Calculation (UCAT)",
+      "question": "A patient weighs 80 kg and is prescribed 4 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
+      "options": [
+        "832 mg",
+        "720 mg",
+        "320 mg",
+        "640 mg"
+      ],
+      "correct_index": 3,
+      "explanation": "Per dose = 80 × 4 = 320 mg. Over 2 dose(s) = 640 mg.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_44f712715bc2"
+    },
+    {
+      "topic": "Mixtures",
+      "subtopic": "Alligation & Ratio",
+      "question": "studio contains a solution with 46% alcohol, and art museum contains one with 15% alcohol. To obtain a mixture with 36% alcohol, in what ratio should you mix the 46% solution (studio) with the 15% solution (art museum)? (Give ratio as 46%:15%)",
+      "options": [
+        "21:10",
+        "31:31",
+        "11:11",
+        "10:21"
+      ],
+      "correct_index": 3,
+      "explanation": "Let solution A (studio) have 46% alcohol, solution B (art museum) 15% alcohol.\nRequired: 36% alcohol.\nAlligation rule: Mix A:B = (perc_high-req):(req-perc_low) = (46-36):(36-15) = 10:21.\nThus, mix 10 parts of '46%' solution (studio) with 21 parts of '15%' solution (art museum) — ratio 10:21.",
+      "estimated_seconds": 52,
+      "source": "llm:2026-12-27",
+      "uid": "ha_a2f18e0d2792"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Without Replacement",
+      "question": "A bag has 6 red, 2 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+      "options": [
+        "1/8",
+        "4/39",
+        "3/20",
+        "5/39"
+      ],
+      "correct_index": 3,
+      "explanation": "P = (5/13) × (4/12) = 5/39.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ha_f32dfb478c70"
+    },
+    {
+      "topic": "Logical Deduction",
+      "subtopic": "Linear Seating",
+      "question": "Five friends (Diego, Layla, Min-Jun, Nadia, Zara) sit in a single row left-to-right:\n• Diego sits at the far left end.\n• Nadia sits directly in the middle.\n• Min-Jun sits immediately to the right of Diego.\n• Zara sits at the far right end.\n\nWho sits 2nd from right?",
+      "options": [
+        "Layla",
+        "Diego",
+        "Nadia",
+        "Min-Jun"
+      ],
+      "correct_index": 0,
+      "explanation": "From the clues, the unique order left-to-right is: Diego - Min-Jun - Nadia - Layla - Zara. So Layla sits 2nd from right.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_c733d361a59a"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "Define x ★ y = 2(x + y).\nWhat is (8 ★ 6) − 5?",
+      "options": [
+        "18",
+        "26",
+        "29",
+        "23"
+      ],
+      "correct_index": 3,
+      "explanation": "8 ★ 6 = 2(8+6) = 28. Subtracting 5 gives 23.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_5b0457c0f26e"
+    },
+    {
+      "topic": "Blood Relations",
+      "subtopic": "Coded Family Tree",
+      "question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Tanvi ÷ Ji-Hoon + Jonas\", how is Tanvi related to Jonas?",
+      "options": [
+        "Maternal Aunt",
+        "Mother",
+        "Sister",
+        "Paternal Aunt"
+      ],
+      "correct_index": 3,
+      "explanation": "Tanvi is the sister of Ji-Hoon, who is the father of Jonas → paternal aunt.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_874aa9730880"
+    },
+    {
+      "topic": "Verbal Reasoning",
+      "subtopic": "Coded Operators",
+      "question": "If x ⊕ y = x² − y², what is the value of 10 ⊕ 5?",
+      "options": [
+        "75",
+        "77",
+        "72",
+        "84"
+      ],
+      "correct_index": 0,
+      "explanation": "10² − 5² = 100 − 25 = 75.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_3a5cf2197593"
+    },
+    {
+      "topic": "Syllogisms",
+      "subtopic": "Two-Premise Deduction",
+      "question": "Statements:\n1. All architects are designers.\n2. All designers are planners.\n\nConclusions:\nI. All architects are planners.\nII. All planners are architects.",
+      "options": [
+        "Neither I nor II follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "correct_index": 3,
+      "explanation": "architects ⊆ designers ⊆ planners guarantees All architects are planners (I), but the reverse (II) does not necessarily hold.",
+      "estimated_seconds": 50,
+      "source": "evergreen",
+      "uid": "ha_2223197d4773"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Partial Start/Leave",
+      "question": "Omar and Kabir are chef tasked with cleaning the auditorium of Warsaw College. They start together, but after 2 days, Kabir leaves. Omar alone completes the rest in 5 days. If Omar alone can finish in 8 days and Kabir in 16 days, how many days did the whole job take?",
+      "options": [
+        "7 days",
+        "12 days",
+        "5.33 days",
+        "6.55 days"
+      ],
+      "correct_index": 0,
+      "explanation": "Omar and Kabir work rates: 1/8 and 1/16 per day.\nBoth work 2 days: work = 2×(1/8+1/16) = 0.38.\nRemaining work: 0.62. Omar alone: 0.62/(1/8) = 5.00 days.\nTotal time: 2 + 5.00 = 7.00 days.",
+      "estimated_seconds": 78,
+      "source": "llm:2026-12-27",
+      "uid": "ha_cffec4ec1438"
+    },
+    {
+      "topic": "Clinical Reasoning",
+      "subtopic": "Dosage Calculation (UCAT)",
+      "question": "A patient weighs 60 kg and is prescribed 5 mg/kg per dose (3 doses total/day).\nWhat is the total medication administered per day?",
+      "options": [
+        "960 mg",
+        "300 mg",
+        "900 mg",
+        "600 mg"
+      ],
+      "correct_index": 2,
+      "explanation": "Per dose = 60 × 5 = 300 mg. Over 3 dose(s) = 900 mg.",
+      "estimated_seconds": 40,
+      "source": "evergreen",
+      "uid": "ha_e399db946ecf"
     }
   ]
 }

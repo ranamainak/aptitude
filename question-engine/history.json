@@ -57,6 +57,92 @@
           "Question 8 (Number Series): The formula a_n = 3n^2 + -2n + 8 does not fit the given sequence. For n=1: 3*1^2 - 2*1 + 8 = 9, but the first term is 29. The formula and explanation are incorrect."
         ]
       }
+    },
+    "2026-12-27": {
+      "kindergarten": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_visual_pattern_aab' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen_s0gu47yg/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen_s0gu47yg/candidate.py\", line 90, in gen_visual_pattern_aab\n    emojis = sample_distinct(merged_emojis, 3, rng)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aptitude/aptitude/question-engine/engine/corpus.py\", line 271, in sample_distinct\n    raise ValueError(f\"Cannot sample {k} distinct items from sequence of length {len(seq)}\")\nValueError: Cannot sample 3 distinct items from sequence of length 0\n",
+          "Generator 'gen_shape_sides_corners' diversity too low: 11/40 (28%, minimum 60%).",
+          "Generator 'gen_positional_row_follow' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen_s0gu47yg/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen_s0gu47yg/candidate.py\", line 235, in gen_positional_row_follow\n    emojis = sample_distinct(base_emojis, 4, rng)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aptitude/aptitude/question-engine/engine/corpus.py\", line 271, in sample_distinct\n    raise ValueError(f\"Cannot sample {k} distinct items from sequence of length {len(seq)}\")\nValueError: Cannot sample 4 distinct items from sequence of length 0\n"
+        ]
+      },
+      "easy": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_emoji_pattern' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen_x8ksel5k/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen_x8ksel5k/candidate.py\", line 39, in gen_emoji_pattern\n    emoji_category = rng.choice(eligible_categories)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/random.py\", line 373, in choice\n    raise IndexError('Cannot choose from an empty sequence')\nIndexError: Cannot choose from an empty sequence\n"
+        ]
+      },
+      "medium": {
+        "status": "judge_rejected",
+        "errors": [
+          "Question 1: The calculation for Neha's share is incorrect. 159 × 4/10 = 63.6, which should be rounded to 64, but the explanation says 'Rounded to nearest integer: 64.' This is mathematically correct, but the context of sharing physical items (tennis rackets) makes fractional shares ambiguous. The question should clarify if rounding is expected.",
+          "Question 2: Same issue as above. 185 × 7/11 = 117.73, rounded to 118, but sharing physical items should be clarified regarding rounding.",
+          "Question 3: The calculation is correct, but the question is missing an article ('A gift hamper costs...')."
+        ]
+      },
+      "hard": {
+        "status": "accepted",
+        "generators": [
+          {
+            "name": "gen_time_work_partial_leave",
+            "unique_ratio": 1.0,
+            "topic": "Time & Work"
+          },
+          {
+            "name": "gen_successive_discounts_profit",
+            "unique_ratio": 1.0,
+            "topic": "Commercial Math"
+          },
+          {
+            "name": "gen_si_ci_comparison_two_years",
+            "unique_ratio": 1.0,
+            "topic": "Finance"
+          },
+          {
+            "name": "gen_mixture_alligation_ratio",
+            "unique_ratio": 1.0,
+            "topic": "Mixtures"
+          },
+          {
+            "name": "gen_combinatorics_committee_arrangement",
+            "unique_ratio": 1.0,
+            "topic": "Combinatorics"
+          }
+        ],
+        "fresh_count": 125
+      },
+      "expert": {
+        "status": "accepted",
+        "generators": [
+          {
+            "name": "gen_alternating_work",
+            "unique_ratio": 1.0,
+            "topic": "Time & Work"
+          },
+          {
+            "name": "gen_bayes_urn",
+            "unique_ratio": 1.0,
+            "topic": "Probability"
+          },
+          {
+            "name": "gen_stars_bars_distribution",
+            "unique_ratio": 1.0,
+            "topic": "Combinatorics"
+          },
+          {
+            "name": "gen_second_order_series",
+            "unique_ratio": 1.0,
+            "topic": "Number Series"
+          },
+          {
+            "name": "gen_modular_remainder",
+            "unique_ratio": 1.0,
+            "topic": "Number Theory"
+          }
+        ],
+        "fresh_count": 125
+      }
     }
   }
 }

@@ -1,127 +1,2511 @@
 {
   "schema_version": 2,
-  "batch_id": "2026-12-26-56df00",
-  "date": "2026-12-26",
+  "batch_id": "2026-12-27-d0b5aa",
+  "date": "2026-12-27",
   "difficulty": "expert",
   "display_name": "Expert",
-  "count": 50,
+  "count": 250,
   "questions": [
     {
-      "topic": "Motion",
-      "subtopic": "Circular Track (Same Dir)",
-      "question": "Kenji (8 m/s) and Noah (2 m/s) start together on a 360 m circular track running in the SAME direction.\nAfter how many seconds does Kenji first lap Noah?",
-      "options": [
-        "36 sec",
-        "70 sec",
-        "50 sec",
-        "60 sec"
-      ],
-      "correct_index": 3,
-      "explanation": "Relative speed = 8 − 2 = 6 m/s. First lap = 360/6 = 60 sec.",
-      "estimated_seconds": 60,
-      "source": "evergreen",
-      "uid": "ex_6bf0a106211a"
-    },
-    {
-      "topic": "Data Sufficiency",
-      "subtopic": "Statement Logic",
-      "question": "What is the exact value of x (real number)?\n\nStatement I: x² = 9\nStatement II: |x| = 3",
-      "options": [
-        "Statement I alone is sufficient",
-        "Even together, they are insufficient",
-        "Both I and II together are required",
-        "Statement II alone is sufficient"
-      ],
-      "correct_index": 1,
-      "explanation": "Both statements allow x = +3 OR x = −3, so the exact value cannot be uniquely determined.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_ea4524d37d3c"
-    },
-    {
       "topic": "Clocks & Calendars",
-      "subtopic": "Clock Hand Angle",
-      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 7:12?",
+      "subtopic": "Day of Week",
+      "question": "What day of the week falls on October 04, 2016?",
       "options": [
-        "129°",
-        "144°",
-        "174°",
-        "159°"
+        "Tuesday",
+        "Friday",
+        "Monday",
+        "Saturday"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting odd days using the Gregorian calendar (2016 is a leap year) gives Tuesday.",
+      "estimated_seconds": 85,
+      "source": "evergreen",
+      "uid": "ex_3cba39bb79b8"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Unit Digit (CSAT)",
+      "question": "What is the units digit of 89^44?",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "7"
       ],
       "correct_index": 1,
-      "explanation": "Hour hand = 216°, minute hand = 72°. Smaller angle = min(|216−72|, 360−diff) = 144°.",
-      "estimated_seconds": 60,
+      "explanation": "Using cyclicity of 9 modulo 10 with exponent 44 gives units digit 1.",
+      "estimated_seconds": 55,
       "source": "evergreen",
-      "uid": "ex_b25f23e5a106"
+      "uid": "ex_d66e6a5ef6aa"
     },
     {
-      "topic": "Probability",
-      "subtopic": "Bayes Theorem",
-      "question": "Urn A has 2 red and 4 blue balls. Urn B has 3 red and 4 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-      "options": [
-        "7/18",
-        "9/16",
-        "7/16",
-        "7/15"
-      ],
-      "correct_index": 2,
-      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (1/3) / (1/3 + 3/7) = 7/16.",
-      "estimated_seconds": 90,
-      "source": "evergreen",
-      "uid": "ex_8b5619d54ecb"
-    },
-    {
-      "topic": "Probability",
-      "subtopic": "Bayes Theorem",
-      "question": "Urn A has 6 red and 5 blue balls. Urn B has 3 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-      "options": [
-        "11/23",
-        "12/23",
-        "6/11",
-        "13/23"
-      ],
-      "correct_index": 1,
-      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (6/11) / (6/11 + 1/2) = 12/23.",
-      "estimated_seconds": 90,
-      "source": "evergreen",
-      "uid": "ex_4909bacb1874"
-    },
-    {
-      "topic": "Number Theory",
-      "subtopic": "Modular Exponentiation",
-      "question": "What is the remainder when 9^25 is divided by 7?",
+      "topic": "Number System",
+      "subtopic": "Unit Digit (CSAT)",
+      "question": "What is the units digit of 29^150?",
       "options": [
         "6",
-        "2",
-        "3",
-        "4"
+        "0",
+        "7",
+        "1"
+      ],
+      "correct_index": 3,
+      "explanation": "Using cyclicity of 9 modulo 10 with exponent 150 gives units digit 1.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_7acae78bf438"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Beacon Energy, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 20% while Division B changes by 5%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "10%",
+        "25%",
+        "12%",
+        "8%"
+      ],
+      "correct_index": 3,
+      "explanation": "Weighted % change = (20×20 + 80×(5)) / 100 = 8%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_486cf2754bf1"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Summit Textiles, Division A generates 30% of total revenue and Division B generates 70%.\nNext year, Division A grows by 10% while Division B changes by -10%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "-8%",
+        "-2%",
+        "0%",
+        "-4%"
+      ],
+      "correct_index": 3,
+      "explanation": "Weighted % change = (30×10 + 70×(-10)) / 100 = -4%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_af416fa1d2fd"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Rates",
+      "question": "Grace and Elena are hired to assemble a sneakers. Grace alone can finish it in 10 days, Elena alone in 13 days. They work on alternate days starting with Grace. In how many days will the assembly be completed?",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "13"
+      ],
+      "correct_index": 2,
+      "explanation": "Grace completes the sneakers in 10 days (rate = 1/10), Elena in 13 days (rate = 1/13).\nThey work on alternate days, starting with Grace.\nStep-by-step:\nDay 1: Grace works, work done = 0.100000\nDay 2: Elena works, work done = 0.176923\nDay 3: Grace works, work done = 0.276923\nDay 4: Elena works, work done = 0.353846\nDay 5: Grace works, work done = 0.453846\nDay 6: Elena works, work done = 0.530769\nDay 7: Grace works, work done = 0.630769\n... (continue until work done ≥ 1)\nOn day 12, total work reaches or exceeds 1.\nThus, the assembly is completed in 12 days.",
+      "estimated_seconds": 126,
+      "source": "llm:2026-12-27",
+      "uid": "ex_901768c55fbf"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 98 people:\n• 41 like Coffee, 43 like Tea, 47 like Juice\n• 13 like Coffee & Tea, 16 like Tea & Juice, 17 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "1",
+        "5",
+        "13",
+        "9"
       ],
       "correct_index": 1,
-      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 7), 9^25 ≡ 2 (mod 7).",
-      "estimated_seconds": 75,
+      "explanation": "Union = (41+43+47) − (13+16+17) + 8 = 93. None = 98 − 93 = 5.",
+      "estimated_seconds": 95,
       "source": "evergreen",
-      "uid": "ex_acc8aa213dff"
+      "uid": "ex_05e9b08445be"
     },
     {
       "topic": "Quantitative Finance",
       "subtopic": "Iterative Dilution",
-      "question": "A vessel holds 60 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+      "question": "A vessel holds 40 L of pure milk.\n16 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
       "options": [
-        "43.06 L",
-        "36 L",
-        "39.06 L",
-        "32.82 L"
+        "14.4 L",
+        "22.4 L",
+        "8 L",
+        "12.1 L"
       ],
-      "correct_index": 2,
-      "explanation": "Remaining milk = 60 × (1 − 8/60)^3 = 39.06 L.",
+      "correct_index": 0,
+      "explanation": "Remaining milk = 40 × (1 − 16/40)^2 = 14.4 L.",
       "estimated_seconds": 70,
       "source": "evergreen",
-      "uid": "ex_b60e6cb0df16"
+      "uid": "ex_437da6d4a740"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Clock Hand Angle",
+      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 12:15?",
+      "options": [
+        "82.5°",
+        "112.5°",
+        "67.5°",
+        "97.5°"
+      ],
+      "correct_index": 0,
+      "explanation": "Hour hand = 7.5°, minute hand = 90°. Smaller angle = min(|7.5−90|, 360−diff) = 82.5°.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_19923fb35b88"
     },
     {
       "topic": "Data Sufficiency",
       "subtopic": "Statement Logic",
-      "question": "What is the exact value of x?\n\nStatement I: 5x = 60\nStatement II: x > 9",
+      "question": "What is the exact value of x?\n\nStatement I: x + y = 16\nStatement II: x − y = -8",
+      "options": [
+        "Statement II alone is sufficient",
+        "Both I and II together are required",
+        "Even together, they are insufficient",
+        "Statement I alone is sufficient"
+      ],
+      "correct_index": 1,
+      "explanation": "Either equation alone leaves infinitely many pairs, but solving together uniquely gives x = 4, y = 12.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_198ed31eb391"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x (real number)?\n\nStatement I: x² = 169\nStatement II: |x| = 13",
+      "options": [
+        "Even together, they are insufficient",
+        "Statement I alone is sufficient",
+        "Both I and II together are required",
+        "Statement II alone is sufficient"
+      ],
+      "correct_index": 0,
+      "explanation": "Both statements allow x = +13 OR x = −13, so the exact value cannot be uniquely determined.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_6cb6ce36c5fc"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n14, 24, 40, 62, 90,  ___",
+      "options": [
+        "124",
+        "149",
+        "130",
+        "118"
+      ],
+      "correct_index": 0,
+      "explanation": "First differences are [10, 16, 22, 28], increasing by a constant +6. Next difference = 34, giving 90 + 34 = 124.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_83b88e0f4778"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 96 people:\n• 38 like Coffee, 38 like Tea, 38 like Juice\n• 10 like Coffee & Tea, 11 like Tea & Juice, 14 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "7",
+        "17",
+        "12",
+        "16"
+      ],
+      "correct_index": 2,
+      "explanation": "Union = (38+38+38) − (10+11+14) + 5 = 84. None = 96 − 84 = 12.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_fc24ddb52e92"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Start Point)",
+      "question": "Kabir (6 m/s) and Vikram (10 m/s) start simultaneously from point S on a 240 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+      "options": [
+        "140 sec",
+        "60 sec",
+        "120 sec",
+        "115 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Lap times are 40 s and 24 s. LCM = 120 sec.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_73dab735834d"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Shreya can finish a job in 12 days and Varun in 24 days.\nThey work on alternating days, with Shreya starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "17 days",
+        "16 days",
+        "18 days",
+        "15 days"
+      ],
+      "correct_index": 1,
+      "explanation": "Each 2-day cycle completes 1/12 + 1/24 = 1/8. Simulating the final partial day yields 16 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_1323ec0dfd07"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Unit Digit (CSAT)",
+      "question": "What is the units digit of 59^83?",
+      "options": [
+        "5",
+        "8",
+        "6",
+        "9"
+      ],
+      "correct_index": 3,
+      "explanation": "Using cyclicity of 9 modulo 10 with exponent 83 gives units digit 9.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_2816c4b4b7e3"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: x + y = 22\nStatement II: x − y = 4",
+      "options": [
+        "Even together, they are insufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are required",
+        "Statement I alone is sufficient"
+      ],
+      "correct_index": 2,
+      "explanation": "Either equation alone leaves infinitely many pairs, but solving together uniquely gives x = 13, y = 9.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_f4dd014fa135"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 80 L of pure milk.\n25 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+      "options": [
+        "25.73 L",
+        "50.31 L",
+        "30 L",
+        "37.81 L"
+      ],
+      "correct_index": 3,
+      "explanation": "Remaining milk = 80 × (1 − 25/80)^2 = 37.81 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_2cd01f17a274"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 5×5×5 cube is painted green on all outer faces and cut into 125 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
+      "options": [
+        "36",
+        "150",
+        "54",
+        "27"
+      ],
+      "correct_index": 2,
+      "explanation": "1-face painted cubes lie inside each of the 6 faces: 6 × (5 − 2)² = 54.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_c493958230b5"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "In Auckland, a sequence has constant second differences. First three terms are 1, 15, and 35. What is the 8th term of the sequence?",
+      "options": [
+        "131",
+        "231",
+        "175",
+        "225"
+      ],
+      "correct_index": 3,
+      "explanation": "In Auckland, the sequence has constant second differences.\nFirst 3 terms: 1, 15, 35.\nSecond difference: 35 - 2×15 + 1 = 6 (constant).\nGeneral term: a×k² + b×k + c, with a=3, b=5, c=-7.\nTo find the 8th term: plug k=8:\n3×8² + 5×8 + -7 = 192 + 40 + -7 = 225.\nThus, the 8th term is 225.",
+      "estimated_seconds": 76,
+      "source": "llm:2026-12-27",
+      "uid": "ex_be4d8558faf9"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n15, 27, 45, 69, 99,  ___",
+      "options": [
+        "129",
+        "135",
+        "141",
+        "179"
+      ],
+      "correct_index": 1,
+      "explanation": "First differences are [12, 18, 24, 30], increasing by a constant +6. Next difference = 36, giving 99 + 36 = 135.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_a01f120c5206"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "In Chennai, there are two urns: the Red urn contains 1 white and 3 black balls; the Blue urn contains 5 white and 2 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
+      "options": [
+        "7/27",
+        "8/27",
+        "2/9",
+        "1/4"
+      ],
+      "correct_index": 0,
+      "explanation": "Urns in Chennai: Red (1 white, 3 black), Blue (5 white, 2 black).\nAn urn is chosen at random, then a ball drawn is white.\nBayes' theorem:\nP(Red|white) = [P(Red) × P(white|Red)] / [P(Red) × P(white|Red) + P(Blue) × P(white|Blue)]\nNumerator: (1/2) × (1/4) = 1/8\nBlue term: (1/2) × (5/7) = 5/14\nDenominator: 1/8 + 5/14 = 27/56\nSimplifying: 1/8 / [1/8 + 5/14]\nFinal answer: 7/27.",
+      "estimated_seconds": 120,
+      "source": "llm:2026-12-27",
+      "uid": "ex_ef2181daba67"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Pinnacle Instruments, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 10% while Division B changes by 20%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "18%",
+        "30%",
+        "16%",
+        "15%"
+      ],
+      "correct_index": 2,
+      "explanation": "Weighted % change = (40×10 + 60×(20)) / 100 = 16%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_28be2b15bacf"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 13 tea tins among 3 departments (Engineering, Product, Research), ensuring each department gets at least 1. In how many ways can this be done?",
+      "options": [
+        "67",
+        "78",
+        "105",
+        "66"
+      ],
+      "correct_index": 3,
+      "explanation": "Distribute 13 tea tins among 3 departments (Engineering, Product, Research), at least 1 each.\nEach department's minimum: subtract 3 × 1 = 3 from total, so remaining = 13 - 3 = 10.\nNow, distribute remaining items freely among departments: stars & bars formula is C(12,2).\nHere, C(12,2) = 66.\nFor example, if n=13, k=3, min_each=1, remaining=10, then C(12,2) is used because we are placing 10 stars and 2 bars (to split among departments).",
+      "estimated_seconds": 98,
+      "source": "llm:2026-12-27",
+      "uid": "ex_0e6e9c46698a"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 13 coffee bags among 4 departments (Operations, Customer Support, Research, Marketing), ensuring each department gets at least 2. In how many ways can this be done?",
+      "options": [
+        "715",
+        "57",
+        "84",
+        "56"
+      ],
+      "correct_index": 3,
+      "explanation": "Distribute 13 coffee bags among 4 departments (Operations, Customer Support, Research, Marketing), at least 2 each.\nEach department's minimum: subtract 4 × 2 = 8 from total, so remaining = 13 - 8 = 5.\nNow, distribute remaining items freely among departments: stars & bars formula is C(8,3).\nHere, C(8,3) = 56.\nFor example, if n=13, k=4, min_each=2, remaining=5, then C(8,3) is used because we are placing 5 stars and 3 bars (to split among departments).",
+      "estimated_seconds": 100,
+      "source": "llm:2026-12-27",
+      "uid": "ex_4b8bbfb67343"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 5 red and 2 blue balls. Urn B has 2 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "25/38",
+        "25/41",
+        "25/39",
+        "8/13"
+      ],
+      "correct_index": 2,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (5/7) / (5/7 + 2/5) = 25/39.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_37168dc0c929"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 10×10×10 cube is painted red on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
+      "options": [
+        "992",
+        "512",
+        "384",
+        "729"
+      ],
+      "correct_index": 1,
+      "explanation": "Unpainted inner cubes form an (10 − 2)³ core = 8³ = 512.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_df548150f213"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 50 L of pure milk.\n12 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+      "options": [
+        "16.67 L",
+        "21.95 L",
+        "14 L",
+        "27.95 L"
+      ],
+      "correct_index": 1,
+      "explanation": "Remaining milk = 50 × (1 − 12/50)^3 = 21.95 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_8cf8bc461b80"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Start Point)",
+      "question": "Layla (8 m/s) and Wei (12 m/s) start simultaneously from point S on a 240 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+      "options": [
+        "65 sec",
+        "80 sec",
+        "60 sec",
+        "30 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Lap times are 30 s and 20 s. LCM = 60 sec.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_247ff085eafc"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: 5x = 30\nStatement II: x > 3",
+      "options": [
+        "Both I and II together are required",
+        "Even together, they are insufficient",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient"
+      ],
+      "correct_index": 3,
+      "explanation": "Statement I uniquely solves to x = 6. Statement II only gives a lower bound.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_c99ba7afc8dd"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Trailing Zeros in N! (CSAT)",
+      "question": "How many trailing zeros appear at the end of 61! (factorial of 61)?",
+      "options": [
+        "10",
+        "14",
+        "16",
+        "12"
+      ],
+      "correct_index": 1,
+      "explanation": "Count factors of 5: ⌊61/5⌋ + ⌊61/25⌋ + ⌊61/125⌋ = 14 trailing zeros.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_5405dd3a3eec"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Day of Week",
+      "question": "What day of the week falls on November 24, 2025?",
+      "options": [
+        "Thursday",
+        "Saturday",
+        "Wednesday",
+        "Monday"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting odd days using the Gregorian calendar (2025 is not a leap year) gives Monday.",
+      "estimated_seconds": 85,
+      "source": "evergreen",
+      "uid": "ex_903b2fa946ff"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Policy in Madrid: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Corridor B will close next year",
+        "Only Corridor B uses electricity",
+        "All emissions rose across the city",
+        "Corridor B has not been electrified"
+      ],
+      "correct_index": 3,
+      "explanation": "The contrapositive holds strictly: without the ≥20% drop, electrification has not occurred.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_545d8e83571c"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 91 people:\n• 37 like Coffee, 45 like Tea, 38 like Juice\n• 16 like Coffee & Tea, 14 like Tea & Juice, 12 like Coffee & Juice\n• 6 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "1",
+        "7",
+        "13",
+        "11"
+      ],
+      "correct_index": 1,
+      "explanation": "Union = (37+45+38) − (16+14+12) + 6 = 84. None = 91 − 84 = 7.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_1dadff5998e3"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "In Cairo, there are two urns: the Red urn contains 1 white and 4 black balls; the Blue urn contains 1 white and 3 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
+      "options": [
+        "1/2",
+        "5/9",
+        "2/5",
+        "4/9"
+      ],
+      "correct_index": 3,
+      "explanation": "Urns in Cairo: Red (1 white, 4 black), Blue (1 white, 3 black).\nAn urn is chosen at random, then a ball drawn is white.\nBayes' theorem:\nP(Red|white) = [P(Red) × P(white|Red)] / [P(Red) × P(white|Red) + P(Blue) × P(white|Blue)]\nNumerator: (1/2) × (1/5) = 1/10\nBlue term: (1/2) × (1/4) = 1/8\nDenominator: 1/10 + 1/8 = 9/40\nSimplifying: 1/10 / [1/10 + 1/8]\nFinal answer: 4/9.",
+      "estimated_seconds": 105,
+      "source": "llm:2026-12-27",
+      "uid": "ex_42f507b3cad2"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Start Point)",
+      "question": "Pooja (4 m/s) and Elena (6 m/s) start simultaneously from point S on a 300 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+      "options": [
+        "170 sec",
+        "150 sec",
+        "75 sec",
+        "126 sec"
+      ],
+      "correct_index": 1,
+      "explanation": "Lap times are 75 s and 50 s. LCM = 150 sec.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_b42ac32a5931"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 89 people:\n• 37 like Coffee, 39 like Tea, 38 like Juice\n• 15 like Coffee & Tea, 15 like Tea & Juice, 14 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "19",
+        "15",
+        "11",
+        "3"
+      ],
+      "correct_index": 2,
+      "explanation": "Union = (37+39+38) − (15+15+14) + 8 = 78. None = 89 − 78 = 11.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_6105bee46c08"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Arithmetic",
+      "question": "Pinnacle Instruments computes the remainder when 7^16 is divided by 12. What is the remainder?",
+      "options": [
+        "7",
+        "4",
+        "3",
+        "1"
+      ],
+      "correct_index": 3,
+      "explanation": "Pinnacle Instruments calculates the remainder when 7^16 is divided by 12.\nCompute pow(7, 16, 12).\nResidues repeat every 2 exponent(s). So, exponent 16 corresponds to exponent 0 in the cycle.\nFinal remainder: 1.",
+      "estimated_seconds": 53,
+      "source": "llm:2026-12-27",
+      "uid": "ex_fa7abe364d6c"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 10×10×10 cube is painted blue on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
+      "options": [
+        "384",
+        "512",
+        "600",
+        "96"
+      ],
+      "correct_index": 0,
+      "explanation": "1-face painted cubes lie inside each of the 6 faces: 6 × (10 − 2)² = 384.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_f7c23e4eed66"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 84 people:\n• 36 like Coffee, 38 like Tea, 39 like Juice\n• 13 like Coffee & Tea, 12 like Tea & Juice, 12 like Coffee & Juice\n• 3 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "5",
+        "2",
+        "9",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "Union = (36+38+39) − (13+12+12) + 3 = 79. None = 84 − 79 = 5.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_7cdea105f08f"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 13^137 is divided by 9?",
+      "options": [
+        "8",
+        "6",
+        "4",
+        "7"
+      ],
+      "correct_index": 3,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 9), 13^137 ≡ 7 (mod 9).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_d50731b46fef"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: x + y = 10\nStatement II: x − y = 2",
+      "options": [
+        "Even together, they are insufficient",
+        "Statement I alone is sufficient",
+        "Both I and II together are required",
+        "Statement II alone is sufficient"
+      ],
+      "correct_index": 2,
+      "explanation": "Either equation alone leaves infinitely many pairs, but solving together uniquely gives x = 6, y = 4.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_f708713c5612"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars",
+      "question": "How many integer solutions exist for\nx₁ + ... + x_3 = 4 where each variable is non-negative?",
+      "options": [
+        "18",
+        "7",
+        "15",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "After assigning 0 to each of the 3 variables, distribute 4 units: C(4+3−1, 3−1) = 15.",
+      "estimated_seconds": 80,
+      "source": "evergreen",
+      "uid": "ex_2f921a405413"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Start Point)",
+      "question": "Nadia (4 m/s) and Layla (6 m/s) start simultaneously from point S on a 480 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+      "options": [
+        "240 sec",
+        "120 sec",
+        "260 sec",
+        "216 sec"
+      ],
+      "correct_index": 0,
+      "explanation": "Lap times are 120 s and 80 s. LCM = 240 sec.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_297777fb4ea7"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 8×8×8 cube is painted blue on all outer faces and cut into 512 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 3 faces painted?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "Only the 8 corner cubes ever have 3 painted faces (regardless of N ≥ 2).",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_ed0317355ec7"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 40 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+      "options": [
+        "21.88 L",
+        "23.62 L",
+        "16.88 L",
+        "10 L"
+      ],
+      "correct_index": 2,
+      "explanation": "Remaining milk = 40 × (1 − 10/40)^3 = 16.88 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_0b0d04badd8c"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: 3x = 42\nStatement II: x > 11",
+      "options": [
+        "Both I and II together are required",
+        "Even together, they are insufficient",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient"
+      ],
+      "correct_index": 3,
+      "explanation": "Statement I uniquely solves to x = 14. Statement II only gives a lower bound.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_65bd0fb68a5b"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Mateo, Nandini, Tessa, Varun) finished a race in distinct positions:\n• Varun finished ahead of Nandini.\n• Nandini did NOT finish in 1st or 2nd place.\n• Tessa finished ahead of Varun.\n• Mateo finished ahead of Tessa.\n\nWho finished in 4th place?",
+      "options": [
+        "Varun",
+        "Nandini",
+        "Mateo",
+        "Tessa"
+      ],
+      "correct_index": 1,
+      "explanation": "Combining all constraints yields the unique ranking: Mateo > Tessa > Varun > Nandini. So Nandini is 4th.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_eb640ffac6af"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 8×8×8 cube is painted blue on all outer faces and cut into 512 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
+      "options": [
+        "48",
+        "96",
+        "216",
+        "72"
+      ],
+      "correct_index": 3,
+      "explanation": "2-face painted cubes lie along the 12 edges excluding corners: 12 × (8 − 2) = 72.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_876f6e0ed48c"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Unit Digit (CSAT)",
+      "question": "What is the units digit of 48^172?",
+      "options": [
+        "5",
+        "9",
+        "6",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "Using cyclicity of 8 modulo 10 with exponent 172 gives units digit 6.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_168c40dfc16d"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Same Dir)",
+      "question": "Hana (14 m/s) and Liam (10 m/s) start together on a 240 m circular track running in the SAME direction.\nAfter how many seconds does Hana first lap Liam?",
+      "options": [
+        "70 sec",
+        "50 sec",
+        "60 sec",
+        "10 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Relative speed = 14 − 10 = 4 m/s. First lap = 240/4 = 60 sec.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_f88f45584bb4"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Start Point)",
+      "question": "Ethan (10 m/s) and Tessa (12 m/s) start simultaneously from point S on a 240 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+      "options": [
+        "120 sec",
+        "60 sec",
+        "140 sec",
+        "108 sec"
+      ],
+      "correct_index": 0,
+      "explanation": "Lap times are 24 s and 20 s. LCM = 120 sec.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_cef1afc4c658"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Day of Week",
+      "question": "What day of the week falls on August 01, 2000?",
+      "options": [
+        "Tuesday",
+        "Saturday",
+        "Sunday",
+        "Thursday"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting odd days using the Gregorian calendar (2000 is a leap year) gives Tuesday.",
+      "estimated_seconds": 85,
+      "source": "evergreen",
+      "uid": "ex_a53fc119d561"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Day of Week",
+      "question": "What day of the week falls on December 07, 2028?",
+      "options": [
+        "Thursday",
+        "Monday",
+        "Friday",
+        "Saturday"
+      ],
+      "correct_index": 0,
+      "explanation": "Counting odd days using the Gregorian calendar (2028 is a leap year) gives Thursday.",
+      "estimated_seconds": 85,
+      "source": "evergreen",
+      "uid": "ex_bf579c0db8e7"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Rule in Vienna: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "All water audits guarantee grant approval",
+        "No project in the city received a grant",
+        "Project Helios did not receive a green-belt grant",
+        "Project Helios received a partial grant"
+      ],
+      "correct_index": 2,
+      "explanation": "By modus tollens (if P then Q; not Q ⇒ not P), Project Helios could not have received the grant.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_0defe88d669e"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 3 red and 3 blue balls. Urn B has 4 red and 5 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "9/17",
+        "8/17",
+        "10/17",
+        "9/16"
+      ],
+      "correct_index": 0,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (1/2) / (1/2 + 4/9) = 9/17.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_dd1650b8a57e"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "In Delhi, a sequence has constant second differences. First three terms are 13, 35, and 69. What is the 6th term of the sequence?",
+      "options": [
+        "173",
+        "243",
+        "115",
+        "255"
+      ],
+      "correct_index": 1,
+      "explanation": "In Delhi, the sequence has constant second differences.\nFirst 3 terms: 13, 35, 69.\nSecond difference: 69 - 2×35 + 13 = 12 (constant).\nGeneral term: a×k² + b×k + c, with a=6, b=4, c=3.\nTo find the 6th term: plug k=6:\n6×6² + 4×6 + 3 = 216 + 24 + 3 = 243.\nThus, the 6th term is 243.",
+      "estimated_seconds": 84,
+      "source": "llm:2026-12-27",
+      "uid": "ex_2cd270225192"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Shreya can finish a job in 8 days and Farah in 12 days.\nThey work on alternating days, with Shreya starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "9 days",
+        "10 days",
+        "10.5 days",
+        "9.5 days"
+      ],
+      "correct_index": 3,
+      "explanation": "Each 2-day cycle completes 1/8 + 1/12 = 5/24. Simulating the final partial day yields 9.5 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_50bd21ef6236"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Dev, Liam, Meera, Priya) finished a race in distinct positions:\n• Priya finished ahead of Meera.\n• Liam finished ahead of Priya.\n• Dev did NOT finish in 1st or 2nd place.\n• Meera finished ahead of Dev.\n\nWho finished in 3rd place?",
+      "options": [
+        "Dev",
+        "Priya",
+        "Liam",
+        "Meera"
+      ],
+      "correct_index": 3,
+      "explanation": "Combining all constraints yields the unique ranking: Liam > Priya > Meera > Dev. So Meera is 3rd.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_ab6fe919ff39"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Trailing Zeros in N! (CSAT)",
+      "question": "How many trailing zeros appear at the end of 75! (factorial of 75)?",
+      "options": [
+        "15",
+        "18",
+        "16",
+        "20"
+      ],
+      "correct_index": 1,
+      "explanation": "Count factors of 5: ⌊75/5⌋ + ⌊75/25⌋ + ⌊75/125⌋ = 18 trailing zeros.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_0f7681d93f87"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 50 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+      "options": [
+        "38 L",
+        "37 L",
+        "30 L",
+        "32 L"
+      ],
+      "correct_index": 3,
+      "explanation": "Remaining milk = 50 × (1 − 10/50)^2 = 32 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_c41dffcc212b"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 40 L of pure milk.\n12 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+      "options": [
+        "25.6 L",
+        "19.6 L",
+        "16 L",
+        "14.89 L"
+      ],
+      "correct_index": 1,
+      "explanation": "Remaining milk = 40 × (1 − 12/40)^2 = 19.6 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_797349c2da02"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Trailing Zeros in N! (CSAT)",
+      "question": "How many trailing zeros appear at the end of 104! (factorial of 104)?",
+      "options": [
+        "24",
+        "20",
+        "26",
+        "22"
+      ],
+      "correct_index": 0,
+      "explanation": "Count factors of 5: ⌊104/5⌋ + ⌊104/25⌋ + ⌊104/125⌋ = 24 trailing zeros.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_441a51d20d58"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Clock Hand Angle",
+      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 6:30?",
+      "options": [
+        "5°",
+        "45°",
+        "30°",
+        "15°"
+      ],
+      "correct_index": 3,
+      "explanation": "Hour hand = 195°, minute hand = 180°. Smaller angle = min(|195−180|, 360−diff) = 15°.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_4e436808f751"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Report from Stockholm: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "That applicant scored above 75 in screening",
+        "The interview has no further criteria",
+        "No applicant scored below 75",
+        "Every applicant scoring above 75 was hired"
+      ],
+      "correct_index": 0,
+      "explanation": "'Only if P does Q' means Q ⇒ P. Advancing guarantees scoring above 75, nothing more.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_1ad61ef77963"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n16, 28, 46, 70, 100,  ___",
+      "options": [
+        "130",
+        "136",
+        "142",
+        "114"
+      ],
+      "correct_index": 1,
+      "explanation": "First differences are [12, 18, 24, 30], increasing by a constant +6. Next difference = 36, giving 100 + 36 = 136.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_ceb60862247c"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: x + y = 25\nStatement II: x − y = 1",
+      "options": [
+        "Both I and II together are required",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even together, they are insufficient"
+      ],
+      "correct_index": 0,
+      "explanation": "Either equation alone leaves infinitely many pairs, but solving together uniquely gives x = 13, y = 12.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_eef602ac1b13"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "In Austin, there are two urns: the Red urn contains 2 white and 2 black balls; the Blue urn contains 1 white and 2 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
+      "options": [
+        "3/7",
+        "3/4",
+        "3/5",
+        "1/2"
+      ],
+      "correct_index": 2,
+      "explanation": "Urns in Austin: Red (2 white, 2 black), Blue (1 white, 2 black).\nAn urn is chosen at random, then a ball drawn is white.\nBayes' theorem:\nP(Red|white) = [P(Red) × P(white|Red)] / [P(Red) × P(white|Red) + P(Blue) × P(white|Blue)]\nNumerator: (1/2) × (2/4) = 1/4\nBlue term: (1/2) × (1/3) = 1/6\nDenominator: 1/4 + 1/6 = 5/12\nSimplifying: 1/4 / [1/4 + 1/6]\nFinal answer: 3/5.",
+      "estimated_seconds": 87,
+      "source": "llm:2026-12-27",
+      "uid": "ex_cea0cf2d4d29"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: x + y = 16\nStatement II: x − y = 4",
+      "options": [
+        "Even together, they are insufficient",
+        "Statement I alone is sufficient",
+        "Both I and II together are required",
+        "Statement II alone is sufficient"
+      ],
+      "correct_index": 2,
+      "explanation": "Either equation alone leaves infinitely many pairs, but solving together uniquely gives x = 10, y = 6.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_8b490fea801e"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Aarav, Chloe, Ishita, Riya) finished a race in distinct positions:\n• Aarav finished ahead of Ishita.\n• Riya did NOT finish in 1st or 2nd place.\n• Chloe finished ahead of Riya.\n• Ishita finished ahead of Chloe.\n\nWho finished in 4th place?",
+      "options": [
+        "Chloe",
+        "Ishita",
+        "Riya",
+        "Aarav"
+      ],
+      "correct_index": 2,
+      "explanation": "Combining all constraints yields the unique ranking: Aarav > Ishita > Chloe > Riya. So Riya is 4th.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_7826a9493507"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Nikhil can finish a job in 10 days and Benjamin in 20 days.\nThey work on alternating days, with Nikhil starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "12 days",
+        "15 days",
+        "14 days",
+        "13 days"
+      ],
+      "correct_index": 3,
+      "explanation": "Each 2-day cycle completes 1/10 + 1/20 = 3/20. Simulating the final partial day yields 13 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_874b18c99fc7"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Day of Week",
+      "question": "What day of the week falls on August 26, 2035?",
+      "options": [
+        "Saturday",
+        "Wednesday",
+        "Thursday",
+        "Sunday"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting odd days using the Gregorian calendar (2035 is not a leap year) gives Sunday.",
+      "estimated_seconds": 85,
+      "source": "evergreen",
+      "uid": "ex_bbf57dcf09cd"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Elena can finish a job in 14 days and Meera in 21 days.\nThey work on alternating days, with Elena starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "16.67 days",
+        "17.17 days",
+        "17.67 days",
+        "16.17 days"
+      ],
+      "correct_index": 0,
+      "explanation": "Each 2-day cycle completes 1/14 + 1/21 = 5/42. Simulating the final partial day yields 16.67 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_13a07f15b3d6"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 93 people:\n• 40 like Coffee, 28 like Tea, 41 like Juice\n• 10 like Coffee & Tea, 10 like Tea & Juice, 13 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "17",
+        "9",
+        "23",
+        "13"
+      ],
+      "correct_index": 3,
+      "explanation": "Union = (40+28+41) − (10+10+13) + 4 = 80. None = 93 − 80 = 13.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_d178d968e8d5"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 80 people:\n• 35 like Coffee, 31 like Tea, 28 like Juice\n• 10 like Coffee & Tea, 10 like Tea & Juice, 14 like Coffee & Juice\n• 6 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "18",
+        "8",
+        "14",
+        "20"
+      ],
+      "correct_index": 2,
+      "explanation": "Union = (35+31+28) − (10+10+14) + 6 = 66. None = 80 − 66 = 14.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_71f887af6e32"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 7 desk lamps among 4 departments (Engineering, Quality Assurance, Logistics, Research), ensuring each department gets at least 1. In how many ways can this be done?",
+      "options": [
+        "120",
+        "21",
+        "35",
+        "20"
+      ],
+      "correct_index": 3,
+      "explanation": "Distribute 7 desk lamps among 4 departments (Engineering, Quality Assurance, Logistics, Research), at least 1 each.\nEach department's minimum: subtract 4 × 1 = 4 from total, so remaining = 7 - 4 = 3.\nNow, distribute remaining items freely among departments: stars & bars formula is C(6,3).\nHere, C(6,3) = 20.\nFor example, if n=7, k=4, min_each=1, remaining=3, then C(6,3) is used because we are placing 3 stars and 3 bars (to split among departments).",
+      "estimated_seconds": 90,
+      "source": "llm:2026-12-27",
+      "uid": "ex_11555b579525"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Clock Hand Angle",
+      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 11:35?",
+      "options": [
+        "152.5°",
+        "122.5°",
+        "137.5°",
+        "167.5°"
+      ],
+      "correct_index": 2,
+      "explanation": "Hour hand = 347.5°, minute hand = 210°. Smaller angle = min(|347.5−210|, 360−diff) = 137.5°.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_d4d16e13e046"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Same Dir)",
+      "question": "Dev (14 m/s) and Priya (12 m/s) start together on a 360 m circular track running in the SAME direction.\nAfter how many seconds does Dev first lap Priya?",
+      "options": [
+        "13 sec",
+        "180 sec",
+        "190 sec",
+        "170 sec"
+      ],
+      "correct_index": 1,
+      "explanation": "Relative speed = 14 − 12 = 2 m/s. First lap = 360/2 = 180 sec.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_322a5ee0faba"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Amara, Nikhil, Olivia, Yusuf) finished a race in distinct positions:\n• Yusuf finished ahead of Nikhil.\n• Nikhil finished ahead of Olivia.\n• Amara finished ahead of Yusuf.\n• Olivia did NOT finish in 1st or 2nd place.\n\nWho finished in 2nd place?",
+      "options": [
+        "Olivia",
+        "Nikhil",
+        "Amara",
+        "Yusuf"
+      ],
+      "correct_index": 3,
+      "explanation": "Combining all constraints yields the unique ranking: Amara > Yusuf > Nikhil > Olivia. So Yusuf is 2nd.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_f55cadaf93bb"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Arithmetic",
+      "question": "Beacon Energy computes the remainder when 5^21 is divided by 13. What is the remainder?",
+      "options": [
+        "5",
+        "12",
+        "1",
+        "10"
+      ],
+      "correct_index": 0,
+      "explanation": "Beacon Energy calculates the remainder when 5^21 is divided by 13.\nCompute pow(5, 21, 13).\nResidues repeat every 4 exponent(s). So, exponent 21 corresponds to exponent 1 in the cycle.\nFinal remainder: 5.",
+      "estimated_seconds": 71,
+      "source": "llm:2026-12-27",
+      "uid": "ex_99c8308d9177"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Start Point)",
+      "question": "Tessa (4 m/s) and Grace (6 m/s) start simultaneously from point S on a 240 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+      "options": [
+        "140 sec",
+        "105 sec",
+        "120 sec",
+        "60 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Lap times are 60 s and 40 s. LCM = 120 sec.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_c46bbd22ea67"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Tariq can finish a job in 8 days and Samuel in 12 days.\nThey work on alternating days, with Tariq starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "10.5 days",
+        "9.5 days",
+        "10 days",
+        "9 days"
+      ],
+      "correct_index": 1,
+      "explanation": "Each 2-day cycle completes 1/8 + 1/12 = 5/24. Simulating the final partial day yields 9.5 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_a6db987aec39"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 81 people:\n• 31 like Coffee, 46 like Tea, 36 like Juice\n• 18 like Coffee & Tea, 17 like Tea & Juice, 13 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "8",
+        "1",
+        "16",
+        "12"
+      ],
+      "correct_index": 0,
+      "explanation": "Union = (31+46+36) − (18+17+13) + 8 = 73. None = 81 − 73 = 8.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_c7574e505ffa"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Ananya, Lucas, Mateo, Nadia) finished a race in distinct positions:\n• Mateo finished ahead of Lucas.\n• Nadia did NOT finish in 1st or 2nd place.\n• Ananya finished ahead of Nadia.\n• Lucas finished ahead of Ananya.\n\nWho finished in 1st place?",
+      "options": [
+        "Lucas",
+        "Ananya",
+        "Mateo",
+        "Nadia"
+      ],
+      "correct_index": 2,
+      "explanation": "Combining all constraints yields the unique ranking: Mateo > Lucas > Ananya > Nadia. So Mateo is 1st.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_4b600532bd4e"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Bluepeak Analytics, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 20% while Division B changes by 20%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "40%",
+        "45%",
+        "20%",
+        "22%"
+      ],
+      "correct_index": 2,
+      "explanation": "Weighted % change = (20×20 + 80×(20)) / 100 = 20%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_76bd5ef847d2"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 3×3×3 cube is painted yellow on all outer faces and cut into 27 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 3 faces painted?",
+      "options": [
+        "8",
+        "6",
+        "12",
+        "4"
+      ],
+      "correct_index": 0,
+      "explanation": "Only the 8 corner cubes ever have 3 painted faces (regardless of N ≥ 2).",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_8301cdb1ef1b"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "In Melbourne, a sequence has constant second differences. First three terms are 8, 21, and 40. What is the 8th term of the sequence?",
+      "options": [
+        "219",
+        "231",
+        "225",
+        "133"
+      ],
+      "correct_index": 2,
+      "explanation": "In Melbourne, the sequence has constant second differences.\nFirst 3 terms: 8, 21, 40.\nSecond difference: 40 - 2×21 + 8 = 6 (constant).\nGeneral term: a×k² + b×k + c, with a=3, b=4, c=1.\nTo find the 8th term: plug k=8:\n3×8² + 4×8 + 1 = 192 + 32 + 1 = 225.\nThus, the 8th term is 225.",
+      "estimated_seconds": 71,
+      "source": "llm:2026-12-27",
+      "uid": "ex_c5dfaf07e3c4"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Horizon Freight, Division A generates 30% of total revenue and Division B generates 70%.\nNext year, Division A grows by 30% while Division B changes by 20%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "26%",
+        "25%",
+        "23%",
+        "50%"
+      ],
+      "correct_index": 2,
+      "explanation": "Weighted % change = (30×30 + 70×(20)) / 100 = 23%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_2dd91e67ceb5"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Benjamin, Daniel, Nandini, Vikram) finished a race in distinct positions:\n• Vikram did NOT finish in 1st or 2nd place.\n• Benjamin finished ahead of Nandini.\n• Nandini finished ahead of Vikram.\n• Daniel finished ahead of Benjamin.\n\nWho finished in 4th place?",
+      "options": [
+        "Benjamin",
+        "Nandini",
+        "Daniel",
+        "Vikram"
+      ],
+      "correct_index": 3,
+      "explanation": "Combining all constraints yields the unique ranking: Daniel > Benjamin > Nandini > Vikram. So Vikram is 4th.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_58342892d973"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Day of Week",
+      "question": "What day of the week falls on September 27, 2006?",
+      "options": [
+        "Tuesday",
+        "Saturday",
+        "Sunday",
+        "Wednesday"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting odd days using the Gregorian calendar (2006 is not a leap year) gives Wednesday.",
+      "estimated_seconds": 85,
+      "source": "evergreen",
+      "uid": "ex_eae9a20212bc"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Emma can finish a job in 10 days and Rishi in 20 days.\nThey work on alternating days, with Emma starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "13 days",
+        "12 days",
+        "15 days",
+        "14 days"
+      ],
+      "correct_index": 0,
+      "explanation": "Each 2-day cycle completes 1/10 + 1/20 = 3/20. Simulating the final partial day yields 13 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_35c956f6b82b"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n12, 20, 32, 48, 68,  ___",
+      "options": [
+        "92",
+        "96",
+        "88",
+        "95"
+      ],
+      "correct_index": 0,
+      "explanation": "First differences are [8, 12, 16, 20], increasing by a constant +4. Next difference = 24, giving 68 + 24 = 92.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_88ad60e8a02f"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Policy in Rome: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Corridor B will close next year",
+        "Corridor B has not been electrified",
+        "Only Corridor B uses electricity",
+        "All emissions rose across the city"
+      ],
+      "correct_index": 1,
+      "explanation": "The contrapositive holds strictly: without the ≥20% drop, electrification has not occurred.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_a7a0942399f2"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 10×10×10 cube is painted blue on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 3 faces painted?",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "12"
+      ],
+      "correct_index": 0,
+      "explanation": "Only the 8 corner cubes ever have 3 painted faces (regardless of N ≥ 2).",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_fc0a8313de7b"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 80 L of pure milk.\n16 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+      "options": [
+        "32 L",
+        "24.56 L",
+        "40.96 L",
+        "48.96 L"
+      ],
+      "correct_index": 2,
+      "explanation": "Remaining milk = 80 × (1 − 16/80)^3 = 40.96 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_5fdfb905d04b"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Aanya, Ananya, Olivia, Sneha) finished a race in distinct positions:\n• Sneha finished ahead of Olivia.\n• Ananya did NOT finish in 1st or 2nd place.\n• Aanya finished ahead of Sneha.\n• Olivia finished ahead of Ananya.\n\nWho finished in 1st place?",
+      "options": [
+        "Olivia",
+        "Sneha",
+        "Ananya",
+        "Aanya"
+      ],
+      "correct_index": 3,
+      "explanation": "Combining all constraints yields the unique ranking: Aanya > Sneha > Olivia > Ananya. So Aanya is 1st.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_e65d546d31fd"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 69 people:\n• 33 like Coffee, 23 like Tea, 34 like Juice\n• 10 like Coffee & Tea, 10 like Tea & Juice, 11 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "9",
+        "1",
+        "5",
+        "10"
+      ],
+      "correct_index": 2,
+      "explanation": "Union = (33+23+34) − (10+10+11) + 5 = 64. None = 69 − 64 = 5.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_f9a2e49140f9"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 4 red and 3 blue balls. Urn B has 2 red and 5 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "1",
+        "3/4",
+        "1/3",
+        "2/3"
+      ],
+      "correct_index": 3,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (4/7) / (4/7 + 2/7) = 2/3.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_c5bff9c265be"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Amelia can finish a job in 10 days and Riya in 20 days.\nThey work on alternating days, with Amelia starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "13 days",
+        "12 days",
+        "15 days",
+        "14 days"
+      ],
+      "correct_index": 0,
+      "explanation": "Each 2-day cycle completes 1/10 + 1/20 = 3/20. Simulating the final partial day yields 13 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_58bde9635e4d"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Rates",
+      "question": "Vikram and Omar are hired to assemble a sunglasses. Vikram alone can finish it in 11 days, Omar alone in 12 days. They work on alternate days starting with Vikram. In how many days will the assembly be completed?",
+      "options": [
+        "12",
+        "11",
+        "13",
+        "6"
+      ],
+      "correct_index": 0,
+      "explanation": "Vikram completes the sunglasses in 11 days (rate = 1/11), Omar in 12 days (rate = 1/12).\nThey work on alternate days, starting with Vikram.\nStep-by-step:\nDay 1: Vikram works, work done = 0.090909\nDay 2: Omar works, work done = 0.174242\nDay 3: Vikram works, work done = 0.265152\nDay 4: Omar works, work done = 0.348485\nDay 5: Vikram works, work done = 0.439394\nDay 6: Omar works, work done = 0.522727\nDay 7: Vikram works, work done = 0.613636\n... (continue until work done ≥ 1)\nOn day 12, total work reaches or exceeds 1.\nThus, the assembly is completed in 12 days.",
+      "estimated_seconds": 128,
+      "source": "llm:2026-12-27",
+      "uid": "ex_0daada009b83"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Same Dir)",
+      "question": "Aditya (12 m/s) and Pooja (8 m/s) start together on a 300 m circular track running in the SAME direction.\nAfter how many seconds does Aditya first lap Pooja?",
+      "options": [
+        "85 sec",
+        "75 sec",
+        "15 sec",
+        "65 sec"
+      ],
+      "correct_index": 1,
+      "explanation": "Relative speed = 12 − 8 = 4 m/s. First lap = 300/4 = 75 sec.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_dd1252204a44"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Trailing Zeros in N! (CSAT)",
+      "question": "How many trailing zeros appear at the end of 128! (factorial of 128)?",
+      "options": [
+        "33",
+        "31",
+        "29",
+        "25"
+      ],
+      "correct_index": 1,
+      "explanation": "Count factors of 5: ⌊128/5⌋ + ⌊128/25⌋ + ⌊128/125⌋ = 31 trailing zeros.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_b53fd9b4198c"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Summit Textiles, Division A generates 30% of total revenue and Division B generates 70%.\nNext year, Division A grows by 30% while Division B changes by 10%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "20%",
+        "18%",
+        "40%",
+        "16%"
+      ],
+      "correct_index": 3,
+      "explanation": "Weighted % change = (30×30 + 70×(10)) / 100 = 16%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_33e3e533f526"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n14, 22, 34, 50, 70,  ___",
+      "options": [
+        "90",
+        "94",
+        "109",
+        "98"
+      ],
+      "correct_index": 1,
+      "explanation": "First differences are [8, 12, 16, 20], increasing by a constant +4. Next difference = 24, giving 70 + 24 = 94.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_fa986e2476a7"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 4 red and 5 blue balls. Urn B has 4 red and 6 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "11/20",
+        "10/21",
+        "11/19",
+        "10/19"
+      ],
+      "correct_index": 3,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (4/9) / (4/9 + 2/5) = 10/19.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_733f527185a6"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 10^48 is divided by 13?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "correct_index": 2,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 13), 10^48 ≡ 1 (mod 13).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_3e7a57f81c6d"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "In Montreal, there are two urns: the Red urn contains 2 white and 2 black balls; the Blue urn contains 4 white and 3 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
+      "options": [
+        "7/16",
+        "7/17",
+        "1/2",
+        "7/15"
+      ],
+      "correct_index": 3,
+      "explanation": "Urns in Montreal: Red (2 white, 2 black), Blue (4 white, 3 black).\nAn urn is chosen at random, then a ball drawn is white.\nBayes' theorem:\nP(Red|white) = [P(Red) × P(white|Red)] / [P(Red) × P(white|Red) + P(Blue) × P(white|Blue)]\nNumerator: (1/2) × (2/4) = 1/4\nBlue term: (1/2) × (4/7) = 2/7\nDenominator: 1/4 + 2/7 = 15/28\nSimplifying: 1/4 / [1/4 + 2/7]\nFinal answer: 7/15.",
+      "estimated_seconds": 111,
+      "source": "llm:2026-12-27",
+      "uid": "ex_53bd8d64e8d4"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Beacon Energy, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 30% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "18%",
+        "20%",
+        "45%",
+        "22%"
+      ],
+      "correct_index": 0,
+      "explanation": "Weighted % change = (20×30 + 80×(15)) / 100 = 18%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_bd09139202a6"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "In Vienna, a sequence has constant second differences. First three terms are 13, 30, and 51. What is the 8th term of the sequence?",
+      "options": [
+        "138",
+        "216",
+        "212",
+        "175"
+      ],
+      "correct_index": 1,
+      "explanation": "In Vienna, the sequence has constant second differences.\nFirst 3 terms: 13, 30, 51.\nSecond difference: 51 - 2×30 + 13 = 4 (constant).\nGeneral term: a×k² + b×k + c, with a=2, b=11, c=0.\nTo find the 8th term: plug k=8:\n2×8² + 11×8 + 0 = 128 + 88 + 0 = 216.\nThus, the 8th term is 216.",
+      "estimated_seconds": 76,
+      "source": "llm:2026-12-27",
+      "uid": "ex_2572b8fc6146"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "In Chennai, a sequence has constant second differences. First three terms are 13, 33, and 61. What is the 7th term of the sequence?",
+      "options": [
+        "141",
+        "261",
+        "253",
+        "245"
+      ],
+      "correct_index": 2,
+      "explanation": "In Chennai, the sequence has constant second differences.\nFirst 3 terms: 13, 33, 61.\nSecond difference: 61 - 2×33 + 13 = 8 (constant).\nGeneral term: a×k² + b×k + c, with a=4, b=8, c=1.\nTo find the 7th term: plug k=7:\n4×7² + 8×7 + 1 = 196 + 56 + 1 = 253.\nThus, the 7th term is 253.",
+      "estimated_seconds": 92,
+      "source": "llm:2026-12-27",
+      "uid": "ex_5d097e856c23"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Start Point)",
+      "question": "Nadia (5 m/s) and Leo (6 m/s) start simultaneously from point S on a 480 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+      "options": [
+        "240 sec",
+        "480 sec",
+        "528 sec",
+        "500 sec"
+      ],
+      "correct_index": 1,
+      "explanation": "Lap times are 96 s and 80 s. LCM = 480 sec.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_1fda47378c32"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 2 red and 2 blue balls. Urn B has 5 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "5/9",
+        "1/3",
+        "2/5",
+        "4/9"
+      ],
+      "correct_index": 3,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (1/2) / (1/2 + 5/8) = 4/9.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_44420ee0b0bb"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Summit Textiles, Division A generates 30% of total revenue and Division B generates 70%.\nNext year, Division A grows by 15% while Division B changes by -5%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "5%",
+        "1%",
+        "10%",
+        "4%"
+      ],
+      "correct_index": 1,
+      "explanation": "Weighted % change = (30×15 + 70×(-5)) / 100 = 1%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_b703cb1a690d"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 50 L of pure milk.\n20 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+      "options": [
+        "10 L",
+        "18 L",
+        "23 L",
+        "28 L"
+      ],
+      "correct_index": 1,
+      "explanation": "Remaining milk = 50 × (1 − 20/50)^2 = 18 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_d599f5877971"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Report from Vienna: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Every applicant scoring above 75 was hired",
+        "That applicant scored above 75 in screening",
+        "No applicant scored below 75",
+        "The interview has no further criteria"
+      ],
+      "correct_index": 1,
+      "explanation": "'Only if P does Q' means Q ⇒ P. Advancing guarantees scoring above 75, nothing more.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_9aea350a470a"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 86 people:\n• 40 like Coffee, 39 like Tea, 34 like Juice\n• 15 like Coffee & Tea, 13 like Tea & Juice, 11 like Coffee & Juice\n• 7 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "5",
+        "1",
+        "9",
+        "12"
+      ],
+      "correct_index": 0,
+      "explanation": "Union = (40+39+34) − (15+13+11) + 7 = 81. None = 86 − 81 = 5.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_24b209652443"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Ji-Hoon, Kenji, Liam, Priya) finished a race in distinct positions:\n• Priya did NOT finish in 1st or 2nd place.\n• Liam finished ahead of Kenji.\n• Ji-Hoon finished ahead of Liam.\n• Kenji finished ahead of Priya.\n\nWho finished in 4th place?",
+      "options": [
+        "Ji-Hoon",
+        "Kenji",
+        "Liam",
+        "Priya"
+      ],
+      "correct_index": 3,
+      "explanation": "Combining all constraints yields the unique ranking: Ji-Hoon > Liam > Kenji > Priya. So Priya is 4th.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_6be3b6e06f68"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Evergreen Mills, Division A generates 60% of total revenue and Division B generates 40%.\nNext year, Division A grows by 25% while Division B changes by 20%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "23%",
+        "26%",
+        "45%",
+        "22%"
+      ],
+      "correct_index": 0,
+      "explanation": "Weighted % change = (60×25 + 40×(20)) / 100 = 23%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_bdc13cef1ead"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Same Dir)",
+      "question": "Jonas (9 m/s) and Zara (5 m/s) start together on a 360 m circular track running in the SAME direction.\nAfter how many seconds does Jonas first lap Zara?",
+      "options": [
+        "80 sec",
+        "100 sec",
+        "90 sec",
+        "25 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Relative speed = 9 − 5 = 4 m/s. First lap = 360/4 = 90 sec.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_a6dc1c8036ed"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 7^115 is divided by 11?",
+      "options": [
+        "9",
+        "7",
+        "10",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 11), 7^115 ≡ 10 (mod 11).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_a499b8141eb8"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 6×6×6 cube is painted yellow on all outer faces and cut into 216 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
+      "options": [
+        "208",
+        "125",
+        "96",
+        "64"
+      ],
+      "correct_index": 3,
+      "explanation": "Unpainted inner cubes form an (6 − 2)³ core = 4³ = 64.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_1c4c3b0153f1"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Finding in Chennai: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "No other factor affects satisfaction",
+        "Wait times must exceed 40 min",
+        "No certain conclusion about wait times follows",
+        "Wait times definitely dropped below 20 min"
+      ],
+      "correct_index": 2,
+      "explanation": "Concluding P from Q (affirming the consequent) is invalid—other factors could raise satisfaction.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_20d7b4742882"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 10 scarfs among 3 departments (Finance, Customer Support, Logistics), ensuring each department gets at least 1. In how many ways can this be done?",
+      "options": [
+        "66",
+        "36",
+        "120",
+        "45"
+      ],
+      "correct_index": 1,
+      "explanation": "Distribute 10 scarfs among 3 departments (Finance, Customer Support, Logistics), at least 1 each.\nEach department's minimum: subtract 3 × 1 = 3 from total, so remaining = 10 - 3 = 7.\nNow, distribute remaining items freely among departments: stars & bars formula is C(9,2).\nHere, C(9,2) = 36.\nFor example, if n=10, k=3, min_each=1, remaining=7, then C(9,2) is used because we are placing 7 stars and 2 bars (to split among departments).",
+      "estimated_seconds": 74,
+      "source": "llm:2026-12-27",
+      "uid": "ex_8f6c499f7c20"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "In Warsaw, there are two urns: the Red urn contains 1 white and 3 black balls; the Blue urn contains 2 white and 4 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
+      "options": [
+        "3/8",
+        "1/3",
+        "3/7",
+        "1/2"
+      ],
+      "correct_index": 2,
+      "explanation": "Urns in Warsaw: Red (1 white, 3 black), Blue (2 white, 4 black).\nAn urn is chosen at random, then a ball drawn is white.\nBayes' theorem:\nP(Red|white) = [P(Red) × P(white|Red)] / [P(Red) × P(white|Red) + P(Blue) × P(white|Blue)]\nNumerator: (1/2) × (1/4) = 1/8\nBlue term: (1/2) × (2/6) = 1/6\nDenominator: 1/8 + 1/6 = 7/24\nSimplifying: 1/8 / [1/8 + 1/6]\nFinal answer: 3/7.",
+      "estimated_seconds": 85,
+      "source": "llm:2026-12-27",
+      "uid": "ex_8a7abe83c90c"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Rule in Chennai: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "All water audits guarantee grant approval",
+        "Project Helios did not receive a green-belt grant",
+        "Project Helios received a partial grant",
+        "No project in the city received a grant"
+      ],
+      "correct_index": 1,
+      "explanation": "By modus tollens (if P then Q; not Q ⇒ not P), Project Helios could not have received the grant.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_618c2d88c320"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Opposite)",
+      "question": "Sneha (7 m/s) and Ishita (5 m/s) start together on a 600 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
+      "options": [
+        "300 sec",
+        "45 sec",
+        "50 sec",
+        "55 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Relative speed = 7 + 5 = 12 m/s. First meet = 600/12 = 50 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_c88f981e2f64"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Kofi, Min-Jun, Samuel, Tessa) finished a race in distinct positions:\n• Min-Jun finished ahead of Tessa.\n• Tessa finished ahead of Kofi.\n• Kofi did NOT finish in 1st or 2nd place.\n• Samuel finished ahead of Min-Jun.\n\nWho finished in 4th place?",
+      "options": [
+        "Tessa",
+        "Min-Jun",
+        "Kofi",
+        "Samuel"
+      ],
+      "correct_index": 2,
+      "explanation": "Combining all constraints yields the unique ranking: Samuel > Min-Jun > Tessa > Kofi. So Kofi is 4th.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_3da42d142ddb"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 10^53 is divided by 9?",
+      "options": [
+        "7",
+        "3",
+        "1",
+        "4"
+      ],
+      "correct_index": 2,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 9), 10^53 ≡ 1 (mod 9).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_924fc1d07786"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Layla can finish a job in 14 days and Simran in 21 days.\nThey work on alternating days, with Layla starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "16.17 days",
+        "17.17 days",
+        "17.67 days",
+        "16.67 days"
+      ],
+      "correct_index": 3,
+      "explanation": "Each 2-day cycle completes 1/14 + 1/21 = 5/42. Simulating the final partial day yields 16.67 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_9f40614894d6"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 11 wallets among 5 departments (Research, Marketing, Operations, Engineering, Customer Support), ensuring each department gets at least 2. In how many ways can this be done?",
+      "options": [
+        "15",
+        "1365",
+        "5",
+        "462"
+      ],
+      "correct_index": 2,
+      "explanation": "Distribute 11 wallets among 5 departments (Research, Marketing, Operations, Engineering, Customer Support), at least 2 each.\nEach department's minimum: subtract 5 × 2 = 10 from total, so remaining = 11 - 10 = 1.\nNow, distribute remaining items freely among departments: stars & bars formula is C(5,4).\nHere, C(5,4) = 5.\nFor example, if n=11, k=5, min_each=2, remaining=1, then C(5,4) is used because we are placing 1 stars and 4 bars (to split among departments).",
+      "estimated_seconds": 82,
+      "source": "llm:2026-12-27",
+      "uid": "ex_fb8affb40614"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Finding in Rome: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "No certain conclusion about wait times follows",
+        "Wait times must exceed 40 min",
+        "Wait times definitely dropped below 20 min",
+        "No other factor affects satisfaction"
+      ],
+      "correct_index": 0,
+      "explanation": "Concluding P from Q (affirming the consequent) is invalid—other factors could raise satisfaction.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_a963699f399b"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Same Dir)",
+      "question": "Elena (10 m/s) and Dev (5 m/s) start together on a 240 m circular track running in the SAME direction.\nAfter how many seconds does Elena first lap Dev?",
+      "options": [
+        "16 sec",
+        "38 sec",
+        "58 sec",
+        "48 sec"
+      ],
+      "correct_index": 3,
+      "explanation": "Relative speed = 10 − 5 = 5 m/s. First lap = 240/5 = 48 sec.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_9ae24dddfb13"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 5×5×5 cube is painted red on all outer faces and cut into 125 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 3 faces painted?",
+      "options": [
+        "4",
+        "6",
+        "12",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "Only the 8 corner cubes ever have 3 painted faces (regardless of N ≥ 2).",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_cebb061932cc"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Amara, Benjamin, Nandini, Varun) finished a race in distinct positions:\n• Benjamin did NOT finish in 1st or 2nd place.\n• Nandini finished ahead of Varun.\n• Varun finished ahead of Benjamin.\n• Amara finished ahead of Nandini.\n\nWho finished in 3rd place?",
+      "options": [
+        "Benjamin",
+        "Amara",
+        "Nandini",
+        "Varun"
+      ],
+      "correct_index": 3,
+      "explanation": "Combining all constraints yields the unique ranking: Amara > Nandini > Varun > Benjamin. So Varun is 3rd.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_6fa20e87eee9"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Varun can finish a job in 10 days and Shreya in 20 days.\nThey work on alternating days, with Varun starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "15 days",
+        "12 days",
+        "13 days",
+        "14 days"
+      ],
+      "correct_index": 2,
+      "explanation": "Each 2-day cycle completes 1/10 + 1/20 = 3/20. Simulating the final partial day yields 13 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_810260c360e0"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Rule in Delhi: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Project Helios received a partial grant",
+        "No project in the city received a grant",
+        "All water audits guarantee grant approval",
+        "Project Helios did not receive a green-belt grant"
+      ],
+      "correct_index": 3,
+      "explanation": "By modus tollens (if P then Q; not Q ⇒ not P), Project Helios could not have received the grant.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_7f144914ffe7"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars",
+      "question": "How many integer solutions exist for\nx₁ + ... + x_4 = 12 where each variable is ≥ 2?",
+      "options": [
+        "39",
+        "4",
+        "35",
+        "455"
+      ],
+      "correct_index": 2,
+      "explanation": "After assigning 2 to each of the 4 variables, distribute 4 units: C(4+4−1, 4−1) = 35.",
+      "estimated_seconds": 80,
+      "source": "evergreen",
+      "uid": "ex_5d9401bd4691"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 3^58 is divided by 11?",
+      "options": [
+        "6",
+        "5",
+        "9",
+        "8"
+      ],
+      "correct_index": 1,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 11), 3^58 ≡ 5 (mod 11).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_eccdc35e140e"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Remainder (CSAT)",
+      "question": "Find the smallest positive integer greater than 20 that leaves a remainder of 8 when divided by 10, 15, and 20.",
+      "options": [
+        "60",
+        "68",
+        "78",
+        "52"
+      ],
+      "correct_index": 1,
+      "explanation": "LCM(10, 15, 20) = 60. Adding common remainder 8 gives 68.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_9f332e7b7b8a"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 83 people:\n• 35 like Coffee, 36 like Tea, 32 like Juice\n• 11 like Coffee & Tea, 11 like Tea & Juice, 14 like Coffee & Juice\n• 6 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "16",
+        "4",
+        "14",
+        "10"
+      ],
+      "correct_index": 3,
+      "explanation": "Union = (35+36+32) − (11+11+14) + 6 = 73. None = 83 − 73 = 10.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_1edc9b0b34e1"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Policy in Denver: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Corridor B has not been electrified",
+        "All emissions rose across the city",
+        "Corridor B will close next year",
+        "Only Corridor B uses electricity"
+      ],
+      "correct_index": 0,
+      "explanation": "The contrapositive holds strictly: without the ≥20% drop, electrification has not occurred.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_2584322cf102"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Liam can finish a job in 15 days and Simran in 20 days.\nThey work on alternating days, with Liam starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "21 days",
+        "16 days",
+        "17 days",
+        "18 days"
+      ],
+      "correct_index": 2,
+      "explanation": "Each 2-day cycle completes 1/15 + 1/20 = 7/60. Simulating the final partial day yields 17 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_5a8c4b22e649"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: 3x = 12\nStatement II: x > 1",
+      "options": [
+        "Statement II alone is sufficient",
+        "Even together, they are insufficient",
+        "Both I and II together are required",
+        "Statement I alone is sufficient"
+      ],
+      "correct_index": 3,
+      "explanation": "Statement I uniquely solves to x = 4. Statement II only gives a lower bound.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_728c15aa7395"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Start Point)",
+      "question": "Aarav (5 m/s) and Mei (6 m/s) start simultaneously from point S on a 300 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+      "options": [
+        "312 sec",
+        "150 sec",
+        "320 sec",
+        "300 sec"
+      ],
+      "correct_index": 3,
+      "explanation": "Lap times are 60 s and 50 s. LCM = 300 sec.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_cb36ce63e63c"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 4 red and 4 blue balls. Urn B has 2 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "5/11",
+        "4/9",
+        "3/5",
+        "5/9"
+      ],
+      "correct_index": 3,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (1/2) / (1/2 + 2/5) = 5/9.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_de9df494c45e"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: 4x = 28\nStatement II: x > 4",
+      "options": [
+        "Both I and II together are required",
+        "Even together, they are insufficient",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient"
+      ],
+      "correct_index": 3,
+      "explanation": "Statement I uniquely solves to x = 7. Statement II only gives a lower bound.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_a5c2ef7c6092"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Rates",
+      "question": "Zara and Rahul are hired to assemble a sketchbook. Zara alone can finish it in 6 days, Rahul alone in 15 days. They work on alternate days starting with Zara. In how many days will the assembly be completed?",
+      "options": [
+        "10",
+        "6",
+        "9",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "Zara completes the sketchbook in 6 days (rate = 1/6), Rahul in 15 days (rate = 1/15).\nThey work on alternate days, starting with Zara.\nStep-by-step:\nDay 1: Zara works, work done = 0.166667\nDay 2: Rahul works, work done = 0.233333\nDay 3: Zara works, work done = 0.400000\nDay 4: Rahul works, work done = 0.466667\nDay 5: Zara works, work done = 0.633333\nDay 6: Rahul works, work done = 0.700000\nDay 7: Zara works, work done = 0.866667\n... (continue until work done ≥ 1)\nOn day 9, total work reaches or exceeds 1.\nThus, the assembly is completed in 9 days.",
+      "estimated_seconds": 106,
+      "source": "llm:2026-12-27",
+      "uid": "ex_7207cadba36d"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Siddharth can finish a job in 15 days and Aditya in 20 days.\nThey work on alternating days, with Siddharth starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "21 days",
+        "16 days",
+        "17 days",
+        "18 days"
+      ],
+      "correct_index": 2,
+      "explanation": "Each 2-day cycle completes 1/15 + 1/20 = 7/60. Simulating the final partial day yields 17 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_7bb056579006"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Pinnacle Instruments, Division A generates 60% of total revenue and Division B generates 40%.\nNext year, Division A grows by 20% while Division B changes by 5%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "12%",
+        "14%",
+        "16%",
+        "25%"
+      ],
+      "correct_index": 1,
+      "explanation": "Weighted % change = (60×20 + 40×(5)) / 100 = 14%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_7689ac24e0d1"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Policy in Boston: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Only Corridor B uses electricity",
+        "Corridor B will close next year",
+        "Corridor B has not been electrified",
+        "All emissions rose across the city"
+      ],
+      "correct_index": 2,
+      "explanation": "The contrapositive holds strictly: without the ≥20% drop, electrification has not occurred.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_cc971c7c98ec"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Days",
+      "question": "Tariq can finish a job in 9 days and Dev in 18 days.\nThey work on alternating days, with Tariq starting on Day 1.\nIn how many days is the job completed?",
+      "options": [
+        "13 days",
+        "12 days",
+        "17 days",
+        "11 days"
+      ],
+      "correct_index": 1,
+      "explanation": "Each 2-day cycle completes 1/9 + 1/18 = 1/6. Simulating the final partial day yields 12 days.",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_8e2c95928947"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 80 L of pure milk.\n25 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+      "options": [
+        "19.76 L",
+        "5 L",
+        "26 L",
+        "38.5 L"
+      ],
+      "correct_index": 2,
+      "explanation": "Remaining milk = 80 × (1 − 25/80)^3 = 26 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_6b4842d6ae38"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "In San Diego, there are two urns: the Red urn contains 1 white and 3 black balls; the Blue urn contains 3 white and 2 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
+      "options": [
+        "5/17",
+        "5/16",
+        "12/17",
+        "5/19"
+      ],
+      "correct_index": 0,
+      "explanation": "Urns in San Diego: Red (1 white, 3 black), Blue (3 white, 2 black).\nAn urn is chosen at random, then a ball drawn is white.\nBayes' theorem:\nP(Red|white) = [P(Red) × P(white|Red)] / [P(Red) × P(white|Red) + P(Blue) × P(white|Blue)]\nNumerator: (1/2) × (1/4) = 1/8\nBlue term: (1/2) × (3/5) = 3/10\nDenominator: 1/8 + 3/10 = 17/40\nSimplifying: 1/8 / [1/8 + 3/10]\nFinal answer: 5/17.",
+      "estimated_seconds": 97,
+      "source": "llm:2026-12-27",
+      "uid": "ex_fc020677dd0b"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Freya, Jonas, Simran, Wei) finished a race in distinct positions:\n• Freya finished ahead of Jonas.\n• Wei did NOT finish in 1st or 2nd place.\n• Simran finished ahead of Wei.\n• Jonas finished ahead of Simran.\n\nWho finished in 4th place?",
+      "options": [
+        "Simran",
+        "Wei",
+        "Freya",
+        "Jonas"
+      ],
+      "correct_index": 1,
+      "explanation": "Combining all constraints yields the unique ranking: Freya > Jonas > Simran > Wei. So Wei is 4th.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_314ae987fef4"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Clock Hand Angle",
+      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 11:50?",
+      "options": [
+        "70°",
+        "40°",
+        "85°",
+        "55°"
+      ],
+      "correct_index": 3,
+      "explanation": "Hour hand = 355°, minute hand = 300°. Smaller angle = min(|355−300|, 360−diff) = 55°.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_d78323cd4d98"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 3×3×3 cube is painted yellow on all outer faces and cut into 27 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
+      "options": [
+        "8",
+        "36",
+        "12",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "2-face painted cubes lie along the 12 edges excluding corners: 12 × (3 − 2) = 12.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_aa723548c89c"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: 4x = 20\nStatement II: x > 2",
       "options": [
         "Both I and II together are required",
         "Even together, they are insufficient",
@@ -129,15 +2513,399 @@
         "Statement II alone is sufficient"
       ],
       "correct_index": 2,
-      "explanation": "Statement I uniquely solves to x = 12. Statement II only gives a lower bound.",
+      "explanation": "Statement I uniquely solves to x = 5. Statement II only gives a lower bound.",
       "estimated_seconds": 70,
       "source": "evergreen",
-      "uid": "ex_a1995ac95e9f"
+      "uid": "ex_b6281dc1f7b9"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: x + y = 11\nStatement II: x − y = 5",
+      "options": [
+        "Both I and II together are required",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even together, they are insufficient"
+      ],
+      "correct_index": 0,
+      "explanation": "Either equation alone leaves infinitely many pairs, but solving together uniquely gives x = 8, y = 3.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_be4d61c1b62f"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 85 people:\n• 33 like Coffee, 35 like Tea, 45 like Juice\n• 15 like Coffee & Tea, 15 like Tea & Juice, 16 like Coffee & Juice\n• 6 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "18",
+        "12",
+        "6",
+        "16"
+      ],
+      "correct_index": 1,
+      "explanation": "Union = (33+35+45) − (15+15+16) + 6 = 73. None = 85 − 73 = 12.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_799cffc4df55"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n9, 24, 47, 78, 117,  ___",
+      "options": [
+        "156",
+        "151",
+        "172",
+        "164"
+      ],
+      "correct_index": 3,
+      "explanation": "First differences are [15, 23, 31, 39], increasing by a constant +8. Next difference = 47, giving 117 + 47 = 164.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_bd472e0d894d"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Clock Hand Angle",
+      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 4:35?",
+      "options": [
+        "72.5°",
+        "57.5°",
+        "87.5°",
+        "102.5°"
+      ],
+      "correct_index": 0,
+      "explanation": "Hour hand = 137.5°, minute hand = 210°. Smaller angle = min(|137.5−210|, 360−diff) = 72.5°.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_afb9e2e64431"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "In Auckland, a sequence has constant second differences. First three terms are 19, 43, and 79. What is the 6th term of the sequence?",
+      "options": [
+        "127",
+        "247",
+        "259",
+        "187"
+      ],
+      "correct_index": 2,
+      "explanation": "In Auckland, the sequence has constant second differences.\nFirst 3 terms: 19, 43, 79.\nSecond difference: 79 - 2×43 + 19 = 12 (constant).\nGeneral term: a×k² + b×k + c, with a=6, b=6, c=7.\nTo find the 6th term: plug k=6:\n6×6² + 6×6 + 7 = 216 + 36 + 7 = 259.\nThus, the 6th term is 259.",
+      "estimated_seconds": 75,
+      "source": "llm:2026-12-27",
+      "uid": "ex_7bbfa4bec7f1"
     },
     {
       "topic": "Critical Reasoning",
       "subtopic": "CSAT / UCAT Deduction",
-      "question": "Rule in Hyderabad: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+      "question": "Policy in Toronto: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Corridor B will close next year",
+        "Corridor B has not been electrified",
+        "All emissions rose across the city",
+        "Only Corridor B uses electricity"
+      ],
+      "correct_index": 1,
+      "explanation": "The contrapositive holds strictly: without the ≥20% drop, electrification has not occurred.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_2c7461ca82f8"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 7^106 is divided by 9?",
+      "options": [
+        "8",
+        "3",
+        "7",
+        "5"
+      ],
+      "correct_index": 2,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 9), 7^106 ≡ 7 (mod 9).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_726091411e20"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Remainder (CSAT)",
+      "question": "Find the smallest positive integer greater than 20 that leaves a remainder of 3 when divided by 10, 15, and 20.",
+      "options": [
+        "57",
+        "60",
+        "63",
+        "73"
+      ],
+      "correct_index": 2,
+      "explanation": "LCM(10, 15, 20) = 60. Adding common remainder 3 gives 63.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_a3a7efde9d63"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars",
+      "question": "How many integer solutions exist for\nx₁ + ... + x_3 = 3 where each variable is non-negative?",
+      "options": [
+        "10",
+        "13",
+        "3",
+        "15"
+      ],
+      "correct_index": 0,
+      "explanation": "After assigning 0 to each of the 3 variables, distribute 3 units: C(3+3−1, 3−1) = 10.",
+      "estimated_seconds": 80,
+      "source": "evergreen",
+      "uid": "ex_d8f627134f6e"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n10, 26, 50, 82, 122,  ___",
+      "options": [
+        "170",
+        "177",
+        "162",
+        "178"
+      ],
+      "correct_index": 0,
+      "explanation": "First differences are [16, 24, 32, 40], increasing by a constant +8. Next difference = 48, giving 122 + 48 = 170.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_d62e7911e023"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: x + y = 9\nStatement II: x − y = -1",
+      "options": [
+        "Statement I alone is sufficient",
+        "Even together, they are insufficient",
+        "Both I and II together are required",
+        "Statement II alone is sufficient"
+      ],
+      "correct_index": 2,
+      "explanation": "Either equation alone leaves infinitely many pairs, but solving together uniquely gives x = 4, y = 5.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_d150135e98e5"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 62 people:\n• 27 like Coffee, 31 like Tea, 32 like Juice\n• 13 like Coffee & Tea, 15 like Tea & Juice, 13 like Coffee & Juice\n• 7 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "6",
+        "1",
+        "10",
+        "13"
+      ],
+      "correct_index": 0,
+      "explanation": "Union = (27+31+32) − (13+15+13) + 7 = 56. None = 62 − 56 = 6.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_48bb7d878fe3"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars",
+      "question": "How many integer solutions exist for\nx₁ + ... + x_4 = 12 where each variable is ≥ 1?",
+      "options": [
+        "169",
+        "455",
+        "56",
+        "165"
+      ],
+      "correct_index": 3,
+      "explanation": "After assigning 1 to each of the 4 variables, distribute 8 units: C(8+4−1, 4−1) = 165.",
+      "estimated_seconds": 80,
+      "source": "evergreen",
+      "uid": "ex_243b98d11253"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Rule in Kochi: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Project Helios received a partial grant",
+        "No project in the city received a grant",
+        "Project Helios did not receive a green-belt grant",
+        "All water audits guarantee grant approval"
+      ],
+      "correct_index": 2,
+      "explanation": "By modus tollens (if P then Q; not Q ⇒ not P), Project Helios could not have received the grant.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_be32fec78e19"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 10 umbrellas among 5 departments (Logistics, Customer Support, Quality Assurance, Research, Finance), ensuring each department gets at least 1. In how many ways can this be done?",
+      "options": [
+        "127",
+        "126",
+        "252",
+        "1001"
+      ],
+      "correct_index": 1,
+      "explanation": "Distribute 10 umbrellas among 5 departments (Logistics, Customer Support, Quality Assurance, Research, Finance), at least 1 each.\nEach department's minimum: subtract 5 × 1 = 5 from total, so remaining = 10 - 5 = 5.\nNow, distribute remaining items freely among departments: stars & bars formula is C(9,4).\nHere, C(9,4) = 126.\nFor example, if n=10, k=5, min_each=1, remaining=5, then C(9,4) is used because we are placing 5 stars and 4 bars (to split among departments).",
+      "estimated_seconds": 82,
+      "source": "llm:2026-12-27",
+      "uid": "ex_be7b6be9b1eb"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars",
+      "question": "How many integer solutions exist for\nx₁ + ... + x_3 = 9 where each variable is ≥ 2?",
+      "options": [
+        "13",
+        "10",
+        "3",
+        "55"
+      ],
+      "correct_index": 1,
+      "explanation": "After assigning 2 to each of the 3 variables, distribute 3 units: C(3+3−1, 3−1) = 10.",
+      "estimated_seconds": 80,
+      "source": "evergreen",
+      "uid": "ex_f12d5b768726"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n14, 25, 40, 59, 82,  ___",
+      "options": [
+        "109",
+        "100",
+        "105",
+        "113"
+      ],
+      "correct_index": 0,
+      "explanation": "First differences are [11, 15, 19, 23], increasing by a constant +4. Next difference = 27, giving 82 + 27 = 109.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_4a0472fc3b4b"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: x + y = 11\nStatement II: x − y = 1",
+      "options": [
+        "Statement I alone is sufficient",
+        "Even together, they are insufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are required"
+      ],
+      "correct_index": 3,
+      "explanation": "Either equation alone leaves infinitely many pairs, but solving together uniquely gives x = 6, y = 5.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_38f5de0e577d"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Vanguard Pharma, Division A generates 25% of total revenue and Division B generates 75%.\nNext year, Division A grows by 15% while Division B changes by 10%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "12.5%",
+        "11.2%",
+        "25%",
+        "13.8%"
+      ],
+      "correct_index": 1,
+      "explanation": "Weighted % change = (25×15 + 75×(10)) / 100 = 11.25%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_040fb56b0c69"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Clock Hand Angle",
+      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 12:12?",
+      "options": [
+        "66°",
+        "51°",
+        "96°",
+        "81°"
+      ],
+      "correct_index": 0,
+      "explanation": "Hour hand = 6°, minute hand = 72°. Smaller angle = min(|6−72|, 360−diff) = 66°.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_62d4d9879b05"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Diego, Diya, Mateo, Maya) finished a race in distinct positions:\n• Diego finished ahead of Maya.\n• Mateo finished ahead of Diya.\n• Diya finished ahead of Diego.\n• Maya did NOT finish in 1st or 2nd place.\n\nWho finished in 3rd place?",
+      "options": [
+        "Diego",
+        "Mateo",
+        "Diya",
+        "Maya"
+      ],
+      "correct_index": 0,
+      "explanation": "Combining all constraints yields the unique ranking: Mateo > Diya > Diego > Maya. So Diego is 3rd.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_8c878193c6d0"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Kofi, Nandini, Sneha, Sofia) finished a race in distinct positions:\n• Nandini did NOT finish in 1st or 2nd place.\n• Sneha finished ahead of Kofi.\n• Kofi finished ahead of Sofia.\n• Sofia finished ahead of Nandini.\n\nWho finished in 3rd place?",
+      "options": [
+        "Kofi",
+        "Nandini",
+        "Sneha",
+        "Sofia"
+      ],
+      "correct_index": 3,
+      "explanation": "Combining all constraints yields the unique ranking: Sneha > Kofi > Sofia > Nandini. So Sofia is 3rd.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_2f0642933f93"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Policy in Pune: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "All emissions rose across the city",
+        "Corridor B will close next year",
+        "Corridor B has not been electrified",
+        "Only Corridor B uses electricity"
+      ],
+      "correct_index": 2,
+      "explanation": "The contrapositive holds strictly: without the ≥20% drop, electrification has not occurred.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_7f8ec907a962"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Remainder (CSAT)",
+      "question": "Find the smallest positive integer greater than 12 that leaves a remainder of 4 when divided by 6, 8, and 12.",
+      "options": [
+        "28",
+        "34",
+        "24",
+        "20"
+      ],
+      "correct_index": 0,
+      "explanation": "LCM(6, 8, 12) = 24. Adding common remainder 4 gives 28.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_a885a17dd3de"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Rule in Paris: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
       "options": [
         "No project in the city received a grant",
         "Project Helios did not receive a green-belt grant",
@@ -148,663 +2916,1095 @@
       "explanation": "By modus tollens (if P then Q; not Q ⇒ not P), Project Helios could not have received the grant.",
       "estimated_seconds": 70,
       "source": "evergreen",
-      "uid": "ex_6fcb7af1c495"
-    },
-    {
-      "topic": "Combinatorics",
-      "subtopic": "Stars & Bars",
-      "question": "How many integer solutions exist for\nx₁ + ... + x_4 = 15 where each variable is ≥ 2?",
-      "options": [
-        "816",
-        "120",
-        "35",
-        "124"
-      ],
-      "correct_index": 1,
-      "explanation": "After assigning 2 to each of the 4 variables, distribute 7 units: C(7+4−1, 4−1) = 120.",
-      "estimated_seconds": 80,
-      "source": "evergreen",
-      "uid": "ex_bd9bee27ce54"
-    },
-    {
-      "topic": "Number System",
-      "subtopic": "Trailing Zeros in N! (CSAT)",
-      "question": "How many trailing zeros appear at the end of 146! (factorial of 146)?",
-      "options": [
-        "29",
-        "37",
-        "35",
-        "33"
-      ],
-      "correct_index": 2,
-      "explanation": "Count factors of 5: ⌊146/5⌋ + ⌊146/25⌋ + ⌊146/125⌋ = 35 trailing zeros.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ex_d65870322fb6"
+      "uid": "ex_8303a19ab3d2"
     },
     {
       "topic": "Set Theory",
       "subtopic": "3-Set Venn Diagram",
-      "question": "In a survey of 67 people:\n• 25 like Coffee, 23 like Tea, 28 like Juice\n• 10 like Coffee & Tea, 10 like Tea & Juice, 9 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
+      "question": "In a survey of 68 people:\n• 22 like Coffee, 25 like Tea, 34 like Juice\n• 10 like Coffee & Tea, 8 like Tea & Juice, 8 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
       "options": [
-        "19",
-        "15",
-        "20",
-        "10"
-      ],
-      "correct_index": 1,
-      "explanation": "Union = (25+23+28) − (10+10+9) + 5 = 52. None = 67 − 52 = 15.",
-      "estimated_seconds": 95,
-      "source": "evergreen",
-      "uid": "ex_70f0d7440943"
-    },
-    {
-      "topic": "Number System",
-      "subtopic": "Unit Digit (CSAT)",
-      "question": "What is the units digit of 29^101?",
-      "options": [
-        "6",
-        "9",
-        "7",
-        "8"
-      ],
-      "correct_index": 1,
-      "explanation": "Using cyclicity of 9 modulo 10 with exponent 101 gives units digit 9.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ex_9db0b79fa073"
-    },
-    {
-      "topic": "Data Interpretation",
-      "subtopic": "CSAT Weighted Growth Caselet",
-      "question": "At Bluepeak Analytics, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 30% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
-      "options": [
-        "45%",
-        "22%",
-        "24%",
-        "21%"
-      ],
-      "correct_index": 3,
-      "explanation": "Weighted % change = (40×30 + 60×(15)) / 100 = 21%.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_8943196a2656"
-    },
-    {
-      "topic": "Critical Reasoning",
-      "subtopic": "CSAT / UCAT Deduction",
-      "question": "Finding in Ahmedabad: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
-      "options": [
-        "Wait times definitely dropped below 20 min",
-        "No certain conclusion about wait times follows",
-        "No other factor affects satisfaction",
-        "Wait times must exceed 40 min"
-      ],
-      "correct_index": 1,
-      "explanation": "Concluding P from Q (affirming the consequent) is invalid—other factors could raise satisfaction.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_9aeed116558e"
-    },
-    {
-      "topic": "Number System",
-      "subtopic": "Unit Digit (CSAT)",
-      "question": "What is the units digit of 19^118?",
-      "options": [
-        "3",
         "5",
-        "0",
-        "1"
-      ],
-      "correct_index": 3,
-      "explanation": "Using cyclicity of 9 modulo 10 with exponent 118 gives units digit 1.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ex_8e568dccc915"
-    },
-    {
-      "topic": "Combinatorics",
-      "subtopic": "Stars & Bars",
-      "question": "How many integer solutions exist for\nx₁ + ... + x_3 = 3 where each variable is non-negative?",
-      "options": [
         "13",
-        "10",
         "9",
-        "3"
-      ],
-      "correct_index": 1,
-      "explanation": "After assigning 0 to each of the 3 variables, distribute 3 units: C(3+3−1, 3−1) = 10.",
-      "estimated_seconds": 80,
-      "source": "evergreen",
-      "uid": "ex_d8f627134f6e"
-    },
-    {
-      "topic": "Probability",
-      "subtopic": "Bayes Theorem",
-      "question": "Urn A has 3 red and 5 blue balls. Urn B has 3 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-      "options": [
-        "3/8",
-        "2/7",
-        "3/7",
-        "1/2"
-      ],
-      "correct_index": 2,
-      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (3/8) / (3/8 + 1/2) = 3/7.",
-      "estimated_seconds": 90,
-      "source": "evergreen",
-      "uid": "ex_95d139b67979"
-    },
-    {
-      "topic": "Motion",
-      "subtopic": "Circular Track (Start Point)",
-      "question": "Sofia (6 m/s) and Olivia (8 m/s) start simultaneously from point S on a 480 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
-      "options": [
-        "335 sec",
-        "240 sec",
-        "260 sec",
-        "120 sec"
-      ],
-      "correct_index": 1,
-      "explanation": "Lap times are 80 s and 60 s. LCM = 240 sec.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_bc6e24031521"
-    },
-    {
-      "topic": "Number Series",
-      "subtopic": "Second-Order Differences",
-      "question": "Identify the next term:\n\n16, 31, 54, 85, 124,  ___",
-      "options": [
-        "163",
-        "171",
-        "179",
-        "153"
-      ],
-      "correct_index": 1,
-      "explanation": "First differences are [15, 23, 31, 39], increasing by a constant +8. Next difference = 47, giving 124 + 47 = 171.",
-      "estimated_seconds": 65,
-      "source": "evergreen",
-      "uid": "ex_b9838bc146ed"
-    },
-    {
-      "topic": "Number Theory",
-      "subtopic": "Modular Exponentiation",
-      "question": "What is the remainder when 8^131 is divided by 7?",
-      "options": [
-        "0",
-        "1",
-        "6",
-        "4"
-      ],
-      "correct_index": 1,
-      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 7), 8^131 ≡ 1 (mod 7).",
-      "estimated_seconds": 75,
-      "source": "evergreen",
-      "uid": "ex_25eee2106aaa"
-    },
-    {
-      "topic": "Data Sufficiency",
-      "subtopic": "Statement Logic",
-      "question": "What is the exact value of x?\n\nStatement I: 3x = 39\nStatement II: x > 10",
-      "options": [
-        "Even together, they are insufficient",
-        "Statement II alone is sufficient",
-        "Both I and II together are required",
-        "Statement I alone is sufficient"
-      ],
-      "correct_index": 3,
-      "explanation": "Statement I uniquely solves to x = 13. Statement II only gives a lower bound.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_ee2653ae0ac3"
-    },
-    {
-      "topic": "Data Interpretation",
-      "subtopic": "CSAT Weighted Growth Caselet",
-      "question": "At Redwood Publishing, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 25% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
-      "options": [
-        "17%",
-        "40%",
-        "20%",
-        "42%"
-      ],
-      "correct_index": 0,
-      "explanation": "Weighted % change = (20×25 + 80×(15)) / 100 = 17%.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_61d1b452beeb"
-    },
-    {
-      "topic": "Data Interpretation",
-      "subtopic": "CSAT Weighted Growth Caselet",
-      "question": "At Bluepeak Analytics, Division A generates 30% of total revenue and Division B generates 70%.\nNext year, Division A grows by 10% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
-      "options": [
-        "12.5%",
-        "25%",
-        "13.5%",
-        "16%"
-      ],
-      "correct_index": 2,
-      "explanation": "Weighted % change = (30×10 + 70×(15)) / 100 = 13.5%.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_c7ca22e75bdd"
-    },
-    {
-      "topic": "Data Interpretation",
-      "subtopic": "CSAT Weighted Growth Caselet",
-      "question": "At Evergreen Mills, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 15% while Division B changes by 10%.\nWhat is the net percentage change in total company revenue?",
-      "options": [
-        "25%",
-        "14%",
-        "16%",
-        "12%"
-      ],
-      "correct_index": 3,
-      "explanation": "Weighted % change = (40×15 + 60×(10)) / 100 = 12%.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_213a4ef0a5e5"
-    },
-    {
-      "topic": "Set Theory",
-      "subtopic": "3-Set Venn Diagram",
-      "question": "In a survey of 77 people:\n• 35 like Coffee, 28 like Tea, 34 like Juice\n• 13 like Coffee & Tea, 9 like Tea & Juice, 9 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
-      "options": [
-        "3",
-        "7",
-        "11",
-        "12"
-      ],
-      "correct_index": 1,
-      "explanation": "Union = (35+28+34) − (13+9+9) + 4 = 70. None = 77 − 70 = 7.",
-      "estimated_seconds": 95,
-      "source": "evergreen",
-      "uid": "ex_961f43946bba"
-    },
-    {
-      "topic": "Time & Work",
-      "subtopic": "Alternating Days",
-      "question": "Suresh can finish a job in 10 days and Layla in 15 days.\nThey work on alternating days, with Suresh starting on Day 1.\nIn how many days is the job completed?",
-      "options": [
-        "13 days",
-        "8 days",
-        "12 days",
-        "11 days"
-      ],
-      "correct_index": 2,
-      "explanation": "Each 2-day cycle completes 1/10 + 1/15 = 1/6. Simulating the final partial day yields 12 days.",
-      "estimated_seconds": 75,
-      "source": "evergreen",
-      "uid": "ex_205ecbdb912a"
-    },
-    {
-      "topic": "Set Theory",
-      "subtopic": "3-Set Venn Diagram",
-      "question": "In a survey of 74 people:\n• 39 like Coffee, 30 like Tea, 30 like Juice\n• 16 like Coffee & Tea, 13 like Tea & Juice, 12 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
-      "options": [
-        "8",
-        "1",
-        "12",
-        "16"
-      ],
-      "correct_index": 0,
-      "explanation": "Union = (39+30+30) − (16+13+12) + 8 = 66. None = 74 − 66 = 8.",
-      "estimated_seconds": 95,
-      "source": "evergreen",
-      "uid": "ex_a0e6a7ea521f"
-    },
-    {
-      "topic": "Logic Puzzles",
-      "subtopic": "Constraint Ranking",
-      "question": "Four competitors (Manish, Marco, Simran, Tariq) finished a race in distinct positions:\n• Manish finished ahead of Simran.\n• Marco finished ahead of Tariq.\n• Tariq finished ahead of Manish.\n• Simran did NOT finish in 1st or 2nd place.\n\nWho finished in 2nd place?",
-      "options": [
-        "Simran",
-        "Manish",
-        "Marco",
-        "Tariq"
-      ],
-      "correct_index": 3,
-      "explanation": "Combining all constraints yields the unique ranking: Marco > Tariq > Manish > Simran. So Tariq is 2nd.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ex_39eeb1104f87"
-    },
-    {
-      "topic": "Logic Puzzles",
-      "subtopic": "Constraint Ranking",
-      "question": "Four competitors (Daniel, Hana, Siddharth, Vikram) finished a race in distinct positions:\n• Vikram did NOT finish in 1st or 2nd place.\n• Siddharth finished ahead of Vikram.\n• Hana finished ahead of Siddharth.\n• Daniel finished ahead of Hana.\n\nWho finished in 2nd place?",
-      "options": [
-        "Siddharth",
-        "Hana",
-        "Daniel",
-        "Vikram"
-      ],
-      "correct_index": 1,
-      "explanation": "Combining all constraints yields the unique ranking: Daniel > Hana > Siddharth > Vikram. So Hana is 2nd.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ex_e1ffe95c1aad"
-    },
-    {
-      "topic": "Spatial Reasoning",
-      "subtopic": "Painted Cube Cuts (CSAT)",
-      "question": "A solid 10×10×10 cube is painted yellow on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
-      "options": [
-        "512",
-        "600",
-        "96",
-        "384"
-      ],
-      "correct_index": 3,
-      "explanation": "1-face painted cubes lie inside each of the 6 faces: 6 × (10 − 2)² = 384.",
-      "estimated_seconds": 60,
-      "source": "evergreen",
-      "uid": "ex_4b5449d9a307"
-    },
-    {
-      "topic": "Logic Puzzles",
-      "subtopic": "Constraint Ranking",
-      "question": "Four competitors (Aarav, Liam, Rahul, Rohan) finished a race in distinct positions:\n• Aarav finished ahead of Rahul.\n• Liam finished ahead of Aarav.\n• Rohan did NOT finish in 1st or 2nd place.\n• Rahul finished ahead of Rohan.\n\nWho finished in 4th place?",
-      "options": [
-        "Rohan",
-        "Liam",
-        "Rahul",
-        "Aarav"
-      ],
-      "correct_index": 0,
-      "explanation": "Combining all constraints yields the unique ranking: Liam > Aarav > Rahul > Rohan. So Rohan is 4th.",
-      "estimated_seconds": 55,
-      "source": "evergreen",
-      "uid": "ex_f43458b18436"
-    },
-    {
-      "topic": "Clocks & Calendars",
-      "subtopic": "Clock Hand Angle",
-      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 11:25?",
-      "options": [
-        "127.3°",
-        "100.5°",
-        "152.5°",
-        "167.5°"
-      ],
-      "correct_index": 3,
-      "explanation": "Hour hand = 342.5°, minute hand = 150°. Smaller angle = min(|342.5−150|, 360−diff) = 167.5°.",
-      "estimated_seconds": 60,
-      "source": "evergreen",
-      "uid": "ex_e5cf3408ff5f"
-    },
-    {
-      "topic": "Quantitative Finance",
-      "subtopic": "Iterative Dilution",
-      "question": "A vessel holds 80 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-      "options": [
-        "50 L",
-        "40.72 L",
-        "58.59 L",
-        "53.59 L"
-      ],
-      "correct_index": 3,
-      "explanation": "Remaining milk = 80 × (1 − 10/80)^3 = 53.59 L.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_1740836ec5ac"
-    },
-    {
-      "topic": "Quantitative Finance",
-      "subtopic": "Iterative Dilution",
-      "question": "A vessel holds 40 L of pure milk.\n12 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
-      "options": [
-        "25.88 L",
-        "19.6 L",
-        "16 L",
-        "25.6 L"
-      ],
-      "correct_index": 1,
-      "explanation": "Remaining milk = 40 × (1 − 12/40)^2 = 19.6 L.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_797349c2da02"
-    },
-    {
-      "topic": "Data Sufficiency",
-      "subtopic": "Statement Logic",
-      "question": "What is the exact value of x?\n\nStatement I: 2x = 26\nStatement II: x > 10",
-      "options": [
-        "Even together, they are insufficient",
-        "Statement II alone is sufficient",
-        "Statement I alone is sufficient",
-        "Both I and II together are required"
-      ],
-      "correct_index": 2,
-      "explanation": "Statement I uniquely solves to x = 13. Statement II only gives a lower bound.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_2dbb559fc846"
-    },
-    {
-      "topic": "Critical Reasoning",
-      "subtopic": "CSAT / UCAT Deduction",
-      "question": "Rule in Warsaw: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
-      "options": [
-        "All water audits guarantee grant approval",
-        "No project in the city received a grant",
-        "Project Helios received a partial grant",
-        "Project Helios did not receive a green-belt grant"
-      ],
-      "correct_index": 3,
-      "explanation": "By modus tollens (if P then Q; not Q ⇒ not P), Project Helios could not have received the grant.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_8b0ebcfda424"
-    },
-    {
-      "topic": "Time & Work",
-      "subtopic": "Alternating Days",
-      "question": "Min-Jun can finish a job in 14 days and Kenji in 21 days.\nThey work on alternating days, with Min-Jun starting on Day 1.\nIn how many days is the job completed?",
-      "options": [
-        "16.67 days",
-        "17.67 days",
-        "17.17 days",
-        "16.17 days"
-      ],
-      "correct_index": 0,
-      "explanation": "Each 2-day cycle completes 1/14 + 1/21 = 5/42. Simulating the final partial day yields 16.67 days.",
-      "estimated_seconds": 75,
-      "source": "evergreen",
-      "uid": "ex_0c4356da8d9d"
-    },
-    {
-      "topic": "Spatial Reasoning",
-      "subtopic": "Painted Cube Cuts (CSAT)",
-      "question": "A solid 4×4×4 cube is painted yellow on all outer faces and cut into 64 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
-      "options": [
-        "96",
-        "8",
-        "39",
-        "24"
-      ],
-      "correct_index": 3,
-      "explanation": "1-face painted cubes lie inside each of the 6 faces: 6 × (4 − 2)² = 24.",
-      "estimated_seconds": 60,
-      "source": "evergreen",
-      "uid": "ex_7ba42e349f3a"
-    },
-    {
-      "topic": "Number Theory",
-      "subtopic": "Modular Exponentiation",
-      "question": "What is the remainder when 12^132 is divided by 13?",
-      "options": [
-        "2",
-        "4",
-        "6",
-        "1"
-      ],
-      "correct_index": 3,
-      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 13), 12^132 ≡ 1 (mod 13).",
-      "estimated_seconds": 75,
-      "source": "evergreen",
-      "uid": "ex_e1552333d496"
-    },
-    {
-      "topic": "Time & Work",
-      "subtopic": "Alternating Days",
-      "question": "Manish can finish a job in 10 days and Tessa in 15 days.\nThey work on alternating days, with Manish starting on Day 1.\nIn how many days is the job completed?",
-      "options": [
-        "13 days",
-        "16 days",
-        "11 days",
-        "12 days"
-      ],
-      "correct_index": 3,
-      "explanation": "Each 2-day cycle completes 1/10 + 1/15 = 1/6. Simulating the final partial day yields 12 days.",
-      "estimated_seconds": 75,
-      "source": "evergreen",
-      "uid": "ex_690c63216261"
-    },
-    {
-      "topic": "Combinatorics",
-      "subtopic": "Stars & Bars",
-      "question": "How many integer solutions exist for\nx₁ + ... + x_3 = 11 where each variable is ≥ 2?",
-      "options": [
-        "21",
-        "78",
-        "24",
-        "10"
-      ],
-      "correct_index": 0,
-      "explanation": "After assigning 2 to each of the 3 variables, distribute 5 units: C(5+3−1, 3−1) = 21.",
-      "estimated_seconds": 80,
-      "source": "evergreen",
-      "uid": "ex_dd40e70f530e"
-    },
-    {
-      "topic": "Spatial Reasoning",
-      "subtopic": "Painted Cube Cuts (CSAT)",
-      "question": "A solid 3×3×3 cube is painted red on all outer faces and cut into 27 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
-      "options": [
-        "54",
-        "1",
-        "6",
         "12"
       ],
       "correct_index": 2,
-      "explanation": "1-face painted cubes lie inside each of the 6 faces: 6 × (3 − 2)² = 6.",
-      "estimated_seconds": 60,
+      "explanation": "Union = (22+25+34) − (10+8+8) + 4 = 59. None = 68 − 59 = 9.",
+      "estimated_seconds": 95,
       "source": "evergreen",
-      "uid": "ex_2767ef93e0be"
-    },
-    {
-      "topic": "Number Series",
-      "subtopic": "Second-Order Differences",
-      "question": "Identify the next term:\n\n6, 13, 24, 39, 58,  ___",
-      "options": [
-        "79",
-        "77",
-        "81",
-        "85"
-      ],
-      "correct_index": 2,
-      "explanation": "First differences are [7, 11, 15, 19], increasing by a constant +4. Next difference = 23, giving 58 + 23 = 81.",
-      "estimated_seconds": 65,
-      "source": "evergreen",
-      "uid": "ex_6f039fe911b6"
-    },
-    {
-      "topic": "Combinatorics",
-      "subtopic": "Stars & Bars",
-      "question": "How many integer solutions exist for\nx₁ + ... + x_4 = 10 where each variable is ≥ 1?",
-      "options": [
-        "88",
-        "286",
-        "20",
-        "84"
-      ],
-      "correct_index": 3,
-      "explanation": "After assigning 1 to each of the 4 variables, distribute 6 units: C(6+4−1, 4−1) = 84.",
-      "estimated_seconds": 80,
-      "source": "evergreen",
-      "uid": "ex_f10a40ccb7fd"
-    },
-    {
-      "topic": "Critical Reasoning",
-      "subtopic": "CSAT / UCAT Deduction",
-      "question": "Rule in Dubai: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
-      "options": [
-        "Project Helios received a partial grant",
-        "All water audits guarantee grant approval",
-        "No project in the city received a grant",
-        "Project Helios did not receive a green-belt grant"
-      ],
-      "correct_index": 3,
-      "explanation": "By modus tollens (if P then Q; not Q ⇒ not P), Project Helios could not have received the grant.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_1cf3f015ad9d"
-    },
-    {
-      "topic": "Number Series",
-      "subtopic": "Second-Order Differences",
-      "question": "Identify the next term:\n\n15, 25, 39, 57, 79,  ___",
-      "options": [
-        "125",
-        "109",
-        "101",
-        "105"
-      ],
-      "correct_index": 3,
-      "explanation": "First differences are [10, 14, 18, 22], increasing by a constant +4. Next difference = 26, giving 79 + 26 = 105.",
-      "estimated_seconds": 65,
-      "source": "evergreen",
-      "uid": "ex_f6df86698262"
-    },
-    {
-      "topic": "Motion",
-      "subtopic": "Circular Track (Start Point)",
-      "question": "Nandini (10 m/s) and Sophia (12 m/s) start simultaneously from point S on a 480 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
-      "options": [
-        "290 sec",
-        "240 sec",
-        "260 sec",
-        "120 sec"
-      ],
-      "correct_index": 1,
-      "explanation": "Lap times are 48 s and 40 s. LCM = 240 sec.",
-      "estimated_seconds": 70,
-      "source": "evergreen",
-      "uid": "ex_e93d035c28da"
-    },
-    {
-      "topic": "Clocks & Calendars",
-      "subtopic": "Clock Hand Angle",
-      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 1:15?",
-      "options": [
-        "67.5°",
-        "52.5°",
-        "37.5°",
-        "82.5°"
-      ],
-      "correct_index": 1,
-      "explanation": "Hour hand = 37.5°, minute hand = 90°. Smaller angle = min(|37.5−90|, 360−diff) = 52.5°.",
-      "estimated_seconds": 60,
-      "source": "evergreen",
-      "uid": "ex_0aed08ffe0ef"
+      "uid": "ex_0fc1b4479058"
     },
     {
       "topic": "Clocks & Calendars",
       "subtopic": "Day of Week",
-      "question": "What day of the week falls on July 26, 1993?",
+      "question": "What day of the week falls on February 01, 2011?",
       "options": [
+        "Sunday",
         "Thursday",
-        "Monday",
-        "Wednesday",
-        "Tuesday"
+        "Tuesday",
+        "Friday"
       ],
-      "correct_index": 1,
-      "explanation": "Counting odd days using the Gregorian calendar (1993 is not a leap year) gives Monday.",
+      "correct_index": 2,
+      "explanation": "Counting odd days using the Gregorian calendar (2011 is not a leap year) gives Tuesday.",
       "estimated_seconds": 85,
       "source": "evergreen",
-      "uid": "ex_1cf80f9b424d"
+      "uid": "ex_3051d234a285"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Clock Hand Angle",
+      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 3:20?",
+      "options": [
+        "35°",
+        "5°",
+        "50°",
+        "20°"
+      ],
+      "correct_index": 3,
+      "explanation": "Hour hand = 100°, minute hand = 120°. Smaller angle = min(|100−120|, 360−diff) = 20°.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_359962b3980e"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 5 red and 6 blue balls. Urn B has 5 red and 2 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "7/18",
+        "7/20",
+        "8/19",
+        "7/17"
+      ],
+      "correct_index": 0,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (5/11) / (5/11 + 5/7) = 7/18.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_c9c91a8524cb"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 7 apple baskets among 5 departments (Quality Assurance, Engineering, Research, Customer Support, Product), ensuring each department gets at least 1. In how many ways can this be done?",
+      "options": [
+        "35",
+        "21",
+        "16",
+        "15"
+      ],
+      "correct_index": 3,
+      "explanation": "Distribute 7 apple baskets among 5 departments (Quality Assurance, Engineering, Research, Customer Support, Product), at least 1 each.\nEach department's minimum: subtract 5 × 1 = 5 from total, so remaining = 7 - 5 = 2.\nNow, distribute remaining items freely among departments: stars & bars formula is C(6,4).\nHere, C(6,4) = 15.\nFor example, if n=7, k=5, min_each=1, remaining=2, then C(6,4) is used because we are placing 2 stars and 4 bars (to split among departments).",
+      "estimated_seconds": 100,
+      "source": "llm:2026-12-27",
+      "uid": "ex_5a143f77217d"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Start Point)",
+      "question": "Benjamin (8 m/s) and Lucas (12 m/s) start simultaneously from point S on a 480 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+      "options": [
+        "140 sec",
+        "60 sec",
+        "100 sec",
+        "120 sec"
+      ],
+      "correct_index": 3,
+      "explanation": "Lap times are 60 s and 40 s. LCM = 120 sec.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_753e0c22c199"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: x + y = 19\nStatement II: x − y = 5",
+      "options": [
+        "Statement I alone is sufficient",
+        "Both I and II together are required",
+        "Statement II alone is sufficient",
+        "Even together, they are insufficient"
+      ],
+      "correct_index": 1,
+      "explanation": "Either equation alone leaves infinitely many pairs, but solving together uniquely gives x = 12, y = 7.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_6ccb964def9a"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Remainder (CSAT)",
+      "question": "Find the smallest positive integer greater than 18 that leaves a remainder of 6 when divided by 9, 12, and 18.",
+      "options": [
+        "42",
+        "51",
+        "36",
+        "30"
+      ],
+      "correct_index": 0,
+      "explanation": "LCM(9, 12, 18) = 36. Adding common remainder 6 gives 42.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_7f09b40bccc4"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Finding in Prague: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Wait times definitely dropped below 20 min",
+        "No other factor affects satisfaction",
+        "Wait times must exceed 40 min",
+        "No certain conclusion about wait times follows"
+      ],
+      "correct_index": 3,
+      "explanation": "Concluding P from Q (affirming the consequent) is invalid—other factors could raise satisfaction.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_519dd8fe8182"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "LCM Remainder (CSAT)",
+      "question": "Find the smallest positive integer greater than 15 that leaves a remainder of 6 when divided by 8, 12, and 15.",
+      "options": [
+        "120",
+        "134",
+        "126",
+        "114"
+      ],
+      "correct_index": 2,
+      "explanation": "LCM(8, 12, 15) = 120. Adding common remainder 6 gives 126.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_a44ba5edb800"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 13 tea tins among 5 departments (Finance, Quality Assurance, Engineering, Operations, Product), ensuring each department gets at least 2. In how many ways can this be done?",
+      "options": [
+        "36",
+        "70",
+        "35",
+        "2380"
+      ],
+      "correct_index": 2,
+      "explanation": "Distribute 13 tea tins among 5 departments (Finance, Quality Assurance, Engineering, Operations, Product), at least 2 each.\nEach department's minimum: subtract 5 × 2 = 10 from total, so remaining = 13 - 10 = 3.\nNow, distribute remaining items freely among departments: stars & bars formula is C(7,4).\nHere, C(7,4) = 35.\nFor example, if n=13, k=5, min_each=2, remaining=3, then C(7,4) is used because we are placing 3 stars and 4 bars (to split among departments).",
+      "estimated_seconds": 105,
+      "source": "llm:2026-12-27",
+      "uid": "ex_99293246d32e"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 57 people:\n• 26 like Coffee, 30 like Tea, 24 like Juice\n• 13 like Coffee & Tea, 12 like Tea & Juice, 9 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "11",
+        "1",
+        "10",
+        "6"
+      ],
+      "correct_index": 3,
+      "explanation": "Union = (26+30+24) − (13+12+9) + 5 = 51. None = 57 − 51 = 6.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_bc5f5d42d593"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Arithmetic",
+      "question": "Redwood Publishing computes the remainder when 9^17 is divided by 14. What is the remainder?",
+      "options": [
+        "11",
+        "9",
+        "12",
+        "13"
+      ],
+      "correct_index": 0,
+      "explanation": "Redwood Publishing calculates the remainder when 9^17 is divided by 14.\nCompute pow(9, 17, 14).\nResidues repeat every 3 exponent(s). So, exponent 17 corresponds to exponent 2 in the cycle.\nFinal remainder: 11.",
+      "estimated_seconds": 70,
+      "source": "llm:2026-12-27",
+      "uid": "ex_92c4bfec0b37"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Unit Digit (CSAT)",
+      "question": "What is the units digit of 69^134?",
+      "options": [
+        "0",
+        "4",
+        "1",
+        "5"
+      ],
+      "correct_index": 2,
+      "explanation": "Using cyclicity of 9 modulo 10 with exponent 134 gives units digit 1.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_53fb5972362a"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Oakridge Retail, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 25% while Division B changes by 10%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "13%",
+        "35%",
+        "18%",
+        "16%"
+      ],
+      "correct_index": 0,
+      "explanation": "Weighted % change = (20×25 + 80×(10)) / 100 = 13%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_0e8375aee176"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 12 tea tins among 4 departments (Research, Logistics, Quality Assurance, Engineering), ensuring each department gets at least 1. In how many ways can this be done?",
+      "options": [
+        "166",
+        "165",
+        "220",
+        "455"
+      ],
+      "correct_index": 1,
+      "explanation": "Distribute 12 tea tins among 4 departments (Research, Logistics, Quality Assurance, Engineering), at least 1 each.\nEach department's minimum: subtract 4 × 1 = 4 from total, so remaining = 12 - 4 = 8.\nNow, distribute remaining items freely among departments: stars & bars formula is C(11,3).\nHere, C(11,3) = 165.\nFor example, if n=12, k=4, min_each=1, remaining=8, then C(11,3) is used because we are placing 8 stars and 3 bars (to split among departments).",
+      "estimated_seconds": 101,
+      "source": "llm:2026-12-27",
+      "uid": "ex_2c44504d26b3"
+    },
+    {
+      "topic": "Time & Work",
+      "subtopic": "Alternating Rates",
+      "question": "Benjamin and Leo are hired to assemble a bread loaf. Benjamin alone can finish it in 12 days, Leo alone in 14 days. They work on alternate days starting with Benjamin. In how many days will the assembly be completed?",
+      "options": [
+        "14",
+        "7",
+        "13",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "Benjamin completes the bread loaf in 12 days (rate = 1/12), Leo in 14 days (rate = 1/14).\nThey work on alternate days, starting with Benjamin.\nStep-by-step:\nDay 1: Benjamin works, work done = 0.083333\nDay 2: Leo works, work done = 0.154762\nDay 3: Benjamin works, work done = 0.238095\nDay 4: Leo works, work done = 0.309524\nDay 5: Benjamin works, work done = 0.392857\nDay 6: Leo works, work done = 0.464286\nDay 7: Benjamin works, work done = 0.547619\n... (continue until work done ≥ 1)\nOn day 13, total work reaches or exceeds 1.\nThus, the assembly is completed in 13 days.",
+      "estimated_seconds": 90,
+      "source": "llm:2026-12-27",
+      "uid": "ex_1dbcd336fb74"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 100 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+      "options": [
+        "55.41 L",
+        "72.9 L",
+        "77.9 L",
+        "70 L"
+      ],
+      "correct_index": 1,
+      "explanation": "Remaining milk = 100 × (1 − 10/100)^3 = 72.9 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_ccfeb0d3e5db"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 13 gift hampers among 3 departments (Logistics, Operations, Research), ensuring each department gets at least 3. In how many ways can this be done?",
+      "options": [
+        "15",
+        "286",
+        "21",
+        "16"
+      ],
+      "correct_index": 0,
+      "explanation": "Distribute 13 gift hampers among 3 departments (Logistics, Operations, Research), at least 3 each.\nEach department's minimum: subtract 3 × 3 = 9 from total, so remaining = 13 - 9 = 4.\nNow, distribute remaining items freely among departments: stars & bars formula is C(6,2).\nHere, C(6,2) = 15.\nFor example, if n=13, k=3, min_each=3, remaining=4, then C(6,2) is used because we are placing 4 stars and 2 bars (to split among departments).",
+      "estimated_seconds": 79,
+      "source": "llm:2026-12-27",
+      "uid": "ex_cbbaa6f415a3"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: 4x = 40\nStatement II: x > 7",
+      "options": [
+        "Even together, they are insufficient",
+        "Statement I alone is sufficient",
+        "Both I and II together are required",
+        "Statement II alone is sufficient"
+      ],
+      "correct_index": 1,
+      "explanation": "Statement I uniquely solves to x = 10. Statement II only gives a lower bound.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_4f5c23718ebe"
+    },
+    {
+      "topic": "Critical Reasoning",
+      "subtopic": "CSAT / UCAT Deduction",
+      "question": "Finding in Bangkok: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
+      "options": [
+        "Wait times must exceed 40 min",
+        "Wait times definitely dropped below 20 min",
+        "No certain conclusion about wait times follows",
+        "No other factor affects satisfaction"
+      ],
+      "correct_index": 2,
+      "explanation": "Concluding P from Q (affirming the consequent) is invalid—other factors could raise satisfaction.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_4483c63bf1db"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 5 red and 5 blue balls. Urn B has 6 red and 2 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "2/5",
+        "1/2",
+        "1/3",
+        "2/7"
+      ],
+      "correct_index": 0,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (1/2) / (1/2 + 3/4) = 2/5.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_1ce1ac7d6b1b"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Clearwater Foods, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 15% while Division B changes by 10%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "25%",
+        "14%",
+        "12%",
+        "11%"
+      ],
+      "correct_index": 3,
+      "explanation": "Weighted % change = (20×15 + 80×(10)) / 100 = 11%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_f798856b1dea"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Oakridge Retail, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 30% while Division B changes by -10%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "10%",
+        "20%",
+        "6%",
+        "8%"
+      ],
+      "correct_index": 2,
+      "explanation": "Weighted % change = (40×30 + 60×(-10)) / 100 = 6%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_10b5a2246c5a"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Hana, Liam, Rohan, Varun) finished a race in distinct positions:\n• Rohan finished ahead of Liam.\n• Varun finished ahead of Rohan.\n• Hana did NOT finish in 1st or 2nd place.\n• Liam finished ahead of Hana.\n\nWho finished in 1st place?",
+      "options": [
+        "Rohan",
+        "Liam",
+        "Varun",
+        "Hana"
+      ],
+      "correct_index": 2,
+      "explanation": "Combining all constraints yields the unique ranking: Varun > Rohan > Liam > Hana. So Varun is 1st.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_eacd70342424"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Unit Digit (CSAT)",
+      "question": "What is the units digit of 58^23?",
+      "options": [
+        "5",
+        "3",
+        "8",
+        "2"
+      ],
+      "correct_index": 3,
+      "explanation": "Using cyclicity of 8 modulo 10 with exponent 23 gives units digit 2.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_9b3526f427d0"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 4×4×4 cube is painted red on all outer faces and cut into 64 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
+      "options": [
+        "16",
+        "48",
+        "24",
+        "14"
+      ],
+      "correct_index": 2,
+      "explanation": "2-face painted cubes lie along the 12 edges excluding corners: 12 × (4 − 2) = 24.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_68d3c02f07d1"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Day of Week",
+      "question": "What day of the week falls on November 24, 2030?",
+      "options": [
+        "Friday",
+        "Wednesday",
+        "Thursday",
+        "Sunday"
+      ],
+      "correct_index": 3,
+      "explanation": "Counting odd days using the Gregorian calendar (2030 is not a leap year) gives Sunday.",
+      "estimated_seconds": 85,
+      "source": "evergreen",
+      "uid": "ex_61bedc2a613a"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Trailing Zeros in N! (CSAT)",
+      "question": "How many trailing zeros appear at the end of 111! (factorial of 111)?",
+      "options": [
+        "28",
+        "26",
+        "24",
+        "22"
+      ],
+      "correct_index": 1,
+      "explanation": "Count factors of 5: ⌊111/5⌋ + ⌊111/25⌋ + ⌊111/125⌋ = 26 trailing zeros.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_656ba7b3f35d"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 3×3×3 cube is painted green on all outer faces and cut into 27 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
+      "options": [
+        "8",
+        "6",
+        "36",
+        "12"
+      ],
+      "correct_index": 3,
+      "explanation": "2-face painted cubes lie along the 12 edges excluding corners: 12 × (3 − 2) = 12.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_226ef8dd6ba4"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 16^106 is divided by 7?",
+      "options": [
+        "1",
+        "5",
+        "2",
+        "3"
+      ],
+      "correct_index": 2,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 7), 16^106 ≡ 2 (mod 7).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_6e7a8f86fa17"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 7^171 is divided by 11?",
+      "options": [
+        "4",
+        "7",
+        "5",
+        "8"
+      ],
+      "correct_index": 1,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 11), 7^171 ≡ 7 (mod 11).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_f1c4c2629b4d"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Chloe, Daniel, Riya, Varun) finished a race in distinct positions:\n• Daniel finished ahead of Chloe.\n• Varun did NOT finish in 1st or 2nd place.\n• Chloe finished ahead of Riya.\n• Riya finished ahead of Varun.\n\nWho finished in 4th place?",
+      "options": [
+        "Daniel",
+        "Riya",
+        "Chloe",
+        "Varun"
+      ],
+      "correct_index": 3,
+      "explanation": "Combining all constraints yields the unique ranking: Daniel > Chloe > Riya > Varun. So Varun is 4th.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_c6870960734b"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars with Lower Bounds",
+      "question": "A manager wishes to distribute 10 backpacks among 4 departments (Research, Product, Customer Support, Operations), ensuring each department gets at least 1. In how many ways can this be done?",
+      "options": [
+        "84",
+        "286",
+        "85",
+        "210"
+      ],
+      "correct_index": 0,
+      "explanation": "Distribute 10 backpacks among 4 departments (Research, Product, Customer Support, Operations), at least 1 each.\nEach department's minimum: subtract 4 × 1 = 4 from total, so remaining = 10 - 4 = 6.\nNow, distribute remaining items freely among departments: stars & bars formula is C(9,3).\nHere, C(9,3) = 84.\nFor example, if n=10, k=4, min_each=1, remaining=6, then C(9,3) is used because we are placing 6 stars and 3 bars (to split among departments).",
+      "estimated_seconds": 93,
+      "source": "llm:2026-12-27",
+      "uid": "ex_883531cdd665"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 7×7×7 cube is painted red on all outer faces and cut into 343 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
+      "options": [
+        "216",
+        "125",
+        "150",
+        "335"
+      ],
+      "correct_index": 1,
+      "explanation": "Unpainted inner cubes form an (7 − 2)³ core = 5³ = 125.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_b6ed0e582008"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Day of Week",
+      "question": "What day of the week falls on October 06, 2006?",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Monday"
+      ],
+      "correct_index": 1,
+      "explanation": "Counting odd days using the Gregorian calendar (2006 is not a leap year) gives Friday.",
+      "estimated_seconds": 85,
+      "source": "evergreen",
+      "uid": "ex_69685f11b44f"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 14^95 is divided by 11?",
+      "options": [
+        "4",
+        "7",
+        "1",
+        "3"
+      ],
+      "correct_index": 2,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 11), 14^95 ≡ 1 (mod 11).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_cfc63dd8933d"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Arithmetic",
+      "question": "Oakridge Retail computes the remainder when 5^19 is divided by 10. What is the remainder?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "Oakridge Retail calculates the remainder when 5^19 is divided by 10.\nCompute pow(5, 19, 10).\nResidues repeat every 1 exponent(s). So, exponent 19 corresponds to exponent 0 in the cycle.\nFinal remainder: 5.",
+      "estimated_seconds": 55,
+      "source": "llm:2026-12-27",
+      "uid": "ex_345f70b20ac1"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Amara, Ananya, Hannah, Rishi) finished a race in distinct positions:\n• Rishi finished ahead of Ananya.\n• Ananya finished ahead of Amara.\n• Hannah finished ahead of Rishi.\n• Amara did NOT finish in 1st or 2nd place.\n\nWho finished in 3rd place?",
+      "options": [
+        "Ananya",
+        "Amara",
+        "Rishi",
+        "Hannah"
+      ],
+      "correct_index": 0,
+      "explanation": "Combining all constraints yields the unique ranking: Hannah > Rishi > Ananya > Amara. So Ananya is 3rd.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_b2abbd7c1c23"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Same Dir)",
+      "question": "Pooja (13 m/s) and Elena (8 m/s) start together on a 600 m circular track running in the SAME direction.\nAfter how many seconds does Pooja first lap Elena?",
+      "options": [
+        "110 sec",
+        "130 sec",
+        "120 sec",
+        "28 sec"
+      ],
+      "correct_index": 2,
+      "explanation": "Relative speed = 13 − 8 = 5 m/s. First lap = 600/5 = 120 sec.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_d14ceee8002b"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 5×5×5 cube is painted red on all outer faces and cut into 125 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
+      "options": [
+        "36",
+        "60",
+        "54",
+        "24"
+      ],
+      "correct_index": 0,
+      "explanation": "2-face painted cubes lie along the 12 edges excluding corners: 12 × (5 − 2) = 36.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_3900bb31a5e8"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 7×7×7 cube is painted blue on all outer faces and cut into 343 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
+      "options": [
+        "150",
+        "125",
+        "216",
+        "335"
+      ],
+      "correct_index": 1,
+      "explanation": "Unpainted inner cubes form an (7 − 2)³ core = 5³ = 125.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_491be1ced384"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 40 L of pure milk.\n16 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+      "options": [
+        "9.33 L",
+        "16.64 L",
+        "1 L",
+        "8.64 L"
+      ],
+      "correct_index": 3,
+      "explanation": "Remaining milk = 40 × (1 − 16/40)^3 = 8.64 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_8c1d9e735605"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 4 red and 5 blue balls. Urn B has 6 red and 5 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "23/50",
+        "22/49",
+        "22/51",
+        "23/49"
+      ],
+      "correct_index": 1,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (4/9) / (4/9 + 6/11) = 22/49.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_d607499d359f"
+    },
+    {
+      "topic": "Motion",
+      "subtopic": "Circular Track (Opposite)",
+      "question": "Riya (9 m/s) and Daniel (3 m/s) start together on a 300 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
+      "options": [
+        "30 sec",
+        "50 sec",
+        "20 sec",
+        "25 sec"
+      ],
+      "correct_index": 3,
+      "explanation": "Relative speed = 9 + 3 = 12 m/s. First meet = 300/12 = 25 sec.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_f7334581cc54"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n12, 24, 42, 66, 96,  ___",
+      "options": [
+        "138",
+        "158",
+        "126",
+        "132"
+      ],
+      "correct_index": 3,
+      "explanation": "First differences are [12, 18, 24, 30], increasing by a constant +6. Next difference = 36, giving 96 + 36 = 132.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_132eb4e2c2e2"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Arithmetic",
+      "question": "Oakridge Retail computes the remainder when 6^20 is divided by 10. What is the remainder?",
+      "options": [
+        "6",
+        "5",
+        "1",
+        "0"
+      ],
+      "correct_index": 0,
+      "explanation": "Oakridge Retail calculates the remainder when 6^20 is divided by 10.\nCompute pow(6, 20, 10).\nResidues repeat every 1 exponent(s). So, exponent 20 corresponds to exponent 0 in the cycle.\nFinal remainder: 6.",
+      "estimated_seconds": 68,
+      "source": "llm:2026-12-27",
+      "uid": "ex_1b355b98e130"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Meridian Solar, Division A generates 25% of total revenue and Division B generates 75%.\nNext year, Division A grows by 30% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "18.8%",
+        "21.2%",
+        "45%",
+        "22.5%"
+      ],
+      "correct_index": 0,
+      "explanation": "Weighted % change = (25×30 + 75×(15)) / 100 = 18.75%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_6c2622e02184"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 80 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+      "options": [
+        "71.05 L",
+        "60 L",
+        "66.25 L",
+        "61.25 L"
+      ],
+      "correct_index": 3,
+      "explanation": "Remaining milk = 80 × (1 − 10/80)^2 = 61.25 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_53b882a5ab1d"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n13, 29, 53, 85, 125,  ___",
+      "options": [
+        "173",
+        "159",
+        "181",
+        "165"
+      ],
+      "correct_index": 0,
+      "explanation": "First differences are [16, 24, 32, 40], increasing by a constant +8. Next difference = 48, giving 125 + 48 = 173.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_070795ffdde1"
+    },
+    {
+      "topic": "Data Sufficiency",
+      "subtopic": "Statement Logic",
+      "question": "What is the exact value of x?\n\nStatement I: 4x = 16\nStatement II: x > 1",
+      "options": [
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Even together, they are insufficient",
+        "Both I and II together are required"
+      ],
+      "correct_index": 0,
+      "explanation": "Statement I uniquely solves to x = 4. Statement II only gives a lower bound.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_c02af984e14c"
+    },
+    {
+      "topic": "Spatial Reasoning",
+      "subtopic": "Painted Cube Cuts (CSAT)",
+      "question": "A solid 10×10×10 cube is painted red on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
+      "options": [
+        "384",
+        "600",
+        "96",
+        "512"
+      ],
+      "correct_index": 0,
+      "explanation": "1-face painted cubes lie inside each of the 6 faces: 6 × (10 − 2)² = 384.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_feb8d92386ac"
+    },
+    {
+      "topic": "Set Theory",
+      "subtopic": "3-Set Venn Diagram",
+      "question": "In a survey of 92 people:\n• 42 like Coffee, 35 like Tea, 36 like Juice\n• 11 like Coffee & Tea, 15 like Tea & Juice, 15 like Coffee & Juice\n• 6 like all three.\n\nHow many like NONE of the three?",
+      "options": [
+        "8",
+        "20",
+        "14",
+        "18"
+      ],
+      "correct_index": 2,
+      "explanation": "Union = (42+35+36) − (11+15+15) + 6 = 78. None = 92 − 78 = 14.",
+      "estimated_seconds": 95,
+      "source": "evergreen",
+      "uid": "ex_fe2f14bb953d"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Arithmetic",
+      "question": "Horizon Freight computes the remainder when 6^22 is divided by 17. What is the remainder?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "13"
+      ],
+      "correct_index": 1,
+      "explanation": "Horizon Freight calculates the remainder when 6^22 is divided by 17.\nCompute pow(6, 22, 17).\nResidues repeat every 16 exponent(s). So, exponent 22 corresponds to exponent 6 in the cycle.\nFinal remainder: 8.",
+      "estimated_seconds": 56,
+      "source": "llm:2026-12-27",
+      "uid": "ex_674bc1853e9c"
+    },
+    {
+      "topic": "Logic Puzzles",
+      "subtopic": "Constraint Ranking",
+      "question": "Four competitors (Aanya, Ananya, Layla, Nikhil) finished a race in distinct positions:\n• Layla finished ahead of Aanya.\n• Ananya finished ahead of Layla.\n• Nikhil did NOT finish in 1st or 2nd place.\n• Aanya finished ahead of Nikhil.\n\nWho finished in 3rd place?",
+      "options": [
+        "Layla",
+        "Ananya",
+        "Aanya",
+        "Nikhil"
+      ],
+      "correct_index": 2,
+      "explanation": "Combining all constraints yields the unique ranking: Ananya > Layla > Aanya > Nikhil. So Aanya is 3rd.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_72ce8ab4d0dc"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Meridian Solar, Division A generates 25% of total revenue and Division B generates 75%.\nNext year, Division A grows by 15% while Division B changes by 5%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "9.9%",
+        "7.5%",
+        "20%",
+        "10%"
+      ],
+      "correct_index": 1,
+      "explanation": "Weighted % change = (25×15 + 75×(5)) / 100 = 7.5%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_451d26244d46"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 100 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+      "options": [
+        "77.87 L",
+        "81.87 L",
+        "46.72 L",
+        "76 L"
+      ],
+      "correct_index": 0,
+      "explanation": "Remaining milk = 100 × (1 − 8/100)^3 = 77.87 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_2943c417f5f5"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 50 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+      "options": [
+        "43.74 L",
+        "39.28 L",
+        "35.28 L",
+        "34 L"
+      ],
+      "correct_index": 2,
+      "explanation": "Remaining milk = 50 × (1 − 8/50)^2 = 35.28 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_7d142950f758"
+    },
+    {
+      "topic": "Probability",
+      "subtopic": "Bayes Theorem",
+      "question": "Urn A has 4 red and 4 blue balls. Urn B has 3 red and 2 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+      "options": [
+        "5/12",
+        "5/11",
+        "4/11",
+        "5/13"
+      ],
+      "correct_index": 1,
+      "explanation": "By Bayes' rule: P(A|R) = P(R|A) / [P(R|A) + P(R|B)] = (1/2) / (1/2 + 3/5) = 5/11.",
+      "estimated_seconds": 90,
+      "source": "evergreen",
+      "uid": "ex_988bfe2715a7"
+    },
+    {
+      "topic": "Number System",
+      "subtopic": "Unit Digit (CSAT)",
+      "question": "What is the units digit of 89^185?",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "6"
+      ],
+      "correct_index": 0,
+      "explanation": "Using cyclicity of 9 modulo 10 with exponent 185 gives units digit 9.",
+      "estimated_seconds": 55,
+      "source": "evergreen",
+      "uid": "ex_744e1731802b"
+    },
+    {
+      "topic": "Data Interpretation",
+      "subtopic": "CSAT Weighted Growth Caselet",
+      "question": "At Cobalt Robotics, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 30% while Division B changes by 10%.\nWhat is the net percentage change in total company revenue?",
+      "options": [
+        "16%",
+        "20%",
+        "14%",
+        "40%"
+      ],
+      "correct_index": 2,
+      "explanation": "Weighted % change = (20×30 + 80×(10)) / 100 = 14%.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_14e3e21588de"
+    },
+    {
+      "topic": "Clocks & Calendars",
+      "subtopic": "Clock Hand Angle",
+      "question": "What is the smaller angle between the hour and minute hands of an analog clock at 1:12?",
+      "options": [
+        "21°",
+        "51°",
+        "36°",
+        "66°"
+      ],
+      "correct_index": 2,
+      "explanation": "Hour hand = 36°, minute hand = 72°. Smaller angle = min(|36−72|, 360−diff) = 36°.",
+      "estimated_seconds": 60,
+      "source": "evergreen",
+      "uid": "ex_d4a903dc255c"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 9^118 is divided by 13?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 13), 9^118 ≡ 9 (mod 13).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_e92c8a7c3feb"
+    },
+    {
+      "topic": "Number Series",
+      "subtopic": "Second-Order Differences",
+      "question": "Identify the next term:\n\n12, 26, 48, 78, 116,  ___",
+      "options": [
+        "156",
+        "162",
+        "170",
+        "154"
+      ],
+      "correct_index": 1,
+      "explanation": "First differences are [14, 22, 30, 38], increasing by a constant +8. Next difference = 46, giving 116 + 46 = 162.",
+      "estimated_seconds": 65,
+      "source": "evergreen",
+      "uid": "ex_fb2d24c57d62"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 40 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+      "options": [
+        "24 L",
+        "35.85 L",
+        "29.6 L",
+        "25.6 L"
+      ],
+      "correct_index": 3,
+      "explanation": "Remaining milk = 40 × (1 − 8/40)^2 = 25.6 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_84361b2d13be"
+    },
+    {
+      "topic": "Combinatorics",
+      "subtopic": "Stars & Bars",
+      "question": "How many integer solutions exist for\nx₁ + ... + x_4 = 3 where each variable is non-negative?",
+      "options": [
+        "23",
+        "24",
+        "20",
+        "4"
+      ],
+      "correct_index": 2,
+      "explanation": "After assigning 0 to each of the 4 variables, distribute 3 units: C(3+4−1, 4−1) = 20.",
+      "estimated_seconds": 80,
+      "source": "evergreen",
+      "uid": "ex_ebc2f5d61233"
+    },
+    {
+      "topic": "Number Theory",
+      "subtopic": "Modular Exponentiation",
+      "question": "What is the remainder when 6^129 is divided by 7?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "correct_index": 3,
+      "explanation": "Using modular exponentiation (Euler's/Fermat's cycle mod 7), 6^129 ≡ 6 (mod 7).",
+      "estimated_seconds": 75,
+      "source": "evergreen",
+      "uid": "ex_78e592c55a78"
+    },
+    {
+      "topic": "Quantitative Finance",
+      "subtopic": "Iterative Dilution",
+      "question": "A vessel holds 100 L of pure milk.\n25 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+      "options": [
+        "54.69 L",
+        "42.19 L",
+        "25 L",
+        "45.57 L"
+      ],
+      "correct_index": 1,
+      "explanation": "Remaining milk = 100 × (1 − 25/100)^3 = 42.19 L.",
+      "estimated_seconds": 70,
+      "source": "evergreen",
+      "uid": "ex_13576cfc93eb"
     }
   ]
 }
