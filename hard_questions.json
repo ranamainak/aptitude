@@ -1,288 +1,18 @@
 [
   {
-    "Question": "Five friends (Aanya, Aarav, Kenji, Min-Jun, Varun) sit in a single row left-to-right:\n• Varun sits at the far left end.\n• Kenji sits directly in the middle.\n• Aanya sits immediately to the right of Varun.\n• Aarav sits at the far right end.\n\nWho sits 2nd from left?",
-    "Answer": "Aanya",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "A 180 m train travels at 72 km/h.\nHow many seconds does it take to completely cross a 100 m platform?",
-    "Answer": "14 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Statements:\n1. Some architects are designers.\n2. No designers are planners.\n\nConclusions:\nI. All architects are planners.\nII. Some architects are not planners.",
-    "Answer": "Only II follows",
-    "Type": "Syllogisms"
-  },
-  {
-    "Question": "A patient weighs 80 kg and is prescribed 5 mg/kg per dose (single dose).\nWhat is the total medication administered per day?",
-    "Answer": "400 mg",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "Units sold by department:\nDesign     | Q1:  40 | Q2:  30\nQuality As | Q1:  60 | Q2:  70\nLogistics  | Q1: 150 | Q2: 170\nMarketing  | Q1: 100 | Q2: 120\n\nWhat is the overall % change from Q1 total to Q2 total?",
-    "Answer": "11.4%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Samuel can complete a project in 12 days, and Tariq can complete it in 20 days.\nWorking together, how long will they take?",
-    "Answer": "7.5 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Five friends (Grace, Hana, Kabir, Kavya, Rishi) sit in a single row left-to-right:\n• Grace sits at the far left end.\n• Kavya sits directly in the middle.\n• Rishi sits immediately to the right of Grace.\n• Kabir sits at the far right end.\n\nWho sits 2nd from left?",
-    "Answer": "Rishi",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "In what ratio must a 20% acid solution be mixed with a 50% acid solution to obtain a 45% acid solution?",
-    "Answer": "1:5",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "Units sold by department:\nEngineerin | Q1:  80 | Q2:  60\nFinance    | Q1:  40 | Q2:  70\nLogistics  | Q1: 130 | Q2: 120\nCustomer S | Q1:  90 | Q2:  80\n\nWhat is the overall % change from Q1 total to Q2 total?",
-    "Answer": "-2.9%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "A bag has 6 red, 6 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
-    "Answer": "15/136",
-    "Type": "Probability"
-  },
-  {
-    "Question": "If x ⊕ y = x×y + 1, evaluate:\n(4 ⊕ 4) + 5",
-    "Answer": "22",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "Five friends (Amelia, Kofi, Maya, Rohan, Sophia) sit in a single row left-to-right:\n• Sophia sits at the far left end.\n• Rohan sits directly in the middle.\n• Maya sits immediately to the right of Sophia.\n• Amelia sits at the far right end.\n\nWho sits 2nd from right?",
-    "Answer": "Kofi",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "Five friends (Aditya, Grace, Ji-Hoon, Riya, Sneha) sit in a single row left-to-right:\n• Sneha sits at the far left end.\n• Ji-Hoon sits directly in the middle.\n• Grace sits immediately to the right of Sneha.\n• Aditya sits at the far right end.\n\nWho sits 2nd from left?",
-    "Answer": "Grace",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "If x ★ y = x² − y², what is the value of 8 ★ 6?",
-    "Answer": "28",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "A bag has 3 red, 2 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
-    "Answer": "1/36",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Out of 500 patients screened, 15% actually have a condition.\nA test with 90% sensitivity is used.\nHow many affected patients test POSITIVE?",
-    "Answer": "67",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "Karan invests 2853 at 14% per annum. What is the difference between compound and simple interest after 2 years?",
-    "Answer": "€55.92",
-    "Type": "Finance"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Maya − Neha ÷ Wei\", how is Maya related to Wei?",
-    "Answer": "Mother",
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Aarav × Riya − Daniel\", how is Aarav related to Daniel?",
+    "Answer": "Maternal Uncle",
     "Type": "Blood Relations"
   },
   {
-    "Question": "bookshop contains a solution with 67% alcohol, and science lab contains one with 34% alcohol. To obtain a mixture with 64% alcohol, in what ratio should you mix the 67% solution (bookshop) with the 34% solution (science lab)? (Give ratio as 67%:34%)",
-    "Answer": "1:10",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "A patient weighs 60 kg and is prescribed 10 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
-    "Answer": "1200 mg",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Layla − Amelia ÷ Ishita\", how is Layla related to Ishita?",
-    "Answer": "Mother",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "A gift hamper at Pinnacle Instruments has marked price 38. The shop offers 22% off, then an extra 11% off on the reduced price. If the cost price is 23, what is the profit?",
-    "Answer": "₹ 3.38",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "Units sold by department:\nEngineerin | Q1:  70 | Q2:  80\nMarketing  | Q1: 150 | Q2: 160\nProduct    | Q1: 110 | Q2: 120\nLogistics  | Q1:  90 | Q2: 130\n\nWhat percentage of total Q2 units came from Marketing?",
-    "Answer": "32.7%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Assertion (A): All prime numbers are odd.\n\nReason (R): 2 is the smallest prime number.",
-    "Answer": "A is false, but R is true",
-    "Type": "Assertion & Reason"
-  },
-  {
-    "Question": "An item is sold for $1100 at a profit of 10%.\nWhat was its original cost price?",
-    "Answer": "$1000",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "Dev and Shreya are journalist tasked with setting up lights for an event at Paris Hall. They start together, but after 3 days, Shreya leaves. Dev alone completes the rest in 3.4 days. If Dev alone can finish in 8 days and Shreya in 15 days, how many days did the whole job take?",
-    "Answer": "6.4 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "7 finalists compete at the train station.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
-    "Answer": "210",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Five friends (Nikhil, Simran, Tanvi, Tariq, Zara) sit in a single row left-to-right:\n• Tariq sits at the far left end.\n• Tanvi sits directly in the middle.\n• Simran sits immediately to the right of Tariq.\n• Nikhil sits at the far right end.\n\nWho sits 2nd from left?",
-    "Answer": "Simran",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "In Quality Assurance, Omar, Emma, Rishi, Varun, Karan, Maya, Samuel are eligible. How many ways can you select a committee of 4 members and then assign 3 distinct awards among them?",
-    "Answer": "840",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "If x ⊕ y = x×y + 5, evaluate:\n(4 ⊕ 4) + 3",
-    "Answer": "24",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "A 180 m train travels at 36 km/h.\nHow many seconds does it take to completely cross a 150 m platform?",
-    "Answer": "33 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "An item is sold for €300 at a profit of 20%.\nWhat was its original cost price?",
-    "Answer": "€250",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "Units sold by department:\nLogistics  | Q1: 130 | Q2: 140\nCustomer S | Q1: 150 | Q2: 140\nDesign     | Q1:  90 | Q2: 120\nQuality As | Q1:  90 | Q2: 130\n\nWhat is the overall % change from Q1 total to Q2 total?",
-    "Answer": "15.2%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Assertion (A): Doubling the edge length of a cube makes its volume 8 times larger.\n\nReason (R): Volume of a cube scales as edge length cubed (s³).",
+    "Question": "Assertion (A): The sum of the interior angles of a hexagon is 720°.\n\nReason (R): An n-sided polygon has interior angle sum (n − 2) × 180°.",
     "Answer": "Both A and R are true, and R explains A",
     "Type": "Assertion & Reason"
   },
   {
-    "Question": "Define x ◆ y = 2(x + y).\nWhat is (14 ◆ 9) − 2?",
-    "Answer": "44",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "A pen at Bluepeak Analytics has marked price 1. The shop offers 16% off, then an extra 12% off on the reduced price. If the cost price is 0, what is the profit?",
-    "Answer": "€ 0.74",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "Six friends (Benjamin, Kabir, Layla, Marco, Maya, Zara) sit around a circular table facing the center:\n• Layla sits directly opposite Kabir.\n• Zara sits immediately to the right of Layla.\n• Marco sits immediately to the left of Layla.\n• Benjamin sits directly opposite Marco.\n• Maya sits between Kabir and Marco.\n\nWho sits immediately to the right of Kabir?",
-    "Answer": "Maya",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "On a principal of $10000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "$25",
-    "Type": "Finance"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Mei − Emma ÷ Meera\", how is Mei related to Meera?",
-    "Answer": "Mother",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "Assertion (A): Every integer divisible by 6 is divisible by both 2 and 3.\n\nReason (R): 6 = 2 × 3, where 2 and 3 are coprime.",
-    "Answer": "Both A and R are true, and R explains A",
-    "Type": "Assertion & Reason"
-  },
-  {
-    "Question": "Sneha takes 24 days and Isabella takes 40 days to finish a job.\nHow many days will they need working together?",
-    "Answer": "15 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "In Engineering, Varun, Sneha, Manish, Wei, Aarav, Ji-Hoon, Freya are eligible. How many ways can you select a committee of 5 members and then assign 3 distinct awards among them?",
-    "Answer": "1260",
+    "Question": "6 finalists compete at the bookshop.\nIn how many distinct ways can 1st and 2nd prizes be awarded?",
+    "Answer": "30",
     "Type": "Combinatorics"
-  },
-  {
-    "Question": "Leo can complete a project in 12 days, and Simran can complete it in 20 days.\nWorking together, how long will they take?",
-    "Answer": "7.5 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "A retailer offers two successive discounts of 30% and 30%.\nWhat single equivalent discount percentage matches them?",
-    "Answer": "51%",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "Six friends (Hannah, Leo, Samuel, Simran, Varun, Zara) sit around a circular table facing the center:\n• Varun sits directly opposite Zara.\n• Samuel sits immediately to the right of Varun.\n• Leo sits immediately to the left of Varun.\n• Hannah sits directly opposite Leo.\n• Simran sits between Zara and Leo.\n\nWho sits immediately between Samuel and Zara?",
-    "Answer": "Hannah",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "Assertion (A): The probability of rolling a 7 on one standard die is 0.\n\nReason (R): The median of {2, 4, 6} is 4.",
-    "Answer": "Both A and R are true, but R does not explain A",
-    "Type": "Assertion & Reason"
-  },
-  {
-    "Question": "A sneakers at Evergreen Mills has marked price 69. The shop offers 17% off, then an extra 7% off on the reduced price. If the cost price is 48, what is the profit?",
-    "Answer": "£ 5.26",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "Six friends (Amelia, Freya, Hana, Min-Jun, Omar, Zara) sit around a circular table facing the center:\n• Omar sits directly opposite Zara.\n• Freya sits immediately to the right of Omar.\n• Hana sits immediately to the left of Omar.\n• Min-Jun sits directly opposite Hana.\n• Amelia sits between Zara and Hana.\n\nWho sits immediately to the left of Min-Jun?",
-    "Answer": "Zara",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "A patient weighs 80 kg and is prescribed 12 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
-    "Answer": "1920 mg",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "Two fair six-sided dice are rolled together.\nWhat is the probability that their sum is at least 9?",
-    "Answer": "5/18",
-    "Type": "Probability"
-  },
-  {
-    "Question": "A clinician must infuse 1500 mL of saline evenly over 10 hours.\nWhat pump rate (in mL/hr) should be set?",
-    "Answer": "150 mL/hr",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "Six friends (Dev, Hana, Hannah, Kofi, Omar, Rahul) sit around a circular table facing the center:\n• Hannah sits directly opposite Omar.\n• Hana sits immediately to the right of Hannah.\n• Dev sits immediately to the left of Hannah.\n• Kofi sits directly opposite Dev.\n• Rahul sits between Omar and Dev.\n\nWho sits immediately between Hana and Omar?",
-    "Answer": "Kofi",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "A 300 m train travels at 90 km/h.\nHow many seconds does it take to completely cross a 75 m platform?",
-    "Answer": "15 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "If x ◆ y = x² − y², what is the value of 13 ◆ 11?",
-    "Answer": "48",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "A 240 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 75 m platform?",
-    "Answer": "21 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "An item is sold for €1380 at a profit of 15%.\nWhat was its original cost price?",
-    "Answer": "€1200",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "In what ratio must a 20% acid solution be mixed with a 65% acid solution to obtain a 37% acid solution?",
-    "Answer": "28:17",
-    "Type": "Mixtures"
   },
   {
     "Question": "Assertion (A): Every square is a rectangle.\n\nReason (R): Every prime number greater than 2 is odd.",
@@ -290,309 +20,139 @@
     "Type": "Assertion & Reason"
   },
   {
-    "Question": "Units sold by department:\nCustomer S | Q1:  50 | Q2:  80\nResearch   | Q1: 140 | Q2: 130\nEngineerin | Q1: 120 | Q2: 100\nOperations | Q1:  90 | Q2: 130\n\nWhat is the simplified Q2 ratio of Research to Customer Support?",
-    "Answer": "13:8",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "A bag has 3 red, 3 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
-    "Answer": "1/12",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Units sold by department:\nResearch   | Q1: 110 | Q2: 120\nProduct    | Q1: 120 | Q2: 130\nLogistics  | Q1: 110 | Q2:  90\nQuality As | Q1:  40 | Q2:  80\n\nWhat is the simplified Q2 ratio of Product to Research?",
-    "Answer": "13:12",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "At Harborview Tech, 8 candidates from Research apply for a jury of 4 people (order does not matter).\nIn how many different ways can it be formed?",
-    "Answer": "70",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Out of 400 patients screened, 20% actually have a condition.\nA test with 90% sensitivity is used.\nHow many affected patients test POSITIVE?",
-    "Answer": "72",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "8 finalists compete at the train station.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
+    "Question": "8 finalists compete at the airport terminal.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
     "Answer": "336",
     "Type": "Combinatorics"
   },
   {
-    "Question": "Statements:\n1. Some squares are rectangles.\n2. No rectangles are polygons.\n\nConclusions:\nI. All squares are polygons.\nII. Some squares are not polygons.",
-    "Answer": "Only II follows",
-    "Type": "Syllogisms"
+    "Question": "A clinician must infuse 600 mL of saline evenly over 8 hours.\nWhat pump rate (in mL/hr) should be set?",
+    "Answer": "75 mL/hr",
+    "Type": "Clinical Reasoning"
   },
   {
-    "Question": "A boat travels 46 km downstream in 2 hours.\nIf the river current is 5 km/h, what is the boat's speed upstream?",
-    "Answer": "13 km/h",
+    "Question": "6 finalists compete at the workshop.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
+    "Answer": "120",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Arjun invests 5168 at 12% per annum. What is the difference between compound and simple interest after 2 years?",
+    "Answer": "₹74.42",
+    "Type": "Finance"
+  },
+  {
+    "Question": "A boat travels 57 km downstream in 3 hours.\nIf the river current is 4 km/h, what is the boat's speed upstream?",
+    "Answer": "11 km/h",
     "Type": "Motion"
   },
   {
-    "Question": "Farah can complete a project in 12 days, and Emma can complete it in 18 days.\nWorking together, how long will they take?",
+    "Question": "On a principal of ₹20000 at 8% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "₹128",
+    "Type": "Finance"
+  },
+  {
+    "Question": "Ishita can complete a project in 12 days, and Ethan can complete it in 18 days.\nWorking together, how long will they take?",
     "Answer": "7.2 days",
     "Type": "Time & Work"
   },
   {
-    "Question": "If x ⊕ y = x² − y², what is the value of 9 ⊕ 7?",
-    "Answer": "32",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "Five friends (Arjun, Elena, Meera, Priya, Wei) sit in a single row left-to-right:\n• Priya sits at the far left end.\n• Arjun sits directly in the middle.\n• Wei sits immediately to the right of Priya.\n• Elena sits at the far right end.\n\nWho sits 2nd from right?",
-    "Answer": "Meera",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "A 240 m train travels at 108 km/h.\nHow many seconds does it take to completely cross a 600 m platform?",
-    "Answer": "28 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "A clinician must infuse 750 mL of saline evenly over 2 hours.\nWhat pump rate (in mL/hr) should be set?",
-    "Answer": "375 mL/hr",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "A clinician must infuse 750 mL of saline evenly over 6 hours.\nWhat pump rate (in mL/hr) should be set?",
-    "Answer": "125 mL/hr",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "At Evergreen Mills, 9 candidates from Quality Assurance apply for a committee of 2 people (order does not matter).\nIn how many different ways can it be formed?",
-    "Answer": "36",
+    "Question": "At Meridian Solar, 7 candidates from Marketing apply for a delegation of 2 people (order does not matter).\nIn how many different ways can it be formed?",
+    "Answer": "21",
     "Type": "Combinatorics"
   },
   {
-    "Question": "In how many distinct ways can 4 distinct books be arranged in a single row on display?",
-    "Answer": "24",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "In what ratio must a 20% acid solution be mixed with a 45% acid solution to obtain a 26% acid solution?",
-    "Answer": "19:6",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "A bag has 4 red, 5 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
-    "Answer": "2/11",
-    "Type": "Probability"
-  },
-  {
-    "Question": "A patient weighs 40 kg and is prescribed 2 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
-    "Answer": "160 mg",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "A bag has 3 red, 3 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
-    "Answer": "2/11",
-    "Type": "Probability"
-  },
-  {
-    "Question": "In what ratio must a 30% acid solution be mixed with a 50% acid solution to obtain a 36% acid solution?",
-    "Answer": "7:3",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "Olivia can complete a project in 12 days, and Aanya can complete it in 20 days.\nWorking together, how long will they take?",
-    "Answer": "7.5 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Five friends (Dev, Lucas, Sofia, Vikram, Yusuf) sit in a single row left-to-right:\n• Sofia sits at the far left end.\n• Vikram sits directly in the middle.\n• Lucas sits immediately to the right of Sofia.\n• Dev sits at the far right end.\n\nWho sits in the middle?",
-    "Answer": "Vikram",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "Assertion (A): The product of two negative numbers is negative.\n\nReason (R): Multiplying by −1 reverses sign on the number line.",
-    "Answer": "A is false, but R is true",
-    "Type": "Assertion & Reason"
-  },
-  {
-    "Question": "Assertion (A): A triangle with sides 3, 4, and 5 is right-angled.\n\nReason (R): 3² + 4² equals 5².",
-    "Answer": "Both A and R are true, and R explains A",
-    "Type": "Assertion & Reason"
-  },
-  {
-    "Question": "7 finalists compete at the farmers market.\nIn how many distinct ways can 1st and 2nd prizes be awarded?",
-    "Answer": "42",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "A tripod at Meridian Solar has marked price 38. The shop offers 10% off, then an extra 15% off on the reduced price. If the cost price is 24, what is the profit?",
-    "Answer": "₹ 5.07",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "farmers market contains a solution with 61% salt, and airport terminal contains one with 32% salt. To obtain a mixture with 36% salt, in what ratio should you mix the 61% solution (farmers market) with the 32% solution (airport terminal)? (Give ratio as 61%:32%)",
-    "Answer": "25:4",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "Assertion (A): Increasing a price by 20% and then decreasing it by 20% lowers the price.\n\nReason (R): The 20% decrease is applied to the larger, already-increased price.",
-    "Answer": "Both A and R are true, and R explains A",
-    "Type": "Assertion & Reason"
-  },
-  {
-    "Question": "A boat travels 78 km downstream in 3 hours.\nIf the river current is 4 km/h, what is the boat's speed upstream?",
-    "Answer": "18 km/h",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Sofia − Sophia − Shreya\", how is Sofia related to Shreya?",
-    "Answer": "Maternal Grandmother",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "A bag has 6 red, 3 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
-    "Answer": "3/55",
-    "Type": "Probability"
-  },
-  {
-    "Question": "In what ratio must a 10% acid solution be mixed with a 70% acid solution to obtain a 45% acid solution?",
-    "Answer": "5:7",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "Define x ★ y = 2(x + y).\nWhat is (14 ★ 8) − 6?",
-    "Answer": "38",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "In what ratio must a 30% acid solution be mixed with a 65% acid solution to obtain a 47% acid solution?",
-    "Answer": "18:17",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "On a principal of €8000 at 10% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "€80",
-    "Type": "Finance"
-  },
-  {
-    "Question": "Units sold by department:\nQuality As | Q1: 120 | Q2: 100\nMarketing  | Q1:  70 | Q2:  90\nDesign     | Q1:  90 | Q2:  80\nLogistics  | Q1:  70 | Q2:  90\n\nWhat percentage of total Q2 units came from Logistics?",
-    "Answer": "25%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "An item is sold for ₹300 at a profit of 20%.\nWhat was its original cost price?",
-    "Answer": "₹250",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Amelia − Tanvi − Isabella\", how is Amelia related to Isabella?",
-    "Answer": "Maternal Grandmother",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "Assertion (A): Human arteries generally carry blood away from the heart.\n\nReason (R): Capillaries have thick muscular walls to pump blood.",
-    "Answer": "A is true, but R is false",
-    "Type": "Assertion & Reason"
-  },
-  {
-    "Question": "In Logistics, Dev, Siddharth, Vikram, Yusuf, Leo, Pooja, Sophia are eligible. How many ways can you select a committee of 4 members and then assign 3 distinct awards among them?",
-    "Answer": "840",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Ishita − Chloe ÷ Lucas\", how is Ishita related to Lucas?",
-    "Answer": "Mother",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "A 180 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 105 m platform?",
-    "Answer": "19 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Units sold by department:\nProduct    | Q1:  40 | Q2:  50\nQuality As | Q1:  70 | Q2: 110\nDesign     | Q1: 110 | Q2: 120\nLogistics  | Q1: 130 | Q2: 150\n\nWhat is the overall % change from Q1 total to Q2 total?",
-    "Answer": "22.9%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "In what ratio must a 20% acid solution be mixed with a 45% acid solution to obtain a 34% acid solution?",
-    "Answer": "11:14",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "Statements:\n1. All metals are conductors.\n2. No conductors are solids.\n\nConclusions:\nI. No metals are solids.\nII. Some solids are metals.",
+    "Question": "Statements:\n1. All architects are designers.\n2. No designers are planners.\n\nConclusions:\nI. No architects are planners.\nII. Some planners are architects.",
     "Answer": "Only I follows",
     "Type": "Syllogisms"
   },
   {
-    "Question": "A boat travels 50 km downstream in 2 hours.\nIf the river current is 5 km/h, what is the boat's speed upstream?",
-    "Answer": "15 km/h",
-    "Type": "Motion"
-  },
-  {
-    "Question": "In Product, Arjun, Freya, Olivia, Aarav, Simran, Kabir, Pooja are eligible. How many ways can you select a committee of 3 members and then assign 3 distinct awards among them?",
+    "Question": "In Finance, Layla, Ethan, Sneha, Aarav, Meera, Leo, Diego are eligible. How many ways can you select a committee of 3 members and then assign 3 distinct awards among them?",
     "Answer": "210",
     "Type": "Combinatorics"
   },
   {
-    "Question": "Freya finishes a task in 16 days and Hana in 48 days.\nThey work together for 10 days, then Freya leaves.\nHow many MORE days does Hana need to finish?",
-    "Answer": "8 days",
-    "Type": "Time & Work"
+    "Question": "Six friends (Amelia, Ananya, Kavya, Maya, Sophia, Yusuf) sit around a circular table facing the center:\n• Yusuf sits directly opposite Sophia.\n• Maya sits immediately to the right of Yusuf.\n• Amelia sits immediately to the left of Yusuf.\n• Ananya sits directly opposite Amelia.\n• Kavya sits between Sophia and Amelia.\n\nWho sits directly opposite Maya?",
+    "Answer": "Kavya",
+    "Type": "Logical Deduction"
   },
   {
-    "Question": "A clinician must infuse 600 mL of saline evenly over 6 hours.\nWhat pump rate (in mL/hr) should be set?",
-    "Answer": "100 mL/hr",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "Pooja finishes a task in 20 days and Omar in 30 days.\nThey work together for 10 days, then Pooja leaves.\nHow many MORE days does Omar need to finish?",
-    "Answer": "5 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Amara − Simran − Tariq\", how is Amara related to Tariq?",
-    "Answer": "Maternal Grandmother",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "In Quality Assurance, Ishita, Aanya, Elena, Siddharth, Sophia, Hana, Freya are eligible. How many ways can you select a committee of 4 members and then assign 3 distinct awards among them?",
-    "Answer": "840",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Assertion (A): Human red blood cells lack a nucleus at maturity.\n\nReason (R): Enzymes act as biological catalysts.",
-    "Answer": "Both A and R are true, but R does not explain A",
+    "Question": "Assertion (A): Every integer divisible by 6 is divisible by both 2 and 3.\n\nReason (R): 6 = 2 × 3, where 2 and 3 are coprime.",
+    "Answer": "Both A and R are true, and R explains A",
     "Type": "Assertion & Reason"
   },
   {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Rohan + Kabir × Tanvi\", how is Rohan related to Tanvi?",
-    "Answer": "Father",
+    "Question": "Six friends (Amara, Ethan, Hannah, Neha, Tariq, Wei) sit around a circular table facing the center:\n• Amara sits directly opposite Hannah.\n• Neha sits immediately to the right of Amara.\n• Ethan sits immediately to the left of Amara.\n• Tariq sits directly opposite Ethan.\n• Wei sits between Hannah and Ethan.\n\nWho sits immediately between Neha and Hannah?",
+    "Answer": "Tariq",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Ethan × Amara − Daniel\", how is Ethan related to Daniel?",
+    "Answer": "Maternal Uncle",
     "Type": "Blood Relations"
   },
   {
-    "Question": "If x ★ y = x×y + 3, evaluate:\n(11 ★ 3) + 5",
-    "Answer": "41",
+    "Question": "If x ⊕ y = x² − y², what is the value of 10 ⊕ 8?",
+    "Answer": "36",
     "Type": "Verbal Reasoning"
   },
   {
-    "Question": "A 240 m train travels at 36 km/h.\nHow many seconds does it take to completely cross a 90 m platform?",
-    "Answer": "33 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "On a principal of $10000 at 15% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "$225",
-    "Type": "Finance"
-  },
-  {
-    "Question": "A bag has 5 red, 6 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
-    "Answer": "1/78",
+    "Question": "A bag has 6 red, 5 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+    "Answer": "2/21",
     "Type": "Probability"
   },
   {
-    "Question": "In Quality Assurance, Manish, Maya, Neha, Mei, Meera, Sneha, Hana are eligible. How many ways can you select a committee of 5 members and then assign 3 distinct awards among them?",
-    "Answer": "1260",
-    "Type": "Combinatorics"
+    "Question": "In what ratio must a 15% acid solution be mixed with a 75% acid solution to obtain a 69% acid solution?",
+    "Answer": "1:9",
+    "Type": "Mixtures"
   },
   {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Tanvi − Riya ÷ Rahul\", how is Tanvi related to Rahul?",
-    "Answer": "Mother",
-    "Type": "Blood Relations"
+    "Question": "In what ratio must a 20% acid solution be mixed with a 60% acid solution to obtain a 25% acid solution?",
+    "Answer": "7:1",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "Statements:\n1. All squares are rectangles.\n2. All rectangles are polygons.\n\nConclusions:\nI. All squares are polygons.\nII. All polygons are squares.",
+    "Answer": "Only I follows",
+    "Type": "Syllogisms"
+  },
+  {
+    "Question": "On a principal of £10000 at 10% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "£100",
+    "Type": "Finance"
+  },
+  {
+    "Question": "Statements:\n1. Some architects are designers.\n2. No designers are planners.\n\nConclusions:\nI. All architects are planners.\nII. Some architects are not planners.",
+    "Answer": "Only II follows",
+    "Type": "Syllogisms"
+  },
+  {
+    "Question": "An item is sold for £480 at a profit of 20%.\nWhat was its original cost price?",
+    "Answer": "£400",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "Units sold by department:\nResearch   | Q1: 120 | Q2: 130\nMarketing  | Q1: 120 | Q2: 100\nQuality As | Q1:  90 | Q2: 130\nDesign     | Q1:  80 | Q2:  90\n\nWhat is the overall % change from Q1 total to Q2 total?",
+    "Answer": "9.8%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Six friends (Amara, Lucas, Mei, Rohan, Simran, Zara) sit around a circular table facing the center:\n• Simran sits directly opposite Lucas.\n• Amara sits immediately to the right of Simran.\n• Rohan sits immediately to the left of Simran.\n• Zara sits directly opposite Rohan.\n• Mei sits between Lucas and Rohan.\n\nWho sits immediately between Amara and Lucas?",
+    "Answer": "Zara",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "A boat travels 100 km downstream in 4 hours.\nIf the river current is 2 km/h, what is the boat's speed upstream?",
+    "Answer": "21 km/h",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Six friends (Aarav, Amelia, Arjun, Diya, Nandini, Noah) sit around a circular table facing the center:\n• Noah sits directly opposite Arjun.\n• Nandini sits immediately to the right of Noah.\n• Aarav sits immediately to the left of Noah.\n• Amelia sits directly opposite Aarav.\n• Diya sits between Arjun and Aarav.\n\nWho sits immediately to the right of Arjun?",
+    "Answer": "Diya",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "Five friends (Aarav, Aditya, Isabella, Kenji, Neha) sit in a single row left-to-right:\n• Kenji sits at the far left end.\n• Aarav sits directly in the middle.\n• Neha sits immediately to the right of Kenji.\n• Aditya sits at the far right end.\n\nWho sits in the middle?",
+    "Answer": "Aarav",
+    "Type": "Logical Deduction"
   },
   {
     "Question": "Assertion (A): The square root of 2 cannot be written as p/q with integers p, q (q≠0).\n\nReason (R): No integer square is equal to twice another integer square.",
@@ -600,63 +160,308 @@
     "Type": "Assertion & Reason"
   },
   {
-    "Question": "Daniel invests 3703 at 6% per annum. What is the difference between compound and simple interest after 2 years?",
-    "Answer": "£13.33",
-    "Type": "Finance"
+    "Question": "Statements:\n1. All roses are flowers.\n2. No flowers are plants.\n\nConclusions:\nI. No roses are plants.\nII. Some plants are roses.",
+    "Answer": "Only I follows",
+    "Type": "Syllogisms"
   },
   {
-    "Question": "Define x ⊕ y = 2(x + y).\nWhat is (7 ⊕ 5) − 5?",
-    "Answer": "19",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "A bag has 6 red, 6 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
-    "Answer": "1/91",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Units sold by department:\nResearch   | Q1:  80 | Q2: 110\nQuality As | Q1: 100 | Q2: 120\nOperations | Q1: 150 | Q2: 160\nLogistics  | Q1: 100 | Q2: 130\n\nWhat is the simplified Q2 ratio of Quality Assurance to Operations?",
-    "Answer": "3:4",
+    "Question": "Units sold by department:\nDesign     | Q1:  50 | Q2:  90\nFinance    | Q1:  70 | Q2:  90\nOperations | Q1: 120 | Q2: 130\nLogistics  | Q1:  90 | Q2:  80\n\nWhat percentage of total Q2 units came from Design?",
+    "Answer": "23.1%",
     "Type": "Data Interpretation"
   },
   {
-    "Question": "Shreya and Vikram are carpenter tasked with assembling desks for Nairobi Public Library. They start together, but after 3 days, Vikram leaves. Shreya alone completes the rest in 3.55 days. If Shreya alone can finish in 9 days and Vikram in 11 days, how many days did the whole job take?",
-    "Answer": "6.55 days",
-    "Type": "Time & Work"
+    "Question": "Assertion (A): A fair coin flipped twice has probability 1/4 of giving two heads.\n\nReason (R): The two coin flips are dependent events.",
+    "Answer": "A is true, but R is false",
+    "Type": "Assertion & Reason"
   },
   {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Mateo + Diego × Aditya\", how is Mateo related to Aditya?",
-    "Answer": "Father",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "In what ratio must a 30% acid solution be mixed with a 65% acid solution to obtain a 54% acid solution?",
-    "Answer": "11:24",
+    "Question": "cafe contains a solution with 56% sugar, and campus contains one with 31% sugar. To obtain a mixture with 37% sugar, in what ratio should you mix the 56% solution (cafe) with the 31% solution (campus)? (Give ratio as 56%:31%)",
+    "Answer": "19:6",
     "Type": "Mixtures"
   },
   {
-    "Question": "Units sold by department:\nQuality As | Q1: 160 | Q2: 190\nEngineerin | Q1: 120 | Q2: 110\nFinance    | Q1: 150 | Q2: 130\nMarketing  | Q1: 130 | Q2: 120\n\nWhat is the simplified Q2 ratio of Engineering to Quality Assurance?",
-    "Answer": "11:19",
-    "Type": "Data Interpretation"
+    "Question": "Two fair six-sided dice are rolled together.\nWhat is the probability that their sum is at least 8?",
+    "Answer": "5/12",
+    "Type": "Probability"
   },
   {
-    "Question": "Six friends (Aanya, Diya, Emma, Noah, Sneha, Sofia) sit around a circular table facing the center:\n• Noah sits directly opposite Sneha.\n• Aanya sits immediately to the right of Noah.\n• Sofia sits immediately to the left of Noah.\n• Diya sits directly opposite Sofia.\n• Emma sits between Sneha and Sofia.\n\nWho sits immediately to the right of Sneha?",
-    "Answer": "Emma",
+    "Question": "Assertion (A): Human red blood cells lack a nucleus at maturity.\n\nReason (R): Enzymes act as biological catalysts.",
+    "Answer": "Both A and R are true, but R does not explain A",
+    "Type": "Assertion & Reason"
+  },
+  {
+    "Question": "Five friends (Ananya, Ji-Hoon, Rohan, Sofia, Sophia) sit in a single row left-to-right:\n• Ananya sits at the far left end.\n• Ji-Hoon sits directly in the middle.\n• Sofia sits immediately to the right of Ananya.\n• Sophia sits at the far right end.\n\nWho sits in the middle?",
+    "Answer": "Ji-Hoon",
     "Type": "Logical Deduction"
   },
   {
-    "Question": "Leo invests 5384 at 8% per annum. What is the difference between compound and simple interest after 2 years?",
-    "Answer": "£34.46",
+    "Question": "Units sold by department:\nDesign     | Q1: 130 | Q2: 120\nLogistics  | Q1:  90 | Q2:  80\nQuality As | Q1: 140 | Q2: 120\nCustomer S | Q1: 140 | Q2: 180\n\nWhat is the simplified Q2 ratio of Quality Assurance to Logistics?",
+    "Answer": "3:2",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "In Marketing, Yusuf, Kavya, Priya, Sofia, Layla, Neha, Nadia are eligible. How many ways can you select a committee of 4 members and then assign 3 distinct awards among them?",
+    "Answer": "840",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Units sold by department:\nProduct    | Q1: 140 | Q2: 160\nOperations | Q1:  40 | Q2:  80\nDesign     | Q1: 110 | Q2: 150\nMarketing  | Q1: 140 | Q2: 180\n\nWhat is the overall % change from Q1 total to Q2 total?",
+    "Answer": "32.6%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Wei invests 4670 at 13% per annum. What is the difference between compound and simple interest after 2 years?",
+    "Answer": "$78.92",
     "Type": "Finance"
   },
   {
-    "Question": "An item is sold for £260 at a profit of 30%.\nWhat was its original cost price?",
-    "Answer": "£200",
+    "Question": "If x ⊕ y = x² − y², what is the value of 12 ⊕ 2?",
+    "Answer": "140",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "On a principal of €4000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "€10",
+    "Type": "Finance"
+  },
+  {
+    "Question": "In what ratio must a 30% acid solution be mixed with a 60% acid solution to obtain a 44% acid solution?",
+    "Answer": "8:7",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "If x ⊕ y = x² − y², what is the value of 13 ⊕ 4?",
+    "Answer": "153",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "On a principal of ₹562949953421312000 at 8% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "₹3602879701896397",
+    "Type": "Finance"
+  },
+  {
+    "Question": "Sofia finishes a task in 24 days and Kenji in 40 days.\nThey work together for 9 days, then Sofia leaves.\nHow many MORE days does Kenji need to finish?",
+    "Answer": "16 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Units sold by department:\nProduct    | Q1: 160 | Q2: 180\nEngineerin | Q1:  60 | Q2:  90\nDesign     | Q1: 130 | Q2: 160\nLogistics  | Q1: 140 | Q2: 130\n\nWhat is the simplified Q2 ratio of Engineering to Product?",
+    "Answer": "1:2",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "8 finalists compete at the workshop.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
+    "Answer": "336",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Assertion (A): Doubling the edge length of a cube makes its volume 8 times larger.\n\nReason (R): Volume of a cube scales as edge length cubed (s³).",
+    "Answer": "Both A and R are true, and R explains A",
+    "Type": "Assertion & Reason"
+  },
+  {
+    "Question": "Assertion (A): If x² = 25, then x must equal 5.\n\nReason (R): Both 5² and (−5)² equal 25.",
+    "Answer": "A is false, but R is true",
+    "Type": "Assertion & Reason"
+  },
+  {
+    "Question": "Define x ★ y = 2(x + y).\nWhat is (12 ★ 4) − 4?",
+    "Answer": "28",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "A bag has 6 red, 6 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
+    "Answer": "1/7",
+    "Type": "Probability"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Olivia ÷ Sophia − Shreya\", how is Olivia related to Shreya?",
+    "Answer": "Maternal Aunt",
+    "Type": "Blood Relations"
+  },
+  {
+    "Question": "A bag has 3 red, 4 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+    "Answer": "1/36",
+    "Type": "Probability"
+  },
+  {
+    "Question": "Units sold by department:\nProduct    | Q1:  60 | Q2:  70\nEngineerin | Q1: 120 | Q2: 110\nMarketing  | Q1: 150 | Q2: 160\nFinance    | Q1:  80 | Q2: 120\n\nWhat percentage of total Q2 units came from Product?",
+    "Answer": "15.2%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "A desk lamp at Pinnacle Instruments has marked price 27. The shop offers 15% off, then an extra 10% off on the reduced price. If the cost price is 19, what is the profit?",
+    "Answer": "₹ 1.66",
     "Type": "Commercial Math"
   },
   {
-    "Question": "On a principal of £2000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "£5",
+    "Question": "Kenji can complete a project in 18 days, and Tariq can complete it in 36 days.\nWorking together, how long will they take?",
+    "Answer": "12 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Noah and Rohan are librarian tasked with setting up lights for an event at Stockholm Hall. They start together, but after 4 days, Rohan leaves. Noah alone completes the rest in 6.26 days. If Noah alone can finish in 13 days and Rohan in 19 days, how many days did the whole job take?",
+    "Answer": "10.26 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "A bag has 5 red, 4 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+    "Answer": "6/55",
+    "Type": "Probability"
+  },
+  {
+    "Question": "Six friends (Chloe, Jonas, Mei, Nandini, Simran, Tessa) sit around a circular table facing the center:\n• Tessa sits directly opposite Simran.\n• Jonas sits immediately to the right of Tessa.\n• Mei sits immediately to the left of Tessa.\n• Nandini sits directly opposite Mei.\n• Chloe sits between Simran and Mei.\n\nWho sits directly opposite Jonas?",
+    "Answer": "Chloe",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "A patient weighs 80 kg and is prescribed 8 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
+    "Answer": "1280 mg",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "Assertion (A): A triangle with sides 3, 4, and 5 is right-angled.\n\nReason (R): 3² + 4² equals 5².",
+    "Answer": "Both A and R are true, and R explains A",
+    "Type": "Assertion & Reason"
+  },
+  {
+    "Question": "Units sold by department:\nDesign     | Q1: 120 | Q2: 160\nQuality As | Q1: 160 | Q2: 180\nCustomer S | Q1: 120 | Q2: 150\nEngineerin | Q1:  90 | Q2: 110\n\nWhat is the simplified Q2 ratio of Design to Quality Assurance?",
+    "Answer": "8:9",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Statements:\n1. Some squares are rectangles.\n2. No rectangles are polygons.\n\nConclusions:\nI. All squares are polygons.\nII. Some squares are not polygons.",
+    "Answer": "Only II follows",
+    "Type": "Syllogisms"
+  },
+  {
+    "Question": "Units sold by department:\nLogistics  | Q1: 130 | Q2: 160\nEngineerin | Q1:  50 | Q2:  70\nResearch   | Q1:  60 | Q2:  70\nMarketing  | Q1:  80 | Q2: 110\n\nWhat is the overall % change from Q1 total to Q2 total?",
+    "Answer": "28.1%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "9 finalists compete at the bookshop.\nIn how many distinct ways can 1st and 2nd prizes be awarded?",
+    "Answer": "72",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Define x ★ y = 2(x + y).\nWhat is (15 ★ 6) − 3?",
+    "Answer": "39",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "Out of 400 patients screened, 25% actually have a condition.\nA test with 95% sensitivity is used.\nHow many affected patients test POSITIVE?",
+    "Answer": "95",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "Layla can complete a project in 12 days, and Freya can complete it in 18 days.\nWorking together, how long will they take?",
+    "Answer": "7.2 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "On a principal of €20000 at 10% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "€200",
+    "Type": "Finance"
+  },
+  {
+    "Question": "A boat travels 36 km downstream in 2 hours.\nIf the river current is 2 km/h, what is the boat's speed upstream?",
+    "Answer": "14 km/h",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Six friends (Benjamin, Hana, Ji-Hoon, Noah, Pooja, Sophia) sit around a circular table facing the center:\n• Hana sits directly opposite Benjamin.\n• Ji-Hoon sits immediately to the right of Hana.\n• Noah sits immediately to the left of Hana.\n• Sophia sits directly opposite Noah.\n• Pooja sits between Benjamin and Noah.\n\nWho sits directly opposite Ji-Hoon?",
+    "Answer": "Pooja",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "In Marketing, Freya, Jonas, Wei, Tanvi, Sneha, Ishita, Karan are eligible. How many ways can you select a committee of 5 members and then assign 3 distinct awards among them?",
+    "Answer": "1260",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "If x ★ y = x×y + 2, evaluate:\n(15 ★ 6) + 3",
+    "Answer": "95",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "On a principal of ₹10000 at 8% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "₹64",
+    "Type": "Finance"
+  },
+  {
+    "Question": "On a principal of $2000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "$5",
+    "Type": "Finance"
+  },
+  {
+    "Question": "Units sold by department:\nDesign     | Q1: 130 | Q2: 150\nLogistics  | Q1:  80 | Q2:  60\nCustomer S | Q1:  60 | Q2: 100\nFinance    | Q1: 120 | Q2: 140\n\nWhat is the simplified Q2 ratio of Customer Support to Finance?",
+    "Answer": "5:7",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "If x ★ y = x×y + 4, evaluate:\n(14 ★ 6) + 5",
+    "Answer": "93",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "A 120 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 90 m platform?",
+    "Answer": "14 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "A 200 m train travels at 43 km/h.\nHow many seconds does it take to completely cross a 112 m platform?",
+    "Answer": "26 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Units sold by department:\nResearch   | Q1: 160 | Q2: 170\nCustomer S | Q1: 150 | Q2: 160\nLogistics  | Q1:  90 | Q2: 100\nMarketing  | Q1: 140 | Q2: 180\n\nWhat is the simplified Q2 ratio of Logistics to Customer Support?",
+    "Answer": "5:8",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Kofi finishes a task in 10 days and Liam in 15 days.\nThey work together for 2 days, then Kofi leaves.\nHow many MORE days does Liam need to finish?",
+    "Answer": "10 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Units sold by department:\nQuality As | Q1:  40 | Q2:  30\nDesign     | Q1:  50 | Q2:  90\nOperations | Q1: 140 | Q2: 160\nLogistics  | Q1: 120 | Q2: 160\n\nWhat percentage of total Q2 units came from Logistics?",
+    "Answer": "36.4%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Assertion (A): A leap year always occurs every 4 years without exception.\n\nReason (R): Century years not divisible by 400 (like 1900) are not leap years.",
+    "Answer": "A is false, but R is true",
+    "Type": "Assertion & Reason"
+  },
+  {
+    "Question": "A umbrella at Harborview Tech has marked price 17. The shop offers 16% off, then an extra 15% off on the reduced price. If the cost price is 13, what is the profit?",
+    "Answer": "-₹ 0.86",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "At Beacon Energy, 13 candidates from Design apply for a review panel of 3 people (order does not matter).\nIn how many different ways can it be formed?",
+    "Answer": "286",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "A clinician must infuse 1000 mL of saline evenly over 10 hours.\nWhat pump rate (in mL/hr) should be set?",
+    "Answer": "100 mL/hr",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "A 150 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 90 m platform?",
+    "Answer": "16 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "On a principal of ₹1000 at 20% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "₹40",
+    "Type": "Finance"
+  },
+  {
+    "Question": "On a principal of €15000 at 10% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "€150",
     "Type": "Finance"
   },
   {
@@ -665,144 +470,219 @@
     "Type": "Syllogisms"
   },
   {
+    "Question": "9 finalists compete at the print shop.\nIn how many distinct ways can 1st and 2nd prizes be awarded?",
+    "Answer": "72",
+    "Type": "Combinatorics"
+  },
+  {
     "Question": "Assertion (A): The sum of angles in a Euclidean triangle is 180°.\n\nReason (R): A triangle can have two obtuse angles.",
     "Answer": "A is true, but R is false",
     "Type": "Assertion & Reason"
   },
   {
-    "Question": "Statements:\n1. All roses are flowers.\n2. All flowers are plants.\n\nConclusions:\nI. All roses are plants.\nII. All plants are roses.",
-    "Answer": "Only I follows",
-    "Type": "Syllogisms"
+    "Question": "A patient weighs 50 kg and is prescribed 5 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
+    "Answer": "500 mg",
+    "Type": "Clinical Reasoning"
   },
   {
-    "Question": "A bag has 6 red, 5 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
-    "Answer": "15/91",
-    "Type": "Probability"
+    "Question": "A boat travels 104 km downstream in 4 hours.\nIf the river current is 2 km/h, what is the boat's speed upstream?",
+    "Answer": "22 km/h",
+    "Type": "Motion"
   },
   {
-    "Question": "Assertion (A): If x² = 25, then x must equal 5.\n\nReason (R): Both 5² and (−5)² equal 25.",
-    "Answer": "A is false, but R is true",
-    "Type": "Assertion & Reason"
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Sneha − Farah − Vikram\", how is Sneha related to Vikram?",
+    "Answer": "Maternal Grandmother",
+    "Type": "Blood Relations"
   },
   {
-    "Question": "A bag has 4 red, 4 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
-    "Answer": "3/55",
-    "Type": "Probability"
+    "Question": "Out of 500 patients screened, 25% actually have a condition.\nA test with 90% sensitivity is used.\nHow many affected patients test POSITIVE?",
+    "Answer": "112",
+    "Type": "Clinical Reasoning"
   },
   {
-    "Question": "Define x ◆ y = 2(x + y).\nWhat is (5 ◆ 6) − 6?",
-    "Answer": "16",
+    "Question": "A clinician must infuse 1200 mL of saline evenly over 8 hours.\nWhat pump rate (in mL/hr) should be set?",
+    "Answer": "150 mL/hr",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "Out of 1000 patients screened, 5% actually have a condition.\nA test with 80% sensitivity is used.\nHow many affected patients test POSITIVE?",
+    "Answer": "40",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "If x ★ y = x² − y², what is the value of 12 ★ 7?",
+    "Answer": "95",
     "Type": "Verbal Reasoning"
   },
   {
-    "Question": "Assertion (A): The sum of the interior angles of a hexagon is 720°.\n\nReason (R): An n-sided polygon has interior angle sum (n − 2) × 180°.",
-    "Answer": "Both A and R are true, and R explains A",
+    "Question": "Six friends (Chloe, Daniel, Diego, Min-Jun, Olivia, Rahul) sit around a circular table facing the center:\n• Min-Jun sits directly opposite Rahul.\n• Chloe sits immediately to the right of Min-Jun.\n• Olivia sits immediately to the left of Min-Jun.\n• Diego sits directly opposite Olivia.\n• Daniel sits between Rahul and Olivia.\n\nWho sits immediately to the left of Diego?",
+    "Answer": "Rahul",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "Define x ⊕ y = 2(x + y).\nWhat is (11 ⊕ 8) − 6?",
+    "Answer": "32",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "A 200 m train travels at 43 km/h.\nHow many seconds does it take to completely cross a 64 m platform?",
+    "Answer": "22 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "A patient weighs 70 kg and is prescribed 2 mg/kg per dose (single dose).\nWhat is the total medication administered per day?",
+    "Answer": "140 mg",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "campus contains a solution with 53% sugar, and cafe contains one with 35% sugar. To obtain a mixture with 40% sugar, in what ratio should you mix the 53% solution (campus) with the 35% solution (cafe)? (Give ratio as 53%:35%)",
+    "Answer": "13:5",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "A patient weighs 75 kg and is prescribed 10 mg/kg per dose (3 doses total/day).\nWhat is the total medication administered per day?",
+    "Answer": "2250 mg",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "Define x ★ y = 2(x + y).\nWhat is (5 ★ 2) − 2?",
+    "Answer": "12",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "A boat travels 108 km downstream in 4 hours.\nIf the river current is 5 km/h, what is the boat's speed upstream?",
+    "Answer": "17 km/h",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Two fair six-sided dice are rolled together.\nWhat is the probability that their sum is at least 9?",
+    "Answer": "5/18",
+    "Type": "Probability"
+  },
+  {
+    "Question": "In what ratio must a 30% acid solution be mixed with a 45% acid solution to obtain a 38% acid solution?",
+    "Answer": "7:8",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "Assertion (A): The probability of rolling a 7 on one standard die is 0.\n\nReason (R): The median of {2, 4, 6} is 4.",
+    "Answer": "Both A and R are true, but R does not explain A",
     "Type": "Assertion & Reason"
   },
   {
-    "Question": "Statements:\n1. All sedans are cars.\n2. All cars are vehicles.\n\nConclusions:\nI. All sedans are vehicles.\nII. All vehicles are sedans.",
-    "Answer": "Only I follows",
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Tessa ÷ Dev + Marco\", how is Tessa related to Marco?",
+    "Answer": "Paternal Aunt",
+    "Type": "Blood Relations"
+  },
+  {
+    "Question": "On a principal of ₹4000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "₹10",
+    "Type": "Finance"
+  },
+  {
+    "Question": "A clinician must infuse 1500 mL of saline evenly over 2 hours.\nWhat pump rate (in mL/hr) should be set?",
+    "Answer": "750 mL/hr",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Liam × Dev + Suresh\", how is Liam related to Suresh?",
+    "Answer": "Paternal Uncle",
+    "Type": "Blood Relations"
+  },
+  {
+    "Question": "If x ⊕ y = x² − y², what is the value of 6 ⊕ 4?",
+    "Answer": "20",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "Tariq can complete a project in 12 days, and Isabella can complete it in 18 days.\nWorking together, how long will they take?",
+    "Answer": "7.2 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Diya ÷ Samuel + Lucas\", how is Diya related to Lucas?",
+    "Answer": "Paternal Aunt",
+    "Type": "Blood Relations"
+  },
+  {
+    "Question": "Emma can complete a project in 18 days, and Varun can complete it in 36 days.\nWorking together, how long will they take?",
+    "Answer": "12 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "On a principal of $562949953421312000 at 12% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "$8106479329266893",
+    "Type": "Finance"
+  },
+  {
+    "Question": "Statements:\n1. Some doctors are graduates.\n2. No graduates are professionals.\n\nConclusions:\nI. All doctors are professionals.\nII. Some doctors are not professionals.",
+    "Answer": "Only II follows",
     "Type": "Syllogisms"
   },
   {
-    "Question": "Statements:\n1. All squares are rectangles.\n2. All rectangles are polygons.\n\nConclusions:\nI. All squares are polygons.\nII. All polygons are squares.",
-    "Answer": "Only I follows",
-    "Type": "Syllogisms"
+    "Question": "Out of 200 patients screened, 5% actually have a condition.\nA test with 80% sensitivity is used.\nHow many affected patients test POSITIVE?",
+    "Answer": "8",
+    "Type": "Clinical Reasoning"
   },
   {
-    "Question": "Statements:\n1. All squares are rectangles.\n2. No rectangles are polygons.\n\nConclusions:\nI. No squares are polygons.\nII. Some polygons are squares.",
-    "Answer": "Only I follows",
-    "Type": "Syllogisms"
+    "Question": "Define x ◆ y = 2(x + y).\nWhat is (5 ◆ 2) − 3?",
+    "Answer": "11",
+    "Type": "Verbal Reasoning"
   },
   {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Elena − Amara ÷ Suresh\", how is Elena related to Suresh?",
+    "Question": "On a principal of €5000 at 10% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "€50",
+    "Type": "Finance"
+  },
+  {
+    "Question": "On a principal of £2000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "£5",
+    "Type": "Finance"
+  },
+  {
+    "Question": "Six friends (Aditya, Amelia, Hana, Meera, Tariq, Yusuf) sit around a circular table facing the center:\n• Hana sits directly opposite Yusuf.\n• Meera sits immediately to the right of Hana.\n• Aditya sits immediately to the left of Hana.\n• Tariq sits directly opposite Aditya.\n• Amelia sits between Yusuf and Aditya.\n\nWho sits immediately to the right of Yusuf?",
+    "Answer": "Amelia",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "Six friends (Elena, Ethan, Hana, Mateo, Nikhil, Tariq) sit around a circular table facing the center:\n• Nikhil sits directly opposite Elena.\n• Ethan sits immediately to the right of Nikhil.\n• Hana sits immediately to the left of Nikhil.\n• Tariq sits directly opposite Hana.\n• Mateo sits between Elena and Hana.\n\nWho sits immediately to the right of Elena?",
+    "Answer": "Mateo",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Chloe − Olivia ÷ Elena\", how is Chloe related to Elena?",
     "Answer": "Mother",
     "Type": "Blood Relations"
   },
   {
-    "Question": "Samuel and Neha are pharmacist tasked with cleaning the auditorium of Boston College. They start together, but after 5 days, Neha leaves. Samuel alone completes the rest in 4.9 days. If Samuel alone can finish in 13 days and Neha in 21 days, how many days did the whole job take?",
-    "Answer": "9.9 days",
-    "Type": "Time & Work"
+    "Question": "If x ⊕ y = x² − y², what is the value of 6 ⊕ 2?",
+    "Answer": "32",
+    "Type": "Verbal Reasoning"
   },
   {
-    "Question": "A boat travels 72 km downstream in 4 hours.\nIf the river current is 6 km/h, what is the boat's speed upstream?",
-    "Answer": "6 km/h",
-    "Type": "Motion"
-  },
-  {
-    "Question": "A bag has 3 red, 3 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
-    "Answer": "1/12",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Units sold by department:\nEngineerin | Q1:  80 | Q2:  90\nDesign     | Q1: 100 | Q2: 140\nCustomer S | Q1:  60 | Q2: 100\nMarketing  | Q1:  40 | Q2:  60\n\nWhat percentage of total Q2 units came from Marketing?",
-    "Answer": "15.4%",
+    "Question": "Units sold by department:\nFinance    | Q1:  60 | Q2:  40\nResearch   | Q1:  70 | Q2:  90\nQuality As | Q1:  70 | Q2: 110\nEngineerin | Q1:  40 | Q2:  80\n\nWhat is the overall % change from Q1 total to Q2 total?",
+    "Answer": "33.3%",
     "Type": "Data Interpretation"
   },
   {
-    "Question": "Statements:\n1. All doctors are graduates.\n2. All graduates are professionals.\n\nConclusions:\nI. All doctors are professionals.\nII. All professionals are doctors.",
-    "Answer": "Only I follows",
-    "Type": "Syllogisms"
-  },
-  {
-    "Question": "On a principal of ₹10000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "₹25",
-    "Type": "Finance"
-  },
-  {
-    "Question": "A backpack at Northstar Logistics has marked price 33. The shop offers 17% off, then an extra 7% off on the reduced price. If the cost price is 24, what is the profit?",
-    "Answer": "₹ 1.47",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "At Horizon Freight, 8 candidates from Engineering apply for a delegation of 4 people (order does not matter).\nIn how many different ways can it be formed?",
-    "Answer": "70",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Diya and Freya are farmer tasked with decorating the main hall in Nairobi. They start together, but after 2 days, Freya leaves. Diya alone completes the rest in 4.77 days. If Diya alone can finish in 8 days and Freya in 13 days, how many days did the whole job take?",
-    "Answer": "6.77 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "A clinician must infuse 1200 mL of saline evenly over 3 hours.\nWhat pump rate (in mL/hr) should be set?",
-    "Answer": "400 mL/hr",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "On a principal of ₹5000 at 20% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "₹200",
-    "Type": "Finance"
-  },
-  {
-    "Question": "Manish finishes a task in 15 days and Maya in 30 days.\nThey work together for 3 days, then Manish leaves.\nHow many MORE days does Maya need to finish?",
-    "Answer": "21 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Diya invests 3911 at 6% per annum. What is the difference between compound and simple interest after 2 years?",
-    "Answer": "$14.08",
-    "Type": "Finance"
-  },
-  {
-    "Question": "Statements:\n1. Some novels are books.\n2. No books are publications.\n\nConclusions:\nI. All novels are publications.\nII. Some novels are not publications.",
-    "Answer": "Only II follows",
-    "Type": "Syllogisms"
-  },
-  {
-    "Question": "A retailer offers two successive discounts of 20% and 10%.\nWhat single equivalent discount percentage matches them?",
-    "Answer": "28%",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "Statements:\n1. Some roses are flowers.\n2. No flowers are plants.\n\nConclusions:\nI. All roses are plants.\nII. Some roses are not plants.",
-    "Answer": "Only II follows",
-    "Type": "Syllogisms"
-  },
-  {
-    "Question": "A bag has 4 red, 2 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
-    "Answer": "2/15",
+    "Question": "A bag has 5 red, 6 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+    "Answer": "2/35",
     "Type": "Probability"
+  },
+  {
+    "Question": "A 300 m train travels at 108 km/h.\nHow many seconds does it take to completely cross a 180 m platform?",
+    "Answer": "16 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "A bag has 4 red, 3 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+    "Answer": "6/55",
+    "Type": "Probability"
+  },
+  {
+    "Question": "A candle set at Summit Textiles has marked price 17. The shop offers 14% off, then an extra 9% off on the reduced price. If the cost price is 13, what is the profit?",
+    "Answer": "$ 0.3",
+    "Type": "Commercial Math"
   },
   {
     "Question": "Assertion (A): Water boils at 100°C at standard sea-level pressure.\n\nReason (R): At sea level, atmospheric pressure is 1 atm.",
@@ -810,9 +690,169 @@
     "Type": "Assertion & Reason"
   },
   {
-    "Question": "A 300 m train travels at 108 km/h.\nHow many seconds does it take to completely cross a 150 m platform?",
-    "Answer": "15 sec",
+    "Question": "Out of 400 patients screened, 10% actually have a condition.\nA test with 95% sensitivity is used.\nHow many affected patients test POSITIVE?",
+    "Answer": "38",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "An item is sold for ₹1320 at a profit of 10%.\nWhat was its original cost price?",
+    "Answer": "₹1200",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "8 finalists compete at the science lab.\nIn how many distinct ways can 1st and 2nd prizes be awarded?",
+    "Answer": "56",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "At Horizon Freight, 13 candidates from Product apply for a jury of 2 people (order does not matter).\nIn how many different ways can it be formed?",
+    "Answer": "78",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "A boat travels 40 km downstream in 2 hours.\nIf the river current is 6 km/h, what is the boat's speed upstream?",
+    "Answer": "8 km/h",
     "Type": "Motion"
+  },
+  {
+    "Question": "Two fair six-sided dice are rolled together.\nWhat is the probability that their sum is at least 10?",
+    "Answer": "1/6",
+    "Type": "Probability"
+  },
+  {
+    "Question": "Statements:\n1. All doctors are graduates.\n2. All graduates are professionals.\n\nConclusions:\nI. All doctors are professionals.\nII. All professionals are doctors.",
+    "Answer": "Only I follows",
+    "Type": "Syllogisms"
+  },
+  {
+    "Question": "In Quality Assurance, Ji-Hoon, Leo, Wei, Samuel, Rohan, Rishi, Aanya are eligible. How many ways can you select a committee of 4 members and then assign 3 distinct awards among them?",
+    "Answer": "840",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "A retailer offers two successive discounts of 25% and 20%.\nWhat single equivalent discount percentage matches them?",
+    "Answer": "40%",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "Units sold by department:\nLogistics  | Q1: 120 | Q2: 110\nEngineerin | Q1:  60 | Q2:  80\nMarketing  | Q1:  70 | Q2: 100\nCustomer S | Q1:  50 | Q2:  60\n\nWhat percentage of total Q2 units came from Engineering?",
+    "Answer": "22.9%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "bookshop contains a solution with 70% sugar, and airport terminal contains one with 27% sugar. To obtain a mixture with 39% sugar, in what ratio should you mix the 70% solution (bookshop) with the 27% solution (airport terminal)? (Give ratio as 70%:27%)",
+    "Answer": "31:12",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "A clinician must infuse 1500 mL of saline evenly over 6 hours.\nWhat pump rate (in mL/hr) should be set?",
+    "Answer": "250 mL/hr",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "Assertion (A): All prime numbers are odd.\n\nReason (R): 2 is the smallest prime number.",
+    "Answer": "A is false, but R is true",
+    "Type": "Assertion & Reason"
+  },
+  {
+    "Question": "Five friends (Freya, Jonas, Meera, Riya, Sneha) sit in a single row left-to-right:\n• Meera sits at the far left end.\n• Sneha sits directly in the middle.\n• Jonas sits immediately to the right of Meera.\n• Riya sits at the far right end.\n\nWho sits in the middle?",
+    "Answer": "Sneha",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "A wristwatch at Evergreen Mills has marked price 72. The shop offers 23% off, then an extra 13% off on the reduced price. If the cost price is 47, what is the profit?",
+    "Answer": "€ 1.23",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "A bag has 4 red, 5 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+    "Answer": "5/33",
+    "Type": "Probability"
+  },
+  {
+    "Question": "In what ratio must a 20% acid solution be mixed with a 65% acid solution to obtain a 28% acid solution?",
+    "Answer": "37:8",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "Units sold by department:\nQuality As | Q1:  60 | Q2:  50\nLogistics  | Q1: 100 | Q2:  80\nEngineerin | Q1:  70 | Q2:  90\nCustomer S | Q1: 150 | Q2: 180\n\nWhat is the simplified Q2 ratio of Quality Assurance to Customer Support?",
+    "Answer": "5:18",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "An item is sold for £460 at a profit of 15%.\nWhat was its original cost price?",
+    "Answer": "£400",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "Five friends (Aarav, Amara, Chloe, Daniel, Kenji) sit in a single row left-to-right:\n• Aarav sits at the far left end.\n• Daniel sits directly in the middle.\n• Amara sits immediately to the right of Aarav.\n• Kenji sits at the far right end.\n\nWho sits in the middle?",
+    "Answer": "Daniel",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "Ananya can complete a project in 18 days, and Aarav can complete it in 36 days.\nWorking together, how long will they take?",
+    "Answer": "12 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "In what ratio must a 30% acid solution be mixed with a 60% acid solution to obtain a 39% acid solution?",
+    "Answer": "7:3",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "At Evergreen Mills, 10 candidates from Engineering apply for a delegation of 2 people (order does not matter).\nIn how many different ways can it be formed?",
+    "Answer": "45",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "7 finalists compete at the clinic.\nIn how many distinct ways can 1st and 2nd prizes be awarded?",
+    "Answer": "42",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Leo × Liam + Aditya\", how is Leo related to Aditya?",
+    "Answer": "Paternal Uncle",
+    "Type": "Blood Relations"
+  },
+  {
+    "Question": "In what ratio must a 30% acid solution be mixed with a 65% acid solution to obtain a 42% acid solution?",
+    "Answer": "23:12",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Aarav × Karan + Lucas\", how is Aarav related to Lucas?",
+    "Answer": "Paternal Uncle",
+    "Type": "Blood Relations"
+  },
+  {
+    "Question": "An item is sold for £1000 at a profit of 25%.\nWhat was its original cost price?",
+    "Answer": "£800",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "A bag has 3 red, 2 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
+    "Answer": "1/12",
+    "Type": "Probability"
+  },
+  {
+    "Question": "If x ⊕ y = x² − y², what is the value of 14 ⊕ 10?",
+    "Answer": "96",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "In what ratio must a 25% acid solution be mixed with a 75% acid solution to obtain a 50% acid solution?",
+    "Answer": "1:1",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "Statements:\n1. All roses are flowers.\n2. All flowers are plants.\n\nConclusions:\nI. All roses are plants.\nII. All plants are roses.",
+    "Answer": "Only I follows",
+    "Type": "Syllogisms"
+  },
+  {
+    "Question": "Amelia and Min-Jun are engineer tasked with decorating the main hall in Boston. They start together, but after 3 days, Min-Jun leaves. Amelia alone completes the rest in 8.14 days. If Amelia alone can finish in 13 days and Min-Jun in 21 days, how many days did the whole job take?",
+    "Answer": "11.14 days",
+    "Type": "Time & Work"
   },
   {
     "Question": "A 300 m train travels at 43 km/h.\nHow many seconds does it take to completely cross a 96 m platform?",
@@ -820,14 +860,34 @@
     "Type": "Motion"
   },
   {
-    "Question": "In what ratio must a 25% acid solution be mixed with a 75% acid solution to obtain a 38% acid solution?",
-    "Answer": "37:13",
+    "Question": "In what ratio must a 20% acid solution be mixed with a 60% acid solution to obtain a 29% acid solution?",
+    "Answer": "31:9",
     "Type": "Mixtures"
   },
   {
-    "Question": "A retailer offers two successive discounts of 25% and 10%.\nWhat single equivalent discount percentage matches them?",
-    "Answer": "32.5%",
-    "Type": "Commercial Math"
+    "Question": "A patient weighs 75 kg and is prescribed 10 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
+    "Answer": "1500 mg",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "Statements:\n1. Some novels are books.\n2. No books are publications.\n\nConclusions:\nI. All novels are publications.\nII. Some novels are not publications.",
+    "Answer": "Only II follows",
+    "Type": "Syllogisms"
+  },
+  {
+    "Question": "Pooja can complete a project in 24 days, and Liam can complete it in 40 days.\nWorking together, how long will they take?",
+    "Answer": "15 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "In what ratio must a 25% acid solution be mixed with a 50% acid solution to obtain a 40% acid solution?",
+    "Answer": "2:3",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "On a principal of $20000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "$50",
+    "Type": "Finance"
   },
   {
     "Question": "Statements:\n1. All novels are books.\n2. No books are publications.\n\nConclusions:\nI. No novels are publications.\nII. Some publications are novels.",
@@ -835,144 +895,54 @@
     "Type": "Syllogisms"
   },
   {
-    "Question": "On a principal of £8000 at 10% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "£80",
-    "Type": "Finance"
+    "Question": "A 120 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 105 m platform?",
+    "Answer": "15 sec",
+    "Type": "Motion"
   },
   {
-    "Question": "Units sold by department:\nCustomer S | Q1: 120 | Q2: 130\nLogistics  | Q1:  40 | Q2:  20\nMarketing  | Q1: 130 | Q2: 170\nOperations | Q1: 110 | Q2: 100\n\nWhat percentage of total Q2 units came from Marketing?",
-    "Answer": "40.5%",
-    "Type": "Data Interpretation"
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Chloe ÷ Amara − Nadia\", how is Chloe related to Nadia?",
+    "Answer": "Maternal Aunt",
+    "Type": "Blood Relations"
   },
   {
-    "Question": "6 finalists compete at the greenhouse.\nIn how many distinct ways can 1st and 2nd prizes be awarded?",
-    "Answer": "30",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "If x ◆ y = x×y + 3, evaluate:\n(11 ◆ 6) + 4",
-    "Answer": "73",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "Six friends (Hana, Isabella, Neha, Nikhil, Siddharth, Tanvi) sit around a circular table facing the center:\n• Isabella sits directly opposite Nikhil.\n• Siddharth sits immediately to the right of Isabella.\n• Hana sits immediately to the left of Isabella.\n• Tanvi sits directly opposite Hana.\n• Neha sits between Nikhil and Hana.\n\nWho sits immediately to the right of Nikhil?",
-    "Answer": "Neha",
+    "Question": "Six friends (Daniel, Ishita, Kenji, Mei, Nandini, Rohan) sit around a circular table facing the center:\n• Ishita sits directly opposite Mei.\n• Kenji sits immediately to the right of Ishita.\n• Rohan sits immediately to the left of Ishita.\n• Daniel sits directly opposite Rohan.\n• Nandini sits between Mei and Rohan.\n\nWho sits directly opposite Kenji?",
+    "Answer": "Nandini",
     "Type": "Logical Deduction"
   },
   {
-    "Question": "Olivia invests 4062 at 14% per annum. What is the difference between compound and simple interest after 2 years?",
-    "Answer": "£79.62",
-    "Type": "Finance"
+    "Question": "An item is sold for €325 at a profit of 30%.\nWhat was its original cost price?",
+    "Answer": "€250",
+    "Type": "Commercial Math"
   },
   {
-    "Question": "Six friends (Hana, Ji-Hoon, Leo, Min-Jun, Neha, Priya) sit around a circular table facing the center:\n• Ji-Hoon sits directly opposite Hana.\n• Min-Jun sits immediately to the right of Ji-Hoon.\n• Neha sits immediately to the left of Ji-Hoon.\n• Leo sits directly opposite Neha.\n• Priya sits between Hana and Neha.\n\nWho sits immediately between Min-Jun and Hana?",
-    "Answer": "Leo",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "Out of 400 patients screened, 15% actually have a condition.\nA test with 95% sensitivity is used.\nHow many affected patients test POSITIVE?",
-    "Answer": "57",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "On a principal of £10000 at 8% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "£64",
-    "Type": "Finance"
-  },
-  {
-    "Question": "Emma invests 3115 at 12% per annum. What is the difference between compound and simple interest after 2 years?",
-    "Answer": "£44.86",
-    "Type": "Finance"
-  },
-  {
-    "Question": "6 finalists compete at the sports complex.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
-    "Answer": "120",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Units sold by department:\nCustomer S | Q1: 140 | Q2: 160\nMarketing  | Q1: 110 | Q2: 120\nFinance    | Q1: 130 | Q2: 170\nDesign     | Q1:  60 | Q2:  70\n\nWhat percentage of total Q2 units came from Customer Support?",
-    "Answer": "30.8%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Six friends (Freya, Hana, Ji-Hoon, Riya, Sophia, Yusuf) sit around a circular table facing the center:\n• Ji-Hoon sits directly opposite Hana.\n• Riya sits immediately to the right of Ji-Hoon.\n• Yusuf sits immediately to the left of Ji-Hoon.\n• Freya sits directly opposite Yusuf.\n• Sophia sits between Hana and Yusuf.\n\nWho sits immediately to the right of Hana?",
-    "Answer": "Sophia",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "A bag has 4 red, 2 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
-    "Answer": "1/55",
+    "Question": "A bag has 5 red, 5 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+    "Answer": "10/91",
     "Type": "Probability"
   },
   {
-    "Question": "Diego finishes a task in 24 days and Amara in 40 days.\nThey work together for 9 days, then Diego leaves.\nHow many MORE days does Amara need to finish?",
-    "Answer": "16 days",
-    "Type": "Time & Work"
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Kavya − Chloe − Isabella\", how is Kavya related to Isabella?",
+    "Answer": "Maternal Grandmother",
+    "Type": "Blood Relations"
   },
   {
-    "Question": "Samuel can complete a project in 14 days, and Ishita can complete it in 21 days.\nWorking together, how long will they take?",
-    "Answer": "8.4 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Statements:\n1. All roses are flowers.\n2. No flowers are plants.\n\nConclusions:\nI. No roses are plants.\nII. Some plants are roses.",
+    "Question": "Statements:\n1. All sedans are cars.\n2. No cars are vehicles.\n\nConclusions:\nI. No sedans are vehicles.\nII. Some vehicles are sedans.",
     "Answer": "Only I follows",
     "Type": "Syllogisms"
   },
   {
-    "Question": "In what ratio must a 10% acid solution be mixed with a 45% acid solution to obtain a 17% acid solution?",
-    "Answer": "4:1",
-    "Type": "Mixtures"
+    "Question": "Six friends (Aditya, Chloe, Grace, Kabir, Lucas, Omar) sit around a circular table facing the center:\n• Grace sits directly opposite Chloe.\n• Lucas sits immediately to the right of Grace.\n• Aditya sits immediately to the left of Grace.\n• Omar sits directly opposite Aditya.\n• Kabir sits between Chloe and Aditya.\n\nWho sits immediately to the left of Omar?",
+    "Answer": "Chloe",
+    "Type": "Logical Deduction"
   },
   {
-    "Question": "In Design, Wei, Omar, Kofi, Min-Jun, Ananya, Olivia, Nandini are eligible. How many ways can you select a committee of 5 members and then assign 3 distinct awards among them?",
-    "Answer": "1260",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Priya invests 4754 at 13% per annum. What is the difference between compound and simple interest after 2 years?",
-    "Answer": "€80.34",
-    "Type": "Finance"
-  },
-  {
-    "Question": "A bag has 5 red, 4 blue, and 2 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
-    "Answer": "2/11",
-    "Type": "Probability"
-  },
-  {
-    "Question": "A boat travels 42 km downstream in 2 hours.\nIf the river current is 6 km/h, what is the boat's speed upstream?",
-    "Answer": "9 km/h",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Units sold by department:\nQuality As | Q1:  60 | Q2:  90\nEngineerin | Q1: 110 | Q2: 100\nProduct    | Q1:  70 | Q2:  60\nFinance    | Q1:  80 | Q2:  60\n\nWhat is the simplified Q2 ratio of Quality Assurance to Product?",
-    "Answer": "3:2",
+    "Question": "Units sold by department:\nCustomer S | Q1:  70 | Q2:  50\nOperations | Q1: 130 | Q2: 170\nMarketing  | Q1:  40 | Q2:  80\nLogistics  | Q1: 150 | Q2: 130\n\nWhat is the overall % change from Q1 total to Q2 total?",
+    "Answer": "10.3%",
     "Type": "Data Interpretation"
   },
   {
-    "Question": "A retailer offers two successive discounts of 15% and 25%.\nWhat single equivalent discount percentage matches them?",
-    "Answer": "36.2%",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "A 250 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 275 m platform?",
-    "Answer": "35 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "A bag has 3 red, 2 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
-    "Answer": "2/9",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Mei finishes a task in 18 days and Aarav in 36 days.\nThey work together for 6 days, then Mei leaves.\nHow many MORE days does Aarav need to finish?",
-    "Answer": "18 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Farah ÷ Aarav + Kavya\", how is Farah related to Kavya?",
-    "Answer": "Paternal Aunt",
-    "Type": "Blood Relations"
+    "Question": "A patient weighs 75 kg and is prescribed 4 mg/kg per dose (single dose).\nWhat is the total medication administered per day?",
+    "Answer": "300 mg",
+    "Type": "Clinical Reasoning"
   },
   {
     "Question": "Statements:\n1. All metals are conductors.\n2. All conductors are solids.\n\nConclusions:\nI. All metals are solids.\nII. All solids are metals.",
@@ -980,108 +950,38 @@
     "Type": "Syllogisms"
   },
   {
-    "Question": "Out of 800 patients screened, 20% actually have a condition.\nA test with 95% sensitivity is used.\nHow many affected patients test POSITIVE?",
-    "Answer": "152",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "A boat travels 92 km downstream in 4 hours.\nIf the river current is 5 km/h, what is the boat's speed upstream?",
-    "Answer": "13 km/h",
-    "Type": "Motion"
-  },
-  {
-    "Question": "On a principal of $4000 at 15% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "$90",
-    "Type": "Finance"
-  },
-  {
-    "Question": "An item is sold for €960 at a profit of 20%.\nWhat was its original cost price?",
-    "Answer": "€800",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "Aarav can complete a project in 20 days, and Mateo can complete it in 30 days.\nWorking together, how long will they take?",
-    "Answer": "12 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Two fair six-sided dice are rolled together.\nWhat is the probability that their sum is at least 8?",
-    "Answer": "5/12",
-    "Type": "Probability"
-  },
-  {
-    "Question": "In what ratio must a 25% acid solution be mixed with a 65% acid solution to obtain a 43% acid solution?",
-    "Answer": "11:9",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "A 250 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 260 m platform?",
-    "Answer": "34 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Hana − Sneha − Omar\", how is Hana related to Omar?",
-    "Answer": "Maternal Grandmother",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "A patient weighs 60 kg and is prescribed 4 mg/kg per dose (3 doses total/day).\nWhat is the total medication administered per day?",
-    "Answer": "720 mg",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "On a principal of ₹5000 at 8% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "₹32",
-    "Type": "Finance"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Diego × Wei + Neha\", how is Diego related to Neha?",
-    "Answer": "Paternal Uncle",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "Define x ⊕ y = 2(x + y).\nWhat is (10 ⊕ 8) − 4?",
-    "Answer": "32",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "Assertion (A): A fair coin flipped twice has probability 1/4 of giving two heads.\n\nReason (R): The two coin flips are dependent events.",
-    "Answer": "A is true, but R is false",
-    "Type": "Assertion & Reason"
-  },
-  {
-    "Question": "Five friends (Grace, Marco, Meera, Nadia, Sneha) sit in a single row left-to-right:\n• Grace sits at the far left end.\n• Marco sits directly in the middle.\n• Nadia sits immediately to the right of Grace.\n• Sneha sits at the far right end.\n\nWho sits 2nd from right?",
-    "Answer": "Meera",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "Define x ⊕ y = 2(x + y).\nWhat is (6 ⊕ 6) − 3?",
-    "Answer": "21",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Benjamin + Aditya × Varun\", how is Benjamin related to Varun?",
-    "Answer": "Father",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "In how many distinct ways can 4 framed paintings be arranged in a single row on display?",
-    "Answer": "24",
+    "Question": "In how many distinct ways can 7 distinct books be arranged in a single row on display?",
+    "Answer": "5040",
     "Type": "Combinatorics"
   },
   {
-    "Question": "Assertion (A): The number 1 is neither prime nor composite.\n\nReason (R): A prime number must have exactly two distinct positive divisors.",
-    "Answer": "Both A and R are true, and R explains A",
-    "Type": "Assertion & Reason"
+    "Question": "In what ratio must a 15% acid solution be mixed with a 75% acid solution to obtain a 52% acid solution?",
+    "Answer": "23:37",
+    "Type": "Mixtures"
   },
   {
-    "Question": "Units sold by department:\nMarketing  | Q1: 140 | Q2: 170\nResearch   | Q1:  50 | Q2:  40\nCustomer S | Q1: 130 | Q2: 110\nQuality As | Q1:  40 | Q2:  50\n\nWhat percentage of total Q2 units came from Marketing?",
-    "Answer": "45.9%",
-    "Type": "Data Interpretation"
+    "Question": "Ethan and Rohan are journalist tasked with decorating the main hall in Vienna. They start together, but after 4 days, Rohan leaves. Ethan alone completes the rest in 4.8 days. If Ethan alone can finish in 12 days and Rohan in 15 days, how many days did the whole job take?",
+    "Answer": "8.8 days",
+    "Type": "Time & Work"
   },
   {
-    "Question": "An item is sold for ₹260 at a profit of 30%.\nWhat was its original cost price?",
-    "Answer": "₹200",
+    "Question": "Statements:\n1. Some sparrows are birds.\n2. No birds are vertebrates.\n\nConclusions:\nI. All sparrows are vertebrates.\nII. Some sparrows are not vertebrates.",
+    "Answer": "Only II follows",
+    "Type": "Syllogisms"
+  },
+  {
+    "Question": "In what ratio must a 20% acid solution be mixed with a 50% acid solution to obtain a 45% acid solution?",
+    "Answer": "1:5",
+    "Type": "Mixtures"
+  },
+  {
+    "Question": "Five friends (Amelia, Ananya, Farah, Tanvi, Tariq) sit in a single row left-to-right:\n• Tariq sits at the far left end.\n• Ananya sits directly in the middle.\n• Farah sits immediately to the right of Tariq.\n• Tanvi sits at the far right end.\n\nWho sits in the middle?",
+    "Answer": "Ananya",
+    "Type": "Logical Deduction"
+  },
+  {
+    "Question": "A retailer offers two successive discounts of 20% and 30%.\nWhat single equivalent discount percentage matches them?",
+    "Answer": "44%",
     "Type": "Commercial Math"
   },
   {
@@ -1090,9 +990,34 @@
     "Type": "Syllogisms"
   },
   {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Amelia ÷ Nadia − Simran\", how is Amelia related to Simran?",
-    "Answer": "Maternal Aunt",
-    "Type": "Blood Relations"
+    "Question": "On a principal of £30000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "£75",
+    "Type": "Finance"
+  },
+  {
+    "Question": "Units sold by department:\nCustomer S | Q1:  80 | Q2: 120\nEngineerin | Q1: 100 | Q2: 120\nResearch   | Q1: 160 | Q2: 140\nFinance    | Q1: 120 | Q2: 100\n\nWhat percentage of total Q2 units came from Engineering?",
+    "Answer": "25%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Statements:\n1. All metals are conductors.\n2. No conductors are solids.\n\nConclusions:\nI. No metals are solids.\nII. Some solids are metals.",
+    "Answer": "Only I follows",
+    "Type": "Syllogisms"
+  },
+  {
+    "Question": "Liam finishes a task in 16 days and Ethan in 48 days.\nThey work together for 7 days, then Liam leaves.\nHow many MORE days does Ethan need to finish?",
+    "Answer": "20 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Out of 1000 patients screened, 20% actually have a condition.\nA test with 90% sensitivity is used.\nHow many affected patients test POSITIVE?",
+    "Answer": "180",
+    "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "Six friends (Amelia, Diego, Liam, Rohan, Tariq, Yusuf) sit around a circular table facing the center:\n• Liam sits directly opposite Amelia.\n• Diego sits immediately to the right of Liam.\n• Yusuf sits immediately to the left of Liam.\n• Rohan sits directly opposite Yusuf.\n• Tariq sits between Amelia and Yusuf.\n\nWho sits directly opposite Diego?",
+    "Answer": "Tariq",
+    "Type": "Logical Deduction"
   },
   {
     "Question": "Assertion (A): The area of a circle doubles when its radius doubles.\n\nReason (R): Area of a circle is proportional to r².",
@@ -1100,39 +1025,109 @@
     "Type": "Assertion & Reason"
   },
   {
-    "Question": "In what ratio must a 30% acid solution be mixed with a 45% acid solution to obtain a 38% acid solution?",
-    "Answer": "7:8",
-    "Type": "Mixtures"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Liam + Vikram × Tanvi\", how is Liam related to Tanvi?",
-    "Answer": "Father",
-    "Type": "Blood Relations"
-  },
-  {
-    "Question": "A 120 m train travels at 54 km/h.\nHow many seconds does it take to completely cross a 90 m platform?",
-    "Answer": "14 sec",
+    "Question": "A boat travels 57 km downstream in 3 hours.\nIf the river current is 2 km/h, what is the boat's speed upstream?",
+    "Answer": "15 km/h",
     "Type": "Motion"
   },
   {
-    "Question": "Units sold by department:\nMarketing  | Q1:  40 | Q2:  20\nQuality As | Q1: 160 | Q2: 170\nResearch   | Q1: 130 | Q2: 160\nEngineerin | Q1: 130 | Q2: 170\n\nWhat is the simplified Q2 ratio of Marketing to Engineering?",
-    "Answer": "2:17",
-    "Type": "Data Interpretation"
+    "Question": "An item is sold for €1000 at a profit of 25%.\nWhat was its original cost price?",
+    "Answer": "€800",
+    "Type": "Commercial Math"
   },
   {
-    "Question": "print shop contains a solution with 43% salt, and warehouse contains one with 14% salt. To obtain a mixture with 38% salt, in what ratio should you mix the 43% solution (print shop) with the 14% solution (warehouse)? (Give ratio as 43%:14%)",
-    "Answer": "5:24",
+    "Question": "A retailer offers two successive discounts of 30% and 10%.\nWhat single equivalent discount percentage matches them?",
+    "Answer": "37%",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "Grace can complete a project in 12 days, and Tariq can complete it in 20 days.\nWorking together, how long will they take?",
+    "Answer": "7.5 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Tessa − Chloe ÷ Manish\", how is Tessa related to Manish?",
+    "Answer": "Mother",
+    "Type": "Blood Relations"
+  },
+  {
+    "Question": "A 120 m train travels at 36 km/h.\nHow many seconds does it take to completely cross a 90 m platform?",
+    "Answer": "21 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "A bag has 3 red, 3 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+    "Answer": "1/15",
+    "Type": "Probability"
+  },
+  {
+    "Question": "A boat travels 64 km downstream in 4 hours.\nIf the river current is 3 km/h, what is the boat's speed upstream?",
+    "Answer": "10 km/h",
+    "Type": "Motion"
+  },
+  {
+    "Question": "In what ratio must a 25% acid solution be mixed with a 45% acid solution to obtain a 31% acid solution?",
+    "Answer": "7:3",
     "Type": "Mixtures"
   },
   {
-    "Question": "Units sold by department:\nMarketing  | Q1: 160 | Q2: 170\nQuality As | Q1: 100 | Q2:  80\nDesign     | Q1: 120 | Q2: 160\nProduct    | Q1: 120 | Q2: 140\n\nWhat is the overall % change from Q1 total to Q2 total?",
-    "Answer": "10%",
+    "Question": "A boat travels 78 km downstream in 3 hours.\nIf the river current is 4 km/h, what is the boat's speed upstream?",
+    "Answer": "18 km/h",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Define x ★ y = 2(x + y).\nWhat is (5 ★ 4) − 4?",
+    "Answer": "14",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "Assertion (A): The number 1 is neither prime nor composite.\n\nReason (R): A prime number must have exactly two distinct positive divisors.",
+    "Answer": "Both A and R are true, and R explains A",
+    "Type": "Assertion & Reason"
+  },
+  {
+    "Question": "Units sold by department:\nOperations | Q1:  80 | Q2: 120\nDesign     | Q1:  70 | Q2:  50\nQuality As | Q1:  60 | Q2:  40\nLogistics  | Q1: 140 | Q2: 180\n\nWhat percentage of total Q2 units came from Operations?",
+    "Answer": "30.8%",
     "Type": "Data Interpretation"
   },
   {
-    "Question": "Out of 200 patients screened, 5% actually have a condition.\nA test with 95% sensitivity is used.\nHow many affected patients test POSITIVE?",
-    "Answer": "9",
-    "Type": "Clinical Reasoning"
+    "Question": "Assertion (A): Sound travels faster in steel than in air.\n\nReason (R): Sound waves cannot travel through solids.",
+    "Answer": "A is true, but R is false",
+    "Type": "Assertion & Reason"
+  },
+  {
+    "Question": "A bag has 5 red, 2 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+    "Answer": "6/55",
+    "Type": "Probability"
+  },
+  {
+    "Question": "Mei can complete a project in 12 days, and Kofi can complete it in 24 days.\nWorking together, how long will they take?",
+    "Answer": "8 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "A bag has 5 red, 4 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
+    "Answer": "5/39",
+    "Type": "Probability"
+  },
+  {
+    "Question": "Liam can complete a project in 12 days, and Wei can complete it in 18 days.\nWorking together, how long will they take?",
+    "Answer": "7.2 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "A retailer offers two successive discounts of 30% and 20%.\nWhat single equivalent discount percentage matches them?",
+    "Answer": "44%",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "Hana and Sneha are teacher tasked with assembling desks for Cape Town Public Library. They start together, but after 4 days, Sneha leaves. Hana alone completes the rest in 2.88 days. If Hana alone can finish in 9 days and Sneha in 17 days, how many days did the whole job take?",
+    "Answer": "6.88 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "A retailer offers two successive discounts of 10% and 20%.\nWhat single equivalent discount percentage matches them?",
+    "Answer": "28%",
+    "Type": "Commercial Math"
   },
   {
     "Question": "Statements:\n1. All novels are books.\n2. All books are publications.\n\nConclusions:\nI. All novels are publications.\nII. All publications are novels.",
@@ -1140,113 +1135,118 @@
     "Type": "Syllogisms"
   },
   {
-    "Question": "cafe contains a solution with 73% alcohol, and science lab contains one with 24% alcohol. To obtain a mixture with 47% alcohol, in what ratio should you mix the 73% solution (cafe) with the 24% solution (science lab)? (Give ratio as 73%:24%)",
-    "Answer": "26:23",
+    "Question": "In what ratio must a 30% acid solution be mixed with a 65% acid solution to obtain a 47% acid solution?",
+    "Answer": "18:17",
     "Type": "Mixtures"
   },
   {
-    "Question": "Statements:\n1. Some doctors are graduates.\n2. No graduates are professionals.\n\nConclusions:\nI. All doctors are professionals.\nII. Some doctors are not professionals.",
-    "Answer": "Only II follows",
-    "Type": "Syllogisms"
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Manish × Varun + Ethan\", how is Manish related to Ethan?",
+    "Answer": "Paternal Uncle",
+    "Type": "Blood Relations"
   },
   {
-    "Question": "A tennis racket at Oakridge Retail has marked price 48. The shop offers 20% off, then an extra 5% off on the reduced price. If the cost price is 35, what is the profit?",
-    "Answer": "₹ 1.48",
-    "Type": "Commercial Math"
-  },
-  {
-    "Question": "A clinician must infuse 900 mL of saline evenly over 10 hours.\nWhat pump rate (in mL/hr) should be set?",
-    "Answer": "90 mL/hr",
-    "Type": "Clinical Reasoning"
-  },
-  {
-    "Question": "Units sold by department:\nCustomer S | Q1:  60 | Q2:  40\nResearch   | Q1: 140 | Q2: 160\nQuality As | Q1: 120 | Q2: 160\nProduct    | Q1: 120 | Q2: 140\n\nWhat percentage of total Q2 units came from Quality Assurance?",
-    "Answer": "32%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "If x ★ y = x×y + 3, evaluate:\n(10 ★ 3) + 2",
-    "Answer": "35",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "Five friends (Arjun, Kabir, Kavya, Nandini, Noah) sit in a single row left-to-right:\n• Noah sits at the far left end.\n• Nandini sits directly in the middle.\n• Kavya sits immediately to the right of Noah.\n• Arjun sits at the far right end.\n\nWho sits 2nd from right?",
-    "Answer": "Kabir",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "If x ◆ y = x×y + 5, evaluate:\n(12 ◆ 5) + 6",
-    "Answer": "71",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "7 finalists compete at the studio.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
-    "Answer": "210",
+    "Question": "6 finalists compete at the science lab.\nIn how many distinct ways can gold, silver, and bronze medals be awarded?",
+    "Answer": "120",
     "Type": "Combinatorics"
   },
   {
-    "Question": "On a principal of ₹8000 at 5% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
-    "Answer": "₹20",
-    "Type": "Finance"
+    "Question": "If x ⊕ y = x×y + 1, evaluate:\n(8 ⊕ 5) + 2",
+    "Answer": "43",
+    "Type": "Verbal Reasoning"
   },
   {
-    "Question": "An item is sold for $1150 at a profit of 15%.\nWhat was its original cost price?",
-    "Answer": "$1000",
+    "Question": "A bag has 4 red, 6 blue, and 4 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are blue?",
+    "Answer": "15/91",
+    "Type": "Probability"
+  },
+  {
+    "Question": "An item is sold for £275 at a profit of 10%.\nWhat was its original cost price?",
+    "Answer": "£250",
     "Type": "Commercial Math"
   },
   {
-    "Question": "In what ratio must a 10% acid solution be mixed with a 60% acid solution to obtain a 19% acid solution?",
-    "Answer": "41:9",
+    "Question": "A bag has 6 red, 6 blue, and 3 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+    "Answer": "1/35",
+    "Type": "Probability"
+  },
+  {
+    "Question": "In what ratio must a 10% acid solution be mixed with a 70% acid solution to obtain a 25% acid solution?",
+    "Answer": "3:1",
     "Type": "Mixtures"
   },
   {
-    "Question": "A patient weighs 80 kg and is prescribed 4 mg/kg per dose (2 divided doses total/day).\nWhat is the total medication administered per day?",
-    "Answer": "640 mg",
-    "Type": "Clinical Reasoning"
+    "Question": "Six friends (Aanya, Kofi, Noah, Priya, Rahul, Tessa) sit around a circular table facing the center:\n• Priya sits directly opposite Tessa.\n• Kofi sits immediately to the right of Priya.\n• Rahul sits immediately to the left of Priya.\n• Noah sits directly opposite Rahul.\n• Aanya sits between Tessa and Rahul.\n\nWho sits immediately to the right of Tessa?",
+    "Answer": "Aanya",
+    "Type": "Logical Deduction"
   },
   {
-    "Question": "studio contains a solution with 46% alcohol, and art museum contains one with 15% alcohol. To obtain a mixture with 36% alcohol, in what ratio should you mix the 46% solution (studio) with the 15% solution (art museum)? (Give ratio as 46%:15%)",
-    "Answer": "10:21",
-    "Type": "Mixtures"
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Liam + Varun × Marco\", how is Liam related to Marco?",
+    "Answer": "Father",
+    "Type": "Blood Relations"
   },
   {
-    "Question": "A bag has 6 red, 2 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are green?",
+    "Question": "An item is sold for €625 at a profit of 25%.\nWhat was its original cost price?",
+    "Answer": "€500",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "A boat travels 52 km downstream in 2 hours.\nIf the river current is 3 km/h, what is the boat's speed upstream?",
+    "Answer": "20 km/h",
+    "Type": "Motion"
+  },
+  {
+    "Question": "A bag has 5 red, 3 blue, and 5 green balls.\nTwo balls are drawn at random without replacement.\nWhat is the probability both are red?",
     "Answer": "5/39",
     "Type": "Probability"
   },
   {
-    "Question": "Five friends (Diego, Layla, Min-Jun, Nadia, Zara) sit in a single row left-to-right:\n• Diego sits at the far left end.\n• Nadia sits directly in the middle.\n• Min-Jun sits immediately to the right of Diego.\n• Zara sits at the far right end.\n\nWho sits 2nd from right?",
-    "Answer": "Layla",
-    "Type": "Logical Deduction"
-  },
-  {
-    "Question": "Define x ★ y = 2(x + y).\nWhat is (8 ★ 6) − 5?",
-    "Answer": "23",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Tanvi ÷ Ji-Hoon + Jonas\", how is Tanvi related to Jonas?",
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Ishita ÷ Arjun + Daniel\", how is Ishita related to Daniel?",
     "Answer": "Paternal Aunt",
     "Type": "Blood Relations"
   },
   {
-    "Question": "If x ⊕ y = x² − y², what is the value of 10 ⊕ 5?",
-    "Answer": "75",
-    "Type": "Verbal Reasoning"
-  },
-  {
-    "Question": "Statements:\n1. All architects are designers.\n2. All designers are planners.\n\nConclusions:\nI. All architects are planners.\nII. All planners are architects.",
+    "Question": "Statements:\n1. All squares are rectangles.\n2. No rectangles are polygons.\n\nConclusions:\nI. No squares are polygons.\nII. Some polygons are squares.",
     "Answer": "Only I follows",
     "Type": "Syllogisms"
   },
   {
-    "Question": "Omar and Kabir are chef tasked with cleaning the auditorium of Warsaw College. They start together, but after 2 days, Kabir leaves. Omar alone completes the rest in 5 days. If Omar alone can finish in 8 days and Kabir in 16 days, how many days did the whole job take?",
-    "Answer": "7 days",
-    "Type": "Time & Work"
+    "Question": "Units sold by department:\nQuality As | Q1:  40 | Q2:  30\nDesign     | Q1: 140 | Q2: 160\nResearch   | Q1: 100 | Q2: 130\nMarketing  | Q1:  80 | Q2: 110\n\nWhat percentage of total Q2 units came from Marketing?",
+    "Answer": "25.6%",
+    "Type": "Data Interpretation"
   },
   {
-    "Question": "A patient weighs 60 kg and is prescribed 5 mg/kg per dose (3 doses total/day).\nWhat is the total medication administered per day?",
-    "Answer": "900 mg",
+    "Question": "A sketchbook at Summit Textiles has marked price 8. The shop offers 14% off, then an extra 7% off on the reduced price. If the cost price is 6, what is the profit?",
+    "Answer": "$ 0.4",
+    "Type": "Commercial Math"
+  },
+  {
+    "Question": "Out of 400 patients screened, 25% actually have a condition.\nA test with 80% sensitivity is used.\nHow many affected patients test POSITIVE?",
+    "Answer": "80",
     "Type": "Clinical Reasoning"
+  },
+  {
+    "Question": "If x ◆ y = x×y + 3, evaluate:\n(7 ◆ 9) + 3",
+    "Answer": "69",
+    "Type": "Verbal Reasoning"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Omar × Daniel + Noah\", how is Omar related to Noah?",
+    "Answer": "Paternal Uncle",
+    "Type": "Blood Relations"
+  },
+  {
+    "Question": "Given the code:\nX + Y: X is father of Y\nX − Y: X is mother of Y\nX × Y: X is brother of Y\nX ÷ Y: X is sister of Y\n\nIn \"Samuel × Daniel + Omar\", how is Samuel related to Omar?",
+    "Answer": "Paternal Uncle",
+    "Type": "Blood Relations"
+  },
+  {
+    "Question": "Assertion (A): Increasing a price by 20% and then decreasing it by 20% lowers the price.\n\nReason (R): The 20% decrease is applied to the larger, already-increased price.",
+    "Answer": "Both A and R are true, and R explains A",
+    "Type": "Assertion & Reason"
+  },
+  {
+    "Question": "On a principal of €15000 at 12% annual rate for 2 years,\nwhat is the difference between Compound Interest (compounded annually) and Simple Interest?",
+    "Answer": "€216",
+    "Type": "Finance"
   }
 ]

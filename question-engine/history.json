@@ -143,6 +143,46 @@
         ],
         "fresh_count": 125
       }
+    },
+    "2026-12-28": {
+      "kindergarten": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_visual_pattern_aab' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen_qdmrhwnj/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen_qdmrhwnj/candidate.py\", line 35, in gen_visual_pattern_aab\n    return corpus.build_question(\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aptitude/aptitude/question-engine/engine/corpus.py\", line 507, in build_question\n    raise ValueError(f\"Expected 4 distinct options, got {len(options)}: {options!r}\")\nValueError: Expected 4 distinct options, got 3: ['a', 's', 'p']\n",
+          "Generator 'gen_following_directions' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen_qdmrhwnj/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen_qdmrhwnj/candidate.py\", line 103, in gen_following_directions\n    return corpus.build_question(\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aptitude/aptitude/question-engine/engine/corpus.py\", line 507, in build_question\n    raise ValueError(f\"Expected 4 distinct options, got {len(options)}: {options!r}\")\nValueError: Expected 4 distinct options, got 3: ['s', 'e', 'a']\n",
+          "[gen_visual_association seed 1] Option 'Alarms wake you up in the morning' length 33 exceeds limit 24."
+        ]
+      },
+      "easy": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_visual_pattern_emoji_ABBC' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen_3jl1j_sp/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen_3jl1j_sp/candidate.py\", line 34, in gen_visual_pattern_emoji_ABBC\n    options = [answer] + rng.sample(list(distractor_pool), 3)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/random.py\", line 456, in sample\n    raise ValueError(\"Sample larger than population or is negative\")\nValueError: Sample larger than population or is negative\n"
+        ]
+      },
+      "medium": {
+        "status": "judge_rejected",
+        "errors": [
+          "Questions involving ('bookshelf', 60, 240), ('charger', 12, 40), etc. are ambiguous due to unclear notation and context. The tuple format is unexplained and irrelevant to the calculation.",
+          "Shopping questions calculate total cost as 3×1 + 3×1 = 6, ignoring the actual item prices (e.g., 60, 240, 12, 40). The answer is mathematically incorrect unless the price per item is always ₹1, which is not stated.",
+          "Percentages questions use tuple notation ('charger', 12, 40) and ('water bottle', 8, 25) without explanation. The calculation uses only the marked price, so the tuple is unnecessary and confusing."
+        ]
+      },
+      "hard": {
+        "status": "judge_rejected",
+        "errors": [
+          "Motion questions: The calculation for speed conversion is correct, but the time calculation is rounded. For example, 271/13.61 ≈ 19.91 seconds, which rounds to 20 seconds. The rounding should be explicitly stated in the explanation for clarity.",
+          "Motion questions: The overlap concept is clear, but the phrase 'completely clear the platform' could be interpreted ambiguously. Specify whether it means the rear of the train leaves the platform.",
+          "Combinatorics questions: The explanation assumes that heads and members can overlap (i.e., a head can also be a member). If heads and members must be distinct, the calculation is incorrect. Clarify whether heads can also be members."
+        ]
+      },
+      "expert": {
+        "status": "judge_rejected",
+        "errors": [
+          "In the Time & Work questions, the explanations for the total days (including Sundays) are ambiguous. The calculation of 'total days' is not clearly justified, and the stepwise breakdown for the remaining work is not shown. The answer for the first question (12 days) is incorrect; the correct total should be 13 days (11 working days + 2 Sundays skipped). Similarly, the second question's answer (24) is incorrect; it should be 24 days only if 3 Sundays are skipped, but the breakdown is not shown.",
+          "In the Probability (Bayesian) questions, the explanations do not show the full calculation for the denominator, and the fractions given as answers do not match the decimal calculations shown. For example, 0.0378/0.03894 ≈ 0.97, not 630/649. The correct fractions should be verified.",
+          "In the Combinatorics questions, the wording is inconsistent: the question asks about 'candies' but the context is 'blankets' or 'gift hampers'. This is confusing and should be consistent."
+        ]
+      }
     }
   }
 }
