@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "batch_id": "2026-12-28-a38922",
-  "generated_date": "2026-12-28",
+  "batch_id": "2026-12-29-e4f5b0",
+  "generated_date": "2026-12-29",
   "generator": "bhajjoray-daily-engine",
   "levels": {
     "kindergarten": {
       "path": "v2/kindergarten_questions.json",
       "count": 250,
-      "llm_questions": 19,
-      "evergreen_questions": 231,
+      "llm_questions": 18,
+      "evergreen_questions": 232,
       "topics": [
         "Classification",
         "Comparison",
@@ -19,13 +19,13 @@
         "Shapes",
         "Visual Patterns"
       ],
-      "sha256": "8213aedfe78006a430d21782b88696c844167068cbe5146ef1adcb526b019287"
+      "sha256": "72d914eae1cff46d323f6cf75af0b0c7f1c02b5dd34f6a4cd12f6720f6904e51"
     },
     "easy": {
       "path": "v2/easy_questions.json",
       "count": 250,
-      "llm_questions": 0,
-      "evergreen_questions": 250,
+      "llm_questions": 17,
+      "evergreen_questions": 233,
       "topics": [
         "Alphabet Series",
         "Arithmetic",
@@ -39,7 +39,7 @@
         "Visual Logic",
         "Visual Patterns"
       ],
-      "sha256": "8f6d9c8628f8760cf500f3bf97a8a92b9cd833b8bc2dcd58b544531fd75f8a5f"
+      "sha256": "3f78161f3b934d6768f58a1e8f198c6402709382f716207ac05e13485a318a24"
     },
     "medium": {
       "path": "v2/medium_questions.json",
@@ -63,13 +63,13 @@
         "Ratios",
         "Statistics"
       ],
-      "sha256": "888902f311ffeb2b6be537db9de315c723406947c7221fe1b6e31625102056c8"
+      "sha256": "f92042b64de823942e8c064f0dd822808082232d3726f2a9da9cf45cf3a4366a"
     },
     "hard": {
       "path": "v2/hard_questions.json",
       "count": 250,
-      "llm_questions": 18,
-      "evergreen_questions": 232,
+      "llm_questions": 54,
+      "evergreen_questions": 196,
       "topics": [
         "Assertion & Reason",
         "Blood Relations",
@@ -86,13 +86,13 @@
         "Time & Work",
         "Verbal Reasoning"
       ],
-      "sha256": "657a1586206584dd38659cccfda7182aad4d1f0d4ae2cc4ad01e6eae723f0109"
+      "sha256": "4e8ff45dec28e11792c9da91e2758dd83d4e6f3e3213d6cf827eedf4370826b4"
     },
     "expert": {
       "path": "v2/expert_questions.json",
       "count": 250,
-      "llm_questions": 18,
-      "evergreen_questions": 232,
+      "llm_questions": 17,
+      "evergreen_questions": 233,
       "topics": [
         "Clocks & Calendars",
         "Combinatorics",
@@ -110,7 +110,7 @@
         "Spatial Reasoning",
         "Time & Work"
       ],
-      "sha256": "e72d1358245acd76c3df74dcc2e4a046b9fa6d936f5ff87c3e1962abbc4ce41d"
+      "sha256": "7daf931da18d17b75ba8c43fcfd6c46efa53eeb6419e6b7aef819b420a0d5ae6"
     }
   }
 }

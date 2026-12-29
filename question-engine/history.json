@@ -183,6 +183,87 @@
           "In the Combinatorics questions, the wording is inconsistent: the question asks about 'candies' but the context is 'blankets' or 'gift hampers'. This is confusing and should be consistent."
         ]
       }
+    },
+    "2026-12-29": {
+      "kindergarten": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_shape_sides_corners' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen__gedcx22/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen__gedcx22/candidate.py\", line 72, in gen_shape_sides_corners\n    shape_name = shape_fact.get(\"name\", None)\n                 ^^^^^^^^^^^^^^\nAttributeError: 'tuple' object has no attribute 'get'\n"
+        ]
+      },
+      "easy": {
+        "status": "accepted",
+        "generators": [
+          {
+            "name": "gen_visual_pattern_emoji",
+            "unique_ratio": 1.0,
+            "topic": "Visual Patterns"
+          },
+          {
+            "name": "gen_addition_story",
+            "unique_ratio": 1.0,
+            "topic": "Arithmetic"
+          },
+          {
+            "name": "gen_even_odd_count",
+            "unique_ratio": 1.0,
+            "topic": "Numbers"
+          },
+          {
+            "name": "gen_calendar_days_month",
+            "unique_ratio": 0.62,
+            "topic": "Calendar"
+          }
+        ],
+        "fresh_count": 125
+      },
+      "medium": {
+        "status": "judge_rejected",
+        "errors": [
+          "Some questions have grammatical errors (e.g., missing articles: '4 apple basket' should be '4 apple baskets', '2 chair' should be '2 chairs', '4 paint set' should be '4 paint sets').",
+          "Some answer options in ratio questions are not plausible (e.g., '1:3', '1:2', '1:1', '3:5' are not valid answers for 'How many coins does X get?').",
+          "The explanation for the percentage discount question contains a calculation error: 25% of 35 is 8.75, not 8, so the sale price should be 26.25, not 26. The same applies to the 30% discount question: 30% of 35 is 10.5, so the sale price should be 24.5, not 24."
+        ]
+      },
+      "hard": {
+        "status": "accepted",
+        "generators": [
+          {
+            "name": "gen_relative_speed_trains_platform",
+            "unique_ratio": 1.0,
+            "topic": "Motion"
+          },
+          {
+            "name": "gen_syllogism_two_premise_logic",
+            "unique_ratio": 1.0,
+            "topic": "Syllogisms"
+          },
+          {
+            "name": "gen_probability_exact_fraction",
+            "unique_ratio": 1.0,
+            "topic": "Probability"
+          },
+          {
+            "name": "gen_coded_family_expression",
+            "unique_ratio": 1.0,
+            "topic": "Blood Relations"
+          },
+          {
+            "name": "gen_data_interpretation_compact_table",
+            "unique_ratio": 1.0,
+            "topic": "Data Interpretation"
+          }
+        ],
+        "fresh_count": 124
+      },
+      "expert": {
+        "status": "judge_rejected",
+        "errors": [
+          "Time & Work questions: The explanations use integer division (//) for cycles, but do not clarify how leftover units are handled if they exceed the odd-day worker's capacity. The logic is correct, but the explanation could be clearer about the decision process for leftover units.",
+          "Probability questions: The explanations use decimals for probabilities but do not show the fraction calculations explicitly. The answers are correct, but the explanations should show the fraction arithmetic for clarity.",
+          "Combinatorics questions: The explanations correctly use stars and bars, but do not clarify that the formula is C(n+k-1, k-1) and what n and k represent. The answers are correct."
+        ]
+      }
     }
   }
 }
