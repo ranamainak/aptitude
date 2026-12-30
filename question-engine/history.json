@@ -264,6 +264,108 @@
           "Combinatorics questions: The explanations correctly use stars and bars, but do not clarify that the formula is C(n+k-1, k-1) and what n and k represent. The answers are correct."
         ]
       }
+    },
+    "2026-12-30": {
+      "kindergarten": {
+        "status": "accepted",
+        "generators": [
+          {
+            "name": "gen_visual_matrix_double_or_swap",
+            "unique_ratio": 1.0,
+            "topic": "Visual Patterns"
+          },
+          {
+            "name": "gen_count_objects",
+            "unique_ratio": 1.0,
+            "topic": "Counting"
+          },
+          {
+            "name": "gen_picture_addition",
+            "unique_ratio": 0.97,
+            "topic": "Early Math"
+          },
+          {
+            "name": "gen_following_directions_positional",
+            "unique_ratio": 1.0,
+            "topic": "Directions"
+          }
+        ],
+        "fresh_count": 125
+      },
+      "easy": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_geometry_shape_sides' diversity too low: 6/40 (15%, minimum 60%)."
+        ]
+      },
+      "medium": {
+        "status": "accepted",
+        "generators": [
+          {
+            "name": "gen_shopping_total_change",
+            "unique_ratio": 1.0,
+            "topic": "Arithmetic"
+          },
+          {
+            "name": "gen_percent_discount_sale_price",
+            "unique_ratio": 0.97,
+            "topic": "Percentages"
+          },
+          {
+            "name": "gen_ratio_sharing_total",
+            "unique_ratio": 1.0,
+            "topic": "Ratios"
+          },
+          {
+            "name": "gen_speed_distance_time",
+            "unique_ratio": 1.0,
+            "topic": "Motion"
+          },
+          {
+            "name": "gen_mean_missing_score",
+            "unique_ratio": 1.0,
+            "topic": "Statistics"
+          }
+        ],
+        "fresh_count": 125
+      },
+      "hard": {
+        "status": "accepted",
+        "generators": [
+          {
+            "name": "gen_clinical_dosage_calculation",
+            "unique_ratio": 1.0,
+            "topic": "Clinical Reasoning"
+          },
+          {
+            "name": "gen_circular_seating_deduction",
+            "unique_ratio": 1.0,
+            "topic": "Logical Deduction"
+          },
+          {
+            "name": "gen_probability_two_dice_sum",
+            "unique_ratio": 0.88,
+            "topic": "Probability"
+          },
+          {
+            "name": "gen_assertion_reason_logic",
+            "unique_ratio": 1.0,
+            "topic": "Assertion & Reason"
+          },
+          {
+            "name": "gen_combinatorics_podium_arrangement",
+            "unique_ratio": 1.0,
+            "topic": "Combinatorics"
+          }
+        ],
+        "fresh_count": 125
+      },
+      "expert": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Forbidden identifier used: 'locals'."
+        ]
+      }
     }
   }
 }
