@@ -366,6 +366,65 @@
           "Forbidden identifier used: 'locals'."
         ]
       }
+    },
+    "2026-12-31": {
+      "kindergarten": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_visual_pattern_aab' diversity too low: 1/40 (2%, minimum 60%)."
+        ]
+      },
+      "easy": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_shape_sides' diversity too low: 6/40 (15%, minimum 60%)."
+        ]
+      },
+      "medium": {
+        "status": "judge_rejected",
+        "errors": [
+          "Mensuration questions are simple multiplication and do not match 'Medium' difficulty; they are 'Easy'.",
+          "Directions questions are straightforward and do not match 'Medium' difficulty; they are 'Easy'.",
+          "Number Series (5, 13, 29, 61, ...) explanation is correct, but the pattern is not immediately obvious for 'Medium' difficulty; consider clarifying the pattern in the explanation."
+        ]
+      },
+      "hard": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "SyntaxError at line 1: invalid syntax"
+        ]
+      },
+      "expert": {
+        "status": "accepted",
+        "generators": [
+          {
+            "name": "gen_alternating_work_realworld",
+            "unique_ratio": 1.0,
+            "topic": "Time & Work / Alternating Rates"
+          },
+          {
+            "name": "gen_bayes_prob_urn_realworld",
+            "unique_ratio": 1.0,
+            "topic": "Probability / Conditional & Bayes"
+          },
+          {
+            "name": "gen_stars_bars_distribution_realworld",
+            "unique_ratio": 1.0,
+            "topic": "Combinatorics / Stars & Bars"
+          },
+          {
+            "name": "gen_second_order_series_quadratic_realworld",
+            "unique_ratio": 1.0,
+            "topic": "Number Series / Second-Order Differences"
+          },
+          {
+            "name": "gen_modular_arithmetic_remainder_power_realworld",
+            "unique_ratio": 1.0,
+            "topic": "Number Theory / Modular Arithmetic"
+          }
+        ],
+        "fresh_count": 125
+      }
     }
   }
 }

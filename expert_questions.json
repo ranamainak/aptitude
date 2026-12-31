@@ -1,213 +1,278 @@
 [
   {
-    "Question": "A vessel holds 100 L of pure milk.\n25 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-    "Answer": "42.19 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "Ji-Hoon can finish a job in 8 days and Arjun in 12 days.\nThey work on alternating days, with Ji-Hoon starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "9.5 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "What day of the week falls on September 26, 2014?",
-    "Answer": "Friday",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "A manager wishes to distribute 9 board games among 3 departments (Logistics, Operations, Quality Assurance), ensuring each department gets at least 2. In how many ways can this be done?",
-    "Answer": "10",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Kofi (10 m/s) and Zara (4 m/s) start together on a 240 m circular track running in the SAME direction.\nAfter how many seconds does Kofi first lap Zara?",
-    "Answer": "40 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "What is the remainder when 14^99 is divided by 9?",
-    "Answer": "8",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Urn A has 6 red and 6 blue balls. Urn B has 5 red and 4 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "9/19",
+    "Question": "Urn A has 2 red and 4 blue balls. Urn B has 5 red and 5 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+    "Answer": "2/5",
     "Type": "Probability"
   },
   {
-    "Question": "A solid 9×9×9 cube is painted green on all outer faces and cut into 729 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
-    "Answer": "343",
+    "Question": "A solid 10×10×10 cube is painted blue on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
+    "Answer": "96",
     "Type": "Spatial Reasoning"
   },
   {
-    "Question": "Layla (8 m/s) and Min-Jun (3 m/s) start together on a 360 m circular track running in the SAME direction.\nAfter how many seconds does Layla first lap Min-Jun?",
-    "Answer": "72 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "In a survey of 76 people:\n• 39 like Coffee, 31 like Tea, 32 like Juice\n• 12 like Coffee & Tea, 15 like Tea & Juice, 15 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "8",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "Urn A has 2 red and 5 blue balls. Urn B has 4 red and 2 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "3/10",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Urn A has 2 red and 3 blue balls. Urn B has 6 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "3/8",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Find the smallest positive integer greater than 18 that leaves a remainder of 7 when divided by 9, 12, and 18.",
-    "Answer": "43",
-    "Type": "Number System"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: 5x = 65\nStatement II: x > 10",
-    "Answer": "Statement I alone is sufficient",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "Beacon Energy computes the remainder when 4^17 is divided by 14. What is the remainder?",
-    "Answer": "2",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Noah and Ishita are hired to assemble a sneakers. Noah alone can finish it in 11 days, Ishita alone in 12 days. They work on alternate days starting with Noah. In how many days will the assembly be completed?",
-    "Answer": "12",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "What is the remainder when 9^142 is divided by 13?",
-    "Answer": "9",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Nikhil can finish a job in 14 days and Jonas in 21 days.\nThey work on alternating days, with Nikhil starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "16.67 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "A vessel holds 60 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-    "Answer": "39.06 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "Find the smallest positive integer greater than 20 that leaves a remainder of 6 when divided by 10, 15, and 20.",
-    "Answer": "66",
-    "Type": "Number System"
-  },
-  {
-    "Question": "How many integer solutions exist for\nx₁ + ... + x_3 = 14 where each variable is ≥ 2?",
-    "Answer": "45",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Identify the next term:\n\n11, 27, 51, 83, 123,  ___",
-    "Answer": "171",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "What is the remainder when 6^102 is divided by 11?",
-    "Answer": "3",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Ji-Hoon can finish a job in 10 days and Riya in 15 days.\nThey work on alternating days, with Ji-Hoon starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "12 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Identify the next term:\n\n8, 22, 44, 74, 112,  ___",
-    "Answer": "158",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "A vessel holds 40 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-    "Answer": "16.88 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "Identify the next term:\n\n11, 23, 41, 65, 95,  ___",
-    "Answer": "131",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "At Clearwater Foods, Division A generates 60% of total revenue and Division B generates 40%.\nNext year, Division A grows by 25% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "21%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "A vessel holds 40 L of pure milk.\n12 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
-    "Answer": "19.6 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "In a survey of 91 people:\n• 46 like Coffee, 35 like Tea, 31 like Juice\n• 14 like Coffee & Tea, 9 like Tea & Juice, 15 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "12",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "How many integer solutions exist for\nx₁ + ... + x_3 = 9 where each variable is ≥ 2?",
-    "Answer": "10",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "In Dubai, a sequence has constant second differences. First three terms are 13, 42, and 83. What is the 7th term of the sequence?",
-    "Answer": "367",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: 4x = 48\nStatement II: x > 9",
-    "Answer": "Statement I alone is sufficient",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "Diya and Noah are hired to assemble a olive oil bottle. Diya alone can finish it in 11 days, Noah alone in 16 days. They work on alternate days starting with Diya. In how many days will the assembly be completed?",
-    "Answer": "13",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 10\nStatement II: x − y = -4",
+    "Question": "What is the exact value of x?\n\nStatement I: x + y = 16\nStatement II: x − y = -10",
     "Answer": "Both I and II together are required",
     "Type": "Data Sufficiency"
   },
   {
-    "Question": "Rule in Zurich: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+    "Question": "Rule in Bengaluru: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
     "Answer": "Project Helios did not receive a green-belt grant",
     "Type": "Critical Reasoning"
   },
   {
-    "Question": "How many trailing zeros appear at the end of 83! (factorial of 83)?",
-    "Answer": "19",
+    "Question": "A vessel holds 80 L of pure milk.\n12 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+    "Answer": "57.8 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "A vessel holds 60 L of pure milk.\n25 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+    "Answer": "11.91 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "In a survey of 76 people:\n• 39 like Coffee, 33 like Tea, 39 like Juice\n• 15 like Coffee & Tea, 17 like Tea & Juice, 16 like Coffee & Juice\n• 7 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "6",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "Find the smallest positive integer greater than 18 that leaves a remainder of 2 when divided by 12, 15, and 18.",
+    "Answer": "182",
     "Type": "Number System"
   },
   {
-    "Question": "Report from Paris: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
+    "Question": "Policy in Prague: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+    "Answer": "Corridor B has not been electrified",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "Chloe in Vienna is computing the balance after allocating 6^22 units in Vienna with groups of 7. What will be the remainder?",
+    "Answer": "1",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "What day of the week falls on December 03, 2026?",
+    "Answer": "Thursday",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "Identify the next term:\n\n9, 18, 31, 48, 69,  ___",
+    "Answer": "94",
+    "Type": "Number Series"
+  },
+  {
+    "Question": "What is the exact value of x (real number)?\n\nStatement I: x² = 49\nStatement II: |x| = 7",
+    "Answer": "Even together, they are insufficient",
+    "Type": "Data Sufficiency"
+  },
+  {
+    "Question": "Four competitors (Arjun, Freya, Ishita, Maya) finished a race in distinct positions:\n• Ishita did NOT finish in 1st or 2nd place.\n• Maya finished ahead of Ishita.\n• Arjun finished ahead of Freya.\n• Freya finished ahead of Maya.\n\nWho finished in 4th place?",
+    "Answer": "Ishita",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "Find the smallest positive integer greater than 15 that leaves a remainder of 5 when divided by 8, 12, and 15.",
+    "Answer": "125",
+    "Type": "Number System"
+  },
+  {
+    "Question": "Four competitors (Diya, Ishita, Omar, Varun) finished a race in distinct positions:\n• Diya finished ahead of Ishita.\n• Ishita finished ahead of Varun.\n• Omar did NOT finish in 1st or 2nd place.\n• Varun finished ahead of Omar.\n\nWho finished in 3rd place?",
+    "Answer": "Varun",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "Four competitors (Aditya, Min-Jun, Nadia, Samuel) finished a race in distinct positions:\n• Aditya finished ahead of Samuel.\n• Min-Jun finished ahead of Aditya.\n• Nadia finished ahead of Min-Jun.\n• Samuel did NOT finish in 1st or 2nd place.\n\nWho finished in 2nd place?",
+    "Answer": "Min-Jun",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "A vessel holds 60 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+    "Answer": "45.07 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "In Bengaluru, there are two urns: the Red urn contains 1 white and 5 black balls; the Blue urn contains 5 white and 1 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
+    "Answer": "1/6",
+    "Type": "Probability"
+  },
+  {
+    "Question": "A manager wishes to distribute 10 keyboards among 5 departments (Engineering, Logistics, Product, Customer Support, Finance), ensuring each department gets at least 2. In how many ways can this be done?",
+    "Answer": "1",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Rule in Montreal: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+    "Answer": "Project Helios did not receive a green-belt grant",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "Identify the next term:\n\n12, 28, 52, 84, 124,  ___",
+    "Answer": "172",
+    "Type": "Number Series"
+  },
+  {
+    "Question": "Jonas is hired by one of two companies: Cobalt Robotics or Crestline Foods (chosen at random). In Cobalt Robotics's Quality Assurance, there are 3 blue folders and 2 red folders. In Crestline Foods's Quality Assurance, there are 1 blue and 6 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Cobalt Robotics?",
+    "Answer": "21/26",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "A solid 10×10×10 cube is painted red on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 3 faces painted?",
+    "Answer": "8",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "What is the remainder when 19^180 is divided by 13?",
+    "Answer": "1",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "Sofia is hired by one of two companies: Evergreen Mills or Cobalt Robotics (chosen at random). In Evergreen Mills's Product, there are 3 blue folders and 3 red folders. In Cobalt Robotics's Product, there are 3 blue and 6 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Evergreen Mills?",
+    "Answer": "3/5",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "What is the remainder when 8^119 is divided by 13?",
+    "Answer": "5",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "At Vanguard Pharma, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 20% while Division B changes by -10%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "-4%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Manish can finish a job in 12 days and Maya in 18 days.\nThey work on alternating days, with Manish starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "14.33 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Meridian Solar computes the remainder when 3^18 is divided by 10. What is the remainder?",
+    "Answer": "9",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "Rahul in Jaipur is determining the residue of 7^12 in Jaipur's lottery system modulo 19. What will be the remainder?",
+    "Answer": "1",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "A vessel holds 100 L of pure milk.\n16 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+    "Answer": "70.56 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "What is the remainder when 19^140 is divided by 7?",
+    "Answer": "4",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "In a quadratic sequence representing annual expansion in Seoul, the numbers are: 14, 22, 32, 44, 58. What is the next number in the sequence?",
+    "Answer": "74",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "Bluepeak Analytics needs to distribute 12 headphoness among 5 departments: Product, Customer Support, Design, Finance, Engineering. Each department must get at least 1 headphoness. How many distinct ways can the distribution be done, assuming headphoness are identical?",
+    "Answer": "330",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "Vikram can finish a job in 9 days and Amara in 18 days.\nThey work on alternating days, with Vikram starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "12 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "A manager wishes to distribute 10 coffee bags among 4 departments (Design, Product, Operations, Quality Assurance), ensuring each department gets at least 2. In how many ways can this be done?",
+    "Answer": "10",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "At Beacon Energy, Division A generates 60% of total revenue and Division B generates 40%.\nNext year, Division A grows by 20% while Division B changes by 20%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "20%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "In a quadratic sequence representing trees planted in Vancouver, the numbers are: 1, 9, 19, 31, 45, 61, 79. What is the next number in the sequence?",
+    "Answer": "99",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "Urn A has 6 red and 5 blue balls. Urn B has 2 red and 2 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+    "Answer": "12/23",
+    "Type": "Probability"
+  },
+  {
+    "Question": "In a quadratic sequence representing trees planted in Rome, the numbers are: 3, 7, 13, 21, 31. What is the next number in the sequence?",
+    "Answer": "43",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "Sophia in Ahmedabad is determining the residue of 5^13 in Ahmedabad's lottery system modulo 11. What will be the remainder?",
+    "Answer": "4",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "Report from Manila: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
     "Answer": "That applicant scored above 75 in screening",
     "Type": "Critical Reasoning"
   },
   {
-    "Question": "Finding in Stockholm: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
-    "Answer": "No certain conclusion about wait times follows",
-    "Type": "Critical Reasoning"
+    "Question": "Identify the next term:\n\n15, 32, 57, 90, 131,  ___",
+    "Answer": "180",
+    "Type": "Number Series"
   },
   {
-    "Question": "A solid 9×9×9 cube is painted blue on all outer faces and cut into 729 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
-    "Answer": "294",
-    "Type": "Spatial Reasoning"
+    "Question": "Four competitors (Freya, Marco, Tessa, Wei) finished a race in distinct positions:\n• Freya did NOT finish in 1st or 2nd place.\n• Wei finished ahead of Marco.\n• Tessa finished ahead of Wei.\n• Marco finished ahead of Freya.\n\nWho finished in 3rd place?",
+    "Answer": "Marco",
+    "Type": "Logic Puzzles"
   },
   {
-    "Question": "Isabella can finish a job in 14 days and Yusuf in 21 days.\nThey work on alternating days, with Isabella starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "16.67 days",
-    "Type": "Time & Work"
+    "Question": "At Cobalt Robotics, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 30% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "21%",
+    "Type": "Data Interpretation"
   },
   {
-    "Question": "Liam can finish a job in 9 days and Hannah in 18 days.\nThey work on alternating days, with Liam starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "12 days",
-    "Type": "Time & Work"
+    "Question": "Meridian Solar needs to distribute 9 bread loafs among 3 departments: Research, Logistics, Product. Each department must get at least 2 bread loafs. How many distinct ways can the distribution be done, assuming bread loafs are identical?",
+    "Answer": "10",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "Sophia is hired by one of two companies: Harborview Tech or Vanguard Pharma (chosen at random). In Harborview Tech's Design, there are 6 blue folders and 1 red folders. In Vanguard Pharma's Design, there are 3 blue and 6 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Harborview Tech?",
+    "Answer": "18/25",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "What is the units digit of 13^96?",
+    "Answer": "1",
+    "Type": "Number System"
+  },
+  {
+    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 8:35?",
+    "Answer": "47.5°",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "Harborview Tech needs to distribute 13 keyboards among 4 departments: Design, Customer Support, Operations, Logistics. Each department must get at least 3 keyboards. How many distinct ways can the distribution be done, assuming keyboards are identical?",
+    "Answer": "4",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "Lucas (6 m/s) and Freya (2 m/s) start together on a 600 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
+    "Answer": "75 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Mei in Chennai is calculating the remainder of 8^21 when divided by 19. What will be the remainder?",
+    "Answer": "18",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "Crestline Foods needs to distribute 13 puzzle boxs among 4 departments: Customer Support, Quality Assurance, Design, Operations. Each department must get at least 1 puzzle boxs. How many distinct ways can the distribution be done, assuming puzzle boxs are identical?",
+    "Answer": "220",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "What is the remainder when 4^77 is divided by 5?",
+    "Answer": "4",
+    "Type": "Number Theory"
   },
   {
     "Question": "A vessel holds 80 L of pure milk.\n16 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
@@ -215,84 +280,894 @@
     "Type": "Quantitative Finance"
   },
   {
-    "Question": "At Redwood Publishing, Division A generates 60% of total revenue and Division B generates 40%.\nNext year, Division A grows by 15% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "15%",
-    "Type": "Data Interpretation"
+    "Question": "Kenji can finish a job in 14 days and Kofi in 21 days.\nThey work on alternating days, with Kenji starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "16.67 days",
+    "Type": "Time & Work"
   },
   {
-    "Question": "Four competitors (Diya, Isabella, Ishita, Jonas) finished a race in distinct positions:\n• Jonas finished ahead of Isabella.\n• Diya did NOT finish in 1st or 2nd place.\n• Ishita finished ahead of Jonas.\n• Isabella finished ahead of Diya.\n\nWho finished in 4th place?",
-    "Answer": "Diya",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 21\nStatement II: x − y = 7",
-    "Answer": "Both I and II together are required",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "In a survey of 63 people:\n• 25 like Coffee, 26 like Tea, 30 like Juice\n• 9 like Coffee & Tea, 10 like Tea & Juice, 8 like Coffee & Juice\n• 3 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "6",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "Isabella (7 m/s) and Kofi (5 m/s) start together on a 480 m circular track running in the SAME direction.\nAfter how many seconds does Isabella first lap Kofi?",
-    "Answer": "240 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "What day of the week falls on November 06, 2029?",
-    "Answer": "Tuesday",
+    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 8:12?",
+    "Answer": "174°",
     "Type": "Clocks & Calendars"
   },
   {
-    "Question": "A vessel holds 100 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-    "Answer": "77.87 L",
-    "Type": "Quantitative Finance"
+    "Question": "Identify the next term:\n\n8, 18, 32, 50, 72,  ___",
+    "Answer": "98",
+    "Type": "Number Series"
   },
   {
-    "Question": "Report from Lisbon: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
-    "Answer": "That applicant scored above 75 in screening",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "What is the remainder when 18^121 is divided by 11?",
-    "Answer": "7",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "A solid 4×4×4 cube is painted blue on all outer faces and cut into 64 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
-    "Answer": "8",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "What is the exact value of x (real number)?\n\nStatement I: x² = 121\nStatement II: |x| = 11",
-    "Answer": "Even together, they are insufficient",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "Find the smallest positive integer greater than 20 that leaves a remainder of 4 when divided by 10, 15, and 20.",
-    "Answer": "64",
-    "Type": "Number System"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 25\nStatement II: x − y = -3",
+    "Question": "What is the exact value of x?\n\nStatement I: x + y = 14\nStatement II: x − y = 6",
     "Answer": "Both I and II together are required",
     "Type": "Data Sufficiency"
   },
   {
-    "Question": "Priya (12 m/s) and Amelia (10 m/s) start together on a 480 m circular track running in the SAME direction.\nAfter how many seconds does Priya first lap Amelia?",
-    "Answer": "240 sec",
-    "Type": "Motion"
+    "Question": "At Cobalt Robotics, Division A generates 25% of total revenue and Division B generates 75%.\nNext year, Division A grows by 10% while Division B changes by -10%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "-5%",
+    "Type": "Data Interpretation"
   },
   {
-    "Question": "Ji-Hoon can finish a job in 10 days and Kofi in 15 days.\nThey work on alternating days, with Ji-Hoon starting on Day 1.\nIn how many days is the job completed?",
+    "Question": "Maya can finish a job in 10 days and Kabir in 15 days.\nThey work on alternating days, with Maya starting on Day 1.\nIn how many days is the job completed?",
     "Answer": "12 days",
     "Type": "Time & Work"
   },
   {
-    "Question": "Urn A has 2 red and 5 blue balls. Urn B has 3 red and 5 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "16/37",
+    "Question": "A solid 5×5×5 cube is painted red on all outer faces and cut into 125 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 3 faces painted?",
+    "Answer": "8",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "A solid 10×10×10 cube is painted yellow on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
+    "Answer": "96",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "Hana can finish a job in 14 days and Shreya in 21 days.\nThey work on alternating days, with Hana starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "16.67 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Silverline Motors computes the remainder when 4^24 is divided by 11. What is the remainder?",
+    "Answer": "3",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "At Vanguard Pharma, Division A generates 25% of total revenue and Division B generates 75%.\nNext year, Division A grows by 10% while Division B changes by -10%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "-5%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "In a survey of 72 people:\n• 34 like Coffee, 28 like Tea, 26 like Juice\n• 13 like Coffee & Tea, 11 like Tea & Juice, 10 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "13",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "Four competitors (Hannah, Priya, Shreya, Sophia) finished a race in distinct positions:\n• Shreya did NOT finish in 1st or 2nd place.\n• Hannah finished ahead of Sophia.\n• Priya finished ahead of Hannah.\n• Sophia finished ahead of Shreya.\n\nWho finished in 2nd place?",
+    "Answer": "Hannah",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "How many integer solutions exist for\nx₁ + ... + x_3 = 7 where each variable is non-negative?",
+    "Answer": "36",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Karan (librarian) and Chloe (photographer) are tasked to organize tables in workshop. Karan can complete 11 units per day, while Chloe can do 5 units per day. They alternate days starting with Karan. If the total work is 91 units, in how many days will they finish the task?",
+    "Answer": "11",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "A vessel holds 50 L of pure milk.\n20 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+    "Answer": "18 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "Amelia (10 m/s) and Vikram (12 m/s) start simultaneously from point S on a 360 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+    "Answer": "180 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "What is the exact value of x?\n\nStatement I: 3x = 12\nStatement II: x > 1",
+    "Answer": "Statement I alone is sufficient",
+    "Type": "Data Sufficiency"
+  },
+  {
+    "Question": "Urn A has 3 red and 5 blue balls. Urn B has 5 red and 5 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+    "Answer": "3/7",
     "Type": "Probability"
+  },
+  {
+    "Question": "Rule in Seoul: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+    "Answer": "Project Helios did not receive a green-belt grant",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "What is the units digit of 18^170?",
+    "Answer": "4",
+    "Type": "Number System"
+  },
+  {
+    "Question": "Summit Textiles needs to distribute 12 tripods among 3 departments: Quality Assurance, Marketing, Operations. Each department must get at least 2 tripods. How many distinct ways can the distribution be done, assuming tripods are identical?",
+    "Answer": "28",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "Finding in Warsaw: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
+    "Answer": "No certain conclusion about wait times follows",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "Marco can finish a job in 12 days and Daniel in 18 days.\nThey work on alternating days, with Marco starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "14.33 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Karan (6 m/s) and Hannah (8 m/s) start simultaneously from point S on a 360 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+    "Answer": "180 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Policy in Toronto: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+    "Answer": "Corridor B has not been electrified",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "Urn A has 4 red and 3 blue balls. Urn B has 2 red and 6 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+    "Answer": "16/23",
+    "Type": "Probability"
+  },
+  {
+    "Question": "What is the units digit of 24^170?",
+    "Answer": "6",
+    "Type": "Number System"
+  },
+  {
+    "Question": "A solid 10×10×10 cube is painted blue on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
+    "Answer": "384",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "What is the remainder when 9^111 is divided by 13?",
+    "Answer": "1",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "Kenji (9 m/s) and Sofia (6 m/s) start together on a 480 m circular track running in the SAME direction.\nAfter how many seconds does Kenji first lap Sofia?",
+    "Answer": "160 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "A solid 3×3×3 cube is painted red on all outer faces and cut into 27 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 3 faces painted?",
+    "Answer": "8",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "A manager wishes to distribute 11 sneakerss among 5 departments (Operations, Logistics, Product, Quality Assurance, Marketing), ensuring each department gets at least 2. In how many ways can this be done?",
+    "Answer": "5",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "How many integer solutions exist for\nx₁ + ... + x_3 = 9 where each variable is ≥ 1?",
+    "Answer": "28",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Identify the next term:\n\n10, 26, 50, 82, 122,  ___",
+    "Answer": "170",
+    "Type": "Number Series"
+  },
+  {
+    "Question": "Identify the next term:\n\n8, 18, 34, 56, 84,  ___",
+    "Answer": "118",
+    "Type": "Number Series"
+  },
+  {
+    "Question": "A solid 8×8×8 cube is painted blue on all outer faces and cut into 512 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
+    "Answer": "216",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "A solid 10×10×10 cube is painted green on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
+    "Answer": "512",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "Northstar Logistics needs to distribute 13 kettles among 3 departments: Finance, Product, Engineering. Each department must get at least 3 kettles. How many distinct ways can the distribution be done, assuming kettles are identical?",
+    "Answer": "15",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "In a survey of 69 people:\n• 24 like Coffee, 29 like Tea, 33 like Juice\n• 12 like Coffee & Tea, 12 like Tea & Juice, 12 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "11",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "A vessel holds 100 L of pure milk.\n12 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+    "Answer": "77.44 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "At Oakridge Retail, Division A generates 30% of total revenue and Division B generates 70%.\nNext year, Division A grows by 10% while Division B changes by 10%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "10%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Rule in Boston: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+    "Answer": "Project Helios did not receive a green-belt grant",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "What is the units digit of 47^84?",
+    "Answer": "1",
+    "Type": "Number System"
+  },
+  {
+    "Question": "Freya (journalist) and Mei (carpenter) are tasked to install decor at science lab. Freya can complete 14 units per day, while Mei can do 12 units per day. They alternate days starting with Freya. If the total work is 84 units, in how many days will they finish the task?",
+    "Answer": "7",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "Diego (4 m/s) and Omar (6 m/s) start together on a 400 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
+    "Answer": "40 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Nadia in Seoul is computing the balance after allocating 5^19 units in Seoul with groups of 13. What will be the remainder?",
+    "Answer": "8",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "In a survey of 90 people:\n• 41 like Coffee, 30 like Tea, 37 like Juice\n• 13 like Coffee & Tea, 12 like Tea & Juice, 11 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "14",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "Kavya in Nairobi is calculating the remainder of 3^15 when divided by 17. What will be the remainder?",
+    "Answer": "6",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 1:50?",
+    "Answer": "115°",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "Rishi (electrician) and Dev (musician) are tasked to set up lights in cafe. Rishi can complete 13 units per day, while Dev can do 9 units per day. They alternate days starting with Rishi. If the total work is 104 units, in how many days will they finish the task?",
+    "Answer": "10",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "A solid 9×9×9 cube is painted green on all outer faces and cut into 729 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
+    "Answer": "84",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "What is the remainder when 11^109 is divided by 5?",
+    "Answer": "1",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "Jonas (professor) and Suresh (economist) are tasked to arrange chairs in concert hall. Jonas can complete 10 units per day, while Suresh can do 5 units per day. They alternate days starting with Jonas. If the total work is 103 units, in how many days will they finish the task?",
+    "Answer": "14",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "Crestline Foods needs to distribute 11 blenders among 4 departments: Logistics, Quality Assurance, Product, Marketing. Each department must get at least 2 blenders. How many distinct ways can the distribution be done, assuming blenders are identical?",
+    "Answer": "20",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "Isabella (carpenter) and Varun (sculptor) are tasked to set up lights in sports complex. Isabella can complete 14 units per day, while Varun can do 11 units per day. They alternate days starting with Isabella. If the total work is 117 units, in how many days will they finish the task?",
+    "Answer": "10",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "Rohan in Prague is computing the balance after allocating 9^13 units in Prague with groups of 17. What will be the remainder?",
+    "Answer": "8",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "Four competitors (Amara, Chloe, Isabella, Leo) finished a race in distinct positions:\n• Chloe finished ahead of Amara.\n• Amara finished ahead of Leo.\n• Leo did NOT finish in 1st or 2nd place.\n• Isabella finished ahead of Chloe.\n\nWho finished in 2nd place?",
+    "Answer": "Chloe",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "In Vienna, there are two urns: the Red urn contains 2 white and 2 black balls; the Blue urn contains 2 white and 2 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
+    "Answer": "1/2",
+    "Type": "Probability"
+  },
+  {
+    "Question": "Four competitors (Ji-Hoon, Kavya, Sneha, Tessa) finished a race in distinct positions:\n• Tessa did NOT finish in 1st or 2nd place.\n• Sneha finished ahead of Tessa.\n• Kavya finished ahead of Ji-Hoon.\n• Ji-Hoon finished ahead of Sneha.\n\nWho finished in 1st place?",
+    "Answer": "Kavya",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "Riya (musician) and Layla (electrician) are tasked to arrange chairs in science lab. Riya can complete 10 units per day, while Layla can do 4 units per day. They alternate days starting with Riya. If the total work is 101 units, in how many days will they finish the task?",
+    "Answer": "15",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "Dev (4 m/s) and Varun (2 m/s) start together on a 240 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
+    "Answer": "40 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "What is the units digit of 42^175?",
+    "Answer": "8",
+    "Type": "Number System"
+  },
+  {
+    "Question": "Nikhil and Diya are hired to assemble a blender. Nikhil alone can finish it in 8 days, Diya alone in 13 days. They work on alternate days starting with Nikhil. In how many days will the assembly be completed?",
+    "Answer": "10",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Ananya is hired by one of two companies: Crestline Foods or Evergreen Mills (chosen at random). In Crestline Foods's Finance, there are 6 blue folders and 1 red folders. In Evergreen Mills's Finance, there are 1 blue and 4 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Crestline Foods?",
+    "Answer": "30/37",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "A vessel holds 100 L of pure milk.\n16 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+    "Answer": "59.27 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "In a quadratic sequence representing parking slots added yearly in Nairobi, the numbers are: 8, 19, 32, 47, 64. What is the next number in the sequence?",
+    "Answer": "83",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "Urn A has 3 red and 6 blue balls. Urn B has 6 red and 5 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+    "Answer": "11/29",
+    "Type": "Probability"
+  },
+  {
+    "Question": "Liam is hired by one of two companies: Pinnacle Instruments or Summit Textiles (chosen at random). In Pinnacle Instruments's Logistics, there are 4 blue folders and 2 red folders. In Summit Textiles's Logistics, there are 1 blue and 4 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Pinnacle Instruments?",
+    "Answer": "10/13",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "How many integer solutions exist for\nx₁ + ... + x_3 = 11 where each variable is ≥ 2?",
+    "Answer": "21",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Rohan (musician) and Nikhil (carpenter) are tasked to organize tables in clinic. Rohan can complete 11 units per day, while Nikhil can do 4 units per day. They alternate days starting with Rohan. If the total work is 85 units, in how many days will they finish the task?",
+    "Answer": "11",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "At Bluepeak Analytics, Division A generates 30% of total revenue and Division B generates 70%.\nNext year, Division A grows by 10% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "13.5%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Four competitors (Amara, Daniel, Diya, Neha) finished a race in distinct positions:\n• Diya did NOT finish in 1st or 2nd place.\n• Daniel finished ahead of Diya.\n• Amara finished ahead of Daniel.\n• Neha finished ahead of Amara.\n\nWho finished in 2nd place?",
+    "Answer": "Amara",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "Four competitors (Karan, Manish, Mei, Nikhil) finished a race in distinct positions:\n• Nikhil did NOT finish in 1st or 2nd place.\n• Manish finished ahead of Mei.\n• Karan finished ahead of Nikhil.\n• Mei finished ahead of Karan.\n\nWho finished in 2nd place?",
+    "Answer": "Mei",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "Four competitors (Aanya, Dev, Ethan, Sofia) finished a race in distinct positions:\n• Ethan finished ahead of Dev.\n• Dev finished ahead of Aanya.\n• Sofia did NOT finish in 1st or 2nd place.\n• Aanya finished ahead of Sofia.\n\nWho finished in 2nd place?",
+    "Answer": "Dev",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "A solid 9×9×9 cube is painted black on all outer faces and cut into 729 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
+    "Answer": "84",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "Policy in San Diego: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+    "Answer": "Corridor B has not been electrified",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "At Vanguard Pharma, Division A generates 25% of total revenue and Division B generates 75%.\nNext year, Division A grows by 20% while Division B changes by 10%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "12.5%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Finding in Pune: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
+    "Answer": "No certain conclusion about wait times follows",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "Urn A has 6 red and 5 blue balls. Urn B has 5 red and 4 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+    "Answer": "54/109",
+    "Type": "Probability"
+  },
+  {
+    "Question": "At Cobalt Robotics, Division A generates 60% of total revenue and Division B generates 40%.\nNext year, Division A grows by 30% while Division B changes by -10%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "14%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Urn A has 4 red and 5 blue balls. Urn B has 5 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+    "Answer": "32/77",
+    "Type": "Probability"
+  },
+  {
+    "Question": "Layla can finish a job in 9 days and Karan in 18 days.\nThey work on alternating days, with Layla starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "12 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "In Lisbon, a sequence has constant second differences. First three terms are 13, 36, and 67. What is the 8th term of the sequence?",
+    "Answer": "342",
+    "Type": "Number Series"
+  },
+  {
+    "Question": "In a survey of 84 people:\n• 43 like Coffee, 36 like Tea, 30 like Juice\n• 18 like Coffee & Tea, 14 like Tea & Juice, 13 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "12",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "Meridian Solar needs to distribute 12 picture frames among 4 departments: Customer Support, Finance, Product, Logistics. Each department must get at least 2 picture frames. How many distinct ways can the distribution be done, assuming picture frames are identical?",
+    "Answer": "35",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "What is the remainder when 19^142 is divided by 7?",
+    "Answer": "2",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "A vessel holds 80 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+    "Answer": "61.25 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "Bluepeak Analytics needs to distribute 12 flower bouquets among 4 departments: Quality Assurance, Product, Customer Support, Operations. Each department must get at least 2 flower bouquets. How many distinct ways can the distribution be done, assuming flower bouquets are identical?",
+    "Answer": "35",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "What day of the week falls on February 24, 2021?",
+    "Answer": "Wednesday",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "How many trailing zeros appear at the end of 97! (factorial of 97)?",
+    "Answer": "22",
+    "Type": "Number System"
+  },
+  {
+    "Question": "Rishi (10 m/s) and Vikram (12 m/s) start simultaneously from point S on a 600 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+    "Answer": "300 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Siddharth is hired by one of two companies: Summit Textiles or Evergreen Mills (chosen at random). In Summit Textiles's Product, there are 6 blue folders and 3 red folders. In Evergreen Mills's Product, there are 3 blue and 5 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Summit Textiles?",
+    "Answer": "16/25",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "Identify the next term:\n\n14, 23, 36, 53, 74,  ___",
+    "Answer": "99",
+    "Type": "Number Series"
+  },
+  {
+    "Question": "Four competitors (Diya, Liam, Shreya, Zara) finished a race in distinct positions:\n• Shreya did NOT finish in 1st or 2nd place.\n• Diya finished ahead of Zara.\n• Liam finished ahead of Shreya.\n• Zara finished ahead of Liam.\n\nWho finished in 2nd place?",
+    "Answer": "Zara",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "Policy in Singapore: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+    "Answer": "Corridor B has not been electrified",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "Maya is hired by one of two companies: Crestline Foods or Oakridge Retail (chosen at random). In Crestline Foods's Product, there are 6 blue folders and 1 red folders. In Oakridge Retail's Product, there are 3 blue and 6 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Crestline Foods?",
+    "Answer": "18/25",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "Clearwater Foods needs to distribute 10 sunglassess among 5 departments: Marketing, Customer Support, Finance, Design, Quality Assurance. Each department must get at least 2 sunglassess. How many distinct ways can the distribution be done, assuming sunglassess are identical?",
+    "Answer": "1",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "Urn A has 5 red and 3 blue balls. Urn B has 6 red and 5 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+    "Answer": "55/103",
+    "Type": "Probability"
+  },
+  {
+    "Question": "What day of the week falls on February 01, 2010?",
+    "Answer": "Monday",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 1:40?",
+    "Answer": "170°",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "What is the units digit of 94^49?",
+    "Answer": "4",
+    "Type": "Number System"
+  },
+  {
+    "Question": "In a survey of 77 people:\n• 30 like Coffee, 33 like Tea, 34 like Juice\n• 12 like Coffee & Tea, 14 like Tea & Juice, 11 like Coffee & Juice\n• 6 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "11",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "What is the exact value of x (real number)?\n\nStatement I: x² = 196\nStatement II: |x| = 14",
+    "Answer": "Even together, they are insufficient",
+    "Type": "Data Sufficiency"
+  },
+  {
+    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 9:10?",
+    "Answer": "145°",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "Olivia (chemist) and Noah (teacher) are tasked to organize tables in botanical garden. Olivia can complete 15 units per day, while Noah can do 12 units per day. They alternate days starting with Olivia. If the total work is 86 units, in how many days will they finish the task?",
+    "Answer": "7",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "What is the units digit of 77^71?",
+    "Answer": "3",
+    "Type": "Number System"
+  },
+  {
+    "Question": "Amara is hired by one of two companies: Northstar Logistics or Oakridge Retail (chosen at random). In Northstar Logistics's Quality Assurance, there are 4 blue folders and 3 red folders. In Oakridge Retail's Quality Assurance, there are 3 blue and 7 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Northstar Logistics?",
+    "Answer": "40/61",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "Sneha (designer) and Ishita (plumber) are tasked to organize tables in workshop. Sneha can complete 13 units per day, while Ishita can do 6 units per day. They alternate days starting with Sneha. If the total work is 98 units, in how many days will they finish the task?",
+    "Answer": "11",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "Four competitors (Diego, Hannah, Isabella, Zara) finished a race in distinct positions:\n• Diego did NOT finish in 1st or 2nd place.\n• Hannah finished ahead of Zara.\n• Isabella finished ahead of Hannah.\n• Zara finished ahead of Diego.\n\nWho finished in 3rd place?",
+    "Answer": "Zara",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "Four competitors (Hannah, Kofi, Tessa, Wei) finished a race in distinct positions:\n• Hannah finished ahead of Kofi.\n• Kofi finished ahead of Wei.\n• Wei finished ahead of Tessa.\n• Tessa did NOT finish in 1st or 2nd place.\n\nWho finished in 3rd place?",
+    "Answer": "Wei",
+    "Type": "Logic Puzzles"
+  },
+  {
+    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 4:15?",
+    "Answer": "37.5°",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "Omar in Vancouver is computing the balance after allocating 9^16 units in Vancouver with groups of 17. What will be the remainder?",
+    "Answer": "1",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "Emma (7 m/s) and Kenji (3 m/s) start together on a 480 m circular track running in the SAME direction.\nAfter how many seconds does Emma first lap Kenji?",
+    "Answer": "120 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "A vessel holds 40 L of pure milk.\n16 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
+    "Answer": "14.4 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "How many integer solutions exist for\nx₁ + ... + x_4 = 4 where each variable is non-negative?",
+    "Answer": "35",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "In a quadratic sequence representing books added to library in Hyderabad, the numbers are: 32, 44, 58, 74, 92. What is the next number in the sequence?",
+    "Answer": "112",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "Meridian Solar needs to distribute 10 camera bags among 3 departments: Marketing, Research, Finance. Each department must get at least 3 camera bags. How many distinct ways can the distribution be done, assuming camera bags are identical?",
+    "Answer": "3",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "In a survey of 82 people:\n• 31 like Coffee, 33 like Tea, 39 like Juice\n• 13 like Coffee & Tea, 15 like Tea & Juice, 14 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "13",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "In a quadratic sequence representing annual expansion in Chennai, the numbers are: 15, 19, 25, 33, 43. What is the next number in the sequence?",
+    "Answer": "55",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "In a quadratic sequence representing new members joining club in Jaipur, the numbers are: 21, 34, 49, 66, 85, 106, 129. What is the next number in the sequence?",
+    "Answer": "154",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "In a quadratic sequence representing books added to library in New York, the numbers are: 31, 42, 55, 70, 87, 106, 127. What is the next number in the sequence?",
+    "Answer": "150",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "Pooja (5 m/s) and Sneha (6 m/s) start simultaneously from point S on a 360 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+    "Answer": "360 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "In a quadratic sequence representing new members joining club in Berlin, the numbers are: 52, 68, 86, 106, 128. What is the next number in the sequence?",
+    "Answer": "152",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "In a quadratic sequence representing parking slots added yearly in Paris, the numbers are: 12, 21, 32, 45, 60, 77, 96. What is the next number in the sequence?",
+    "Answer": "117",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "Chloe (10 m/s) and Pooja (4 m/s) start together on a 600 m circular track running in the SAME direction.\nAfter how many seconds does Chloe first lap Pooja?",
+    "Answer": "100 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "A solid 10×10×10 cube is painted blue on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
+    "Answer": "512",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "In a quadratic sequence representing trees planted in Zurich, the numbers are: 24, 38, 54, 72, 92, 114, 138. What is the next number in the sequence?",
+    "Answer": "164",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "What is the exact value of x?\n\nStatement I: x + y = 18\nStatement II: x − y = -2",
+    "Answer": "Both I and II together are required",
+    "Type": "Data Sufficiency"
+  },
+  {
+    "Question": "Sofia in Dublin is finding leftover tickets after distributing 6^17 among groups of 7. What will be the remainder?",
+    "Answer": "6",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "What is the exact value of x (real number)?\n\nStatement I: x² = 144\nStatement II: |x| = 12",
+    "Answer": "Even together, they are insufficient",
+    "Type": "Data Sufficiency"
+  },
+  {
+    "Question": "How many trailing zeros appear at the end of 74! (factorial of 74)?",
+    "Answer": "16",
+    "Type": "Number System"
+  },
+  {
+    "Question": "At Northstar Logistics, Division A generates 30% of total revenue and Division B generates 70%.\nNext year, Division A grows by 20% while Division B changes by 5%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "9.5%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "A manager wishes to distribute 8 wristwatchs among 3 departments (Product, Engineering, Logistics), ensuring each department gets at least 2. In how many ways can this be done?",
+    "Answer": "6",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Wei is hired by one of two companies: Harborview Tech or Bluepeak Analytics (chosen at random). In Harborview Tech's Research, there are 4 blue folders and 1 red folders. In Bluepeak Analytics's Research, there are 2 blue and 5 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Harborview Tech?",
+    "Answer": "14/19",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "How many integer solutions exist for\nx₁ + ... + x_4 = 5 where each variable is non-negative?",
+    "Answer": "56",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Kavya in Boston is calculating the remainder of 5^19 when divided by 17. What will be the remainder?",
+    "Answer": "6",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "Zara (musician) and Ethan (carpenter) are tasked to install decor at bookshop. Zara can complete 11 units per day, while Ethan can do 6 units per day. They alternate days starting with Zara. If the total work is 64 units, in how many days will they finish the task?",
+    "Answer": "8",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "In a survey of 70 people:\n• 31 like Coffee, 27 like Tea, 28 like Juice\n• 9 like Coffee & Tea, 13 like Tea & Juice, 8 like Coffee & Juice\n• 3 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "11",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "What is the units digit of 73^122?",
+    "Answer": "9",
+    "Type": "Number System"
+  },
+  {
+    "Question": "Ishita in Vienna is finding leftover tickets after distributing 7^12 among groups of 11. What will be the remainder?",
+    "Answer": "5",
+    "Type": "Number Theory / Modular Arithmetic"
+  },
+  {
+    "Question": "In a survey of 70 people:\n• 31 like Coffee, 33 like Tea, 34 like Juice\n• 14 like Coffee & Tea, 15 like Tea & Juice, 17 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "10",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "Identify the next term:\n\n16, 26, 40, 58, 80,  ___",
+    "Answer": "106",
+    "Type": "Number Series"
+  },
+  {
+    "Question": "Kofi can finish a job in 8 days and Mateo in 12 days.\nThey work on alternating days, with Kofi starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "9.5 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "What is the remainder when 8^135 is divided by 7?",
+    "Answer": "1",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "What day of the week falls on October 02, 2024?",
+    "Answer": "Wednesday",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "Urn A has 3 red and 4 blue balls. Urn B has 2 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
+    "Answer": "15/29",
+    "Type": "Probability"
+  },
+  {
+    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 3:25?",
+    "Answer": "47.5°",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "Beacon Energy needs to distribute 10 sketchbooks among 3 departments: Research, Quality Assurance, Product. Each department must get at least 1 sketchbooks. How many distinct ways can the distribution be done, assuming sketchbooks are identical?",
+    "Answer": "36",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "Freya can finish a job in 12 days and Tessa in 24 days.\nThey work on alternating days, with Freya starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "16 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "In Stockholm, there are two urns: the Red urn contains 3 white and 4 black balls; the Blue urn contains 1 white and 5 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
+    "Answer": "18/25",
+    "Type": "Probability"
+  },
+  {
+    "Question": "In a quadratic sequence representing new members joining club in San Diego, the numbers are: 40, 54, 70, 88, 108. What is the next number in the sequence?",
+    "Answer": "130",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "A manager wishes to distribute 11 olive oil bottles among 3 departments (Engineering, Marketing, Operations), ensuring each department gets at least 1. In how many ways can this be done?",
+    "Answer": "45",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "Aditya is hired by one of two companies: Pinnacle Instruments or Redwood Publishing (chosen at random). In Pinnacle Instruments's Operations, there are 3 blue folders and 2 red folders. In Redwood Publishing's Operations, there are 3 blue and 4 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Pinnacle Instruments?",
+    "Answer": "7/12",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "In a survey of 84 people:\n• 37 like Coffee, 31 like Tea, 38 like Juice\n• 11 like Coffee & Tea, 10 like Tea & Juice, 14 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "8",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 5:45?",
+    "Answer": "97.5°",
+    "Type": "Clocks & Calendars"
+  },
+  {
+    "Question": "What is the exact value of x (real number)?\n\nStatement I: x² = 9\nStatement II: |x| = 3",
+    "Answer": "Even together, they are insufficient",
+    "Type": "Data Sufficiency"
+  },
+  {
+    "Question": "Identify the next term:\n\n15, 25, 39, 57, 79,  ___",
+    "Answer": "105",
+    "Type": "Number Series"
+  },
+  {
+    "Question": "What is the remainder when 8^171 is divided by 5?",
+    "Answer": "2",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "A vessel holds 40 L of pure milk.\n16 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+    "Answer": "8.64 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "What is the exact value of x?\n\nStatement I: 4x = 48\nStatement II: x > 9",
+    "Answer": "Statement I alone is sufficient",
+    "Type": "Data Sufficiency"
+  },
+  {
+    "Question": "Hana can finish a job in 9 days and Manish in 18 days.\nThey work on alternating days, with Hana starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "12 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Oakridge Retail needs to distribute 10 wallets among 5 departments: Research, Quality Assurance, Finance, Engineering, Marketing. Each department must get at least 2 wallets. How many distinct ways can the distribution be done, assuming wallets are identical?",
+    "Answer": "1",
+    "Type": "Combinatorics / Stars & Bars"
+  },
+  {
+    "Question": "Diego can finish a job in 15 days and Samuel in 20 days.\nThey work on alternating days, with Diego starting on Day 1.\nIn how many days is the job completed?",
+    "Answer": "17 days",
+    "Type": "Time & Work"
+  },
+  {
+    "Question": "Priya (watchmaker) and Sofia (carpenter) are tasked to set up lights in library. Priya can complete 8 units per day, while Sofia can do 6 units per day. They alternate days starting with Priya. If the total work is 76 units, in how many days will they finish the task?",
+    "Answer": "11",
+    "Type": "Time & Work / Alternating Rates"
+  },
+  {
+    "Question": "Kenji is hired by one of two companies: Redwood Publishing or Beacon Energy (chosen at random). In Redwood Publishing's Finance, there are 4 blue folders and 2 red folders. In Beacon Energy's Finance, there are 1 blue and 6 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Redwood Publishing?",
+    "Answer": "14/17",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "Rule in Berlin: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
+    "Answer": "Project Helios did not receive a green-belt grant",
+    "Type": "Critical Reasoning"
+  },
+  {
+    "Question": "Identify the next term:\n\n10, 20, 34, 52, 74,  ___",
+    "Answer": "100",
+    "Type": "Number Series"
+  },
+  {
+    "Question": "In a quadratic sequence representing parking slots added yearly in Toronto, the numbers are: 2, 5, 10, 17, 26. What is the next number in the sequence?",
+    "Answer": "37",
+    "Type": "Number Series / Second-Order Differences"
+  },
+  {
+    "Question": "Sofia (5 m/s) and Isabella (5 m/s) start together on a 300 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
+    "Answer": "30 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "What is the remainder when 16^151 is divided by 5?",
+    "Answer": "1",
+    "Type": "Number Theory"
+  },
+  {
+    "Question": "A solid 9×9×9 cube is painted yellow on all outer faces and cut into 729 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
+    "Answer": "294",
+    "Type": "Spatial Reasoning"
+  },
+  {
+    "Question": "Suresh is hired by one of two companies: Meridian Solar or Summit Textiles (chosen at random). In Meridian Solar's Engineering, there are 5 blue folders and 3 red folders. In Summit Textiles's Engineering, there are 1 blue and 6 red folders. A folder is randomly drawn from the chosen company, and it is blue. What is the exact probability (as a fraction) that it came from Meridian Solar?",
+    "Answer": "35/43",
+    "Type": "Probability / Conditional & Bayes"
+  },
+  {
+    "Question": "A manager wishes to distribute 13 wallets among 4 departments (Design, Finance, Quality Assurance, Operations), ensuring each department gets at least 1. In how many ways can this be done?",
+    "Answer": "220",
+    "Type": "Combinatorics"
+  },
+  {
+    "Question": "At Beacon Energy, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 25% while Division B changes by 20%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "22%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "At Crestline Foods, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 20% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "16%",
+    "Type": "Data Interpretation"
+  },
+  {
+    "Question": "Varun (8 m/s) and Diya (12 m/s) start simultaneously from point S on a 600 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
+    "Answer": "150 sec",
+    "Type": "Motion"
+  },
+  {
+    "Question": "Jonas in Cairo is finding leftover tickets after distributing 6^21 among groups of 11. What will be the remainder?",
+    "Answer": "6",
+    "Type": "Number Theory / Modular Arithmetic"
   },
   {
     "Question": "Identify the next term:\n\n9, 25, 49, 81, 121,  ___",
@@ -300,143 +1175,18 @@
     "Type": "Number Series"
   },
   {
-    "Question": "At Crestline Foods, Division A generates 25% of total revenue and Division B generates 75%.\nNext year, Division A grows by 30% while Division B changes by 5%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "11.2%",
+    "Question": "At Silverline Motors, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 25% while Division B changes by -5%.\nWhat is the net percentage change in total company revenue?",
+    "Answer": "1%",
     "Type": "Data Interpretation"
   },
   {
-    "Question": "How many integer solutions exist for\nx₁ + ... + x_3 = 10 where each variable is ≥ 2?",
-    "Answer": "15",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "A solid 9×9×9 cube is painted blue on all outer faces and cut into 729 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 3 faces painted?",
-    "Answer": "8",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "What day of the week falls on May 17, 2001?",
-    "Answer": "Thursday",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "Four competitors (Ishita, Liam, Nikhil, Suresh) finished a race in distinct positions:\n• Nikhil finished ahead of Suresh.\n• Ishita finished ahead of Nikhil.\n• Liam did NOT finish in 1st or 2nd place.\n• Suresh finished ahead of Liam.\n\nWho finished in 3rd place?",
-    "Answer": "Suresh",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "A solid 5×5×5 cube is painted blue on all outer faces and cut into 125 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
-    "Answer": "36",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "What day of the week falls on January 03, 1996?",
-    "Answer": "Wednesday",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "What is the remainder when 16^54 is divided by 9?",
-    "Answer": "1",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Identify the next term:\n\n15, 29, 49, 75, 107,  ___",
-    "Answer": "145",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "A solid 6×6×6 cube is painted yellow on all outer faces and cut into 216 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
-    "Answer": "96",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "A vessel holds 50 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-    "Answer": "29.64 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "Silverline Motors computes the remainder when 8^20 is divided by 11. What is the remainder?",
-    "Answer": "1",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "What is the remainder when 3^186 is divided by 11?",
-    "Answer": "3",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Cobalt Robotics computes the remainder when 6^16 is divided by 8. What is the remainder?",
-    "Answer": "0",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "In a survey of 78 people:\n• 28 like Coffee, 30 like Tea, 43 like Juice\n• 13 like Coffee & Tea, 14 like Tea & Juice, 12 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "11",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 27\nStatement II: x − y = 1",
+    "Question": "What is the exact value of x?\n\nStatement I: x + y = 12\nStatement II: x − y = -2",
     "Answer": "Both I and II together are required",
     "Type": "Data Sufficiency"
   },
   {
-    "Question": "A solid 3×3×3 cube is painted red on all outer faces and cut into 27 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
-    "Answer": "1",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "Noah (10 m/s) and Arjun (12 m/s) start simultaneously from point S on a 600 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
-    "Answer": "300 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "What is the units digit of 44^100?",
-    "Answer": "6",
-    "Type": "Number System"
-  },
-  {
-    "Question": "Urn A has 3 red and 5 blue balls. Urn B has 4 red and 4 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "3/7",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Identify the next term:\n\n12, 26, 48, 78, 116,  ___",
-    "Answer": "162",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "Meridian Solar computes the remainder when 4^16 is divided by 10. What is the remainder?",
-    "Answer": "6",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Identify the next term:\n\n14, 30, 54, 86, 126,  ___",
-    "Answer": "174",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "At Clearwater Foods, Division A generates 25% of total revenue and Division B generates 75%.\nNext year, Division A grows by 10% while Division B changes by -5%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "-1.2%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "In a survey of 91 people:\n• 39 like Coffee, 36 like Tea, 41 like Juice\n• 11 like Coffee & Tea, 15 like Tea & Juice, 13 like Coffee & Juice\n• 7 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "7",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "How many trailing zeros appear at the end of 140! (factorial of 140)?",
-    "Answer": "34",
-    "Type": "Number System"
-  },
-  {
-    "Question": "A manager wishes to distribute 10 helmets among 3 departments (Research, Engineering, Design), ensuring each department gets at least 1. In how many ways can this be done?",
-    "Answer": "36",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Elena (5 m/s) and Grace (6 m/s) start simultaneously from point S on a 600 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
-    "Answer": "600 sec",
+    "Question": "Emma (9 m/s) and Varun (3 m/s) start together on a 600 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
+    "Answer": "50 sec",
     "Type": "Motion"
   },
   {
@@ -445,414 +1195,29 @@
     "Type": "Data Sufficiency"
   },
   {
-    "Question": "Vikram and Sneha are hired to assemble a wallet. Vikram alone can finish it in 6 days, Sneha alone in 15 days. They work on alternate days starting with Vikram. In how many days will the assembly be completed?",
-    "Answer": "9",
-    "Type": "Time & Work"
+    "Question": "What is the exact value of x (real number)?\n\nStatement I: x² = 121\nStatement II: |x| = 11",
+    "Answer": "Even together, they are insufficient",
+    "Type": "Data Sufficiency"
   },
   {
-    "Question": "What day of the week falls on November 17, 2031?",
-    "Answer": "Monday",
-    "Type": "Clocks & Calendars"
+    "Question": "Mateo (electrician) and Simran (pilot) are tasked to organize tables in farmers market. Mateo can complete 9 units per day, while Simran can do 5 units per day. They alternate days starting with Mateo. If the total work is 104 units, in how many days will they finish the task?",
+    "Answer": "15",
+    "Type": "Time & Work / Alternating Rates"
   },
   {
-    "Question": "Report from San Diego: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
-    "Answer": "That applicant scored above 75 in screening",
+    "Question": "A vessel holds 60 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
+    "Answer": "39.06 L",
+    "Type": "Quantitative Finance"
+  },
+  {
+    "Question": "Policy in Ahmedabad: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
+    "Answer": "Corridor B has not been electrified",
     "Type": "Critical Reasoning"
   },
   {
-    "Question": "What is the remainder when 4^141 is divided by 5?",
-    "Answer": "4",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "What day of the week falls on January 28, 1996?",
+    "Question": "What day of the week falls on July 26, 2020?",
     "Answer": "Sunday",
     "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "In a survey of 69 people:\n• 26 like Coffee, 27 like Tea, 35 like Juice\n• 8 like Coffee & Tea, 13 like Tea & Juice, 13 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "11",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: 5x = 15\nStatement II: x > 1",
-    "Answer": "Statement I alone is sufficient",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "What is the remainder when 10^163 is divided by 11?",
-    "Answer": "10",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Finding in Nairobi: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
-    "Answer": "No certain conclusion about wait times follows",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "What is the remainder when 16^92 is divided by 5?",
-    "Answer": "1",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "In a survey of 91 people:\n• 43 like Coffee, 44 like Tea, 35 like Juice\n• 14 like Coffee & Tea, 14 like Tea & Juice, 14 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "6",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "Four competitors (Hana, Omar, Rohan, Wei) finished a race in distinct positions:\n• Wei finished ahead of Rohan.\n• Omar finished ahead of Wei.\n• Hana did NOT finish in 1st or 2nd place.\n• Rohan finished ahead of Hana.\n\nWho finished in 3rd place?",
-    "Answer": "Rohan",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "In a survey of 65 people:\n• 32 like Coffee, 23 like Tea, 24 like Juice\n• 10 like Coffee & Tea, 8 like Tea & Juice, 12 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "12",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "Finding in Jaipur: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
-    "Answer": "No certain conclusion about wait times follows",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "Aanya (12 m/s) and Isabella (8 m/s) start together on a 600 m circular track running in the SAME direction.\nAfter how many seconds does Aanya first lap Isabella?",
-    "Answer": "150 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 18\nStatement II: x − y = -2",
-    "Answer": "Both I and II together are required",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "What is the units digit of 53^45?",
-    "Answer": "3",
-    "Type": "Number System"
-  },
-  {
-    "Question": "In Bengaluru, a sequence has constant second differences. First three terms are 13, 31, and 55. What is the 8th term of the sequence?",
-    "Answer": "265",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "Kavya (7 m/s) and Maya (5 m/s) start together on a 600 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
-    "Answer": "50 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Four competitors (Diego, Kofi, Omar, Vikram) finished a race in distinct positions:\n• Omar finished ahead of Kofi.\n• Kofi finished ahead of Vikram.\n• Vikram finished ahead of Diego.\n• Diego did NOT finish in 1st or 2nd place.\n\nWho finished in 2nd place?",
-    "Answer": "Kofi",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "What is the remainder when 9^48 is divided by 11?",
-    "Answer": "3",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Urn A has 4 red and 3 blue balls. Urn B has 6 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "6/13",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Four competitors (Aanya, Nadia, Simran, Wei) finished a race in distinct positions:\n• Wei finished ahead of Nadia.\n• Aanya finished ahead of Simran.\n• Simran finished ahead of Wei.\n• Nadia did NOT finish in 1st or 2nd place.\n\nWho finished in 4th place?",
-    "Answer": "Nadia",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 15\nStatement II: x − y = -3",
-    "Answer": "Both I and II together are required",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "What day of the week falls on June 02, 1990?",
-    "Answer": "Saturday",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "Four competitors (Chloe, Hannah, Nandini, Sophia) finished a race in distinct positions:\n• Chloe finished ahead of Sophia.\n• Hannah finished ahead of Nandini.\n• Sophia did NOT finish in 1st or 2nd place.\n• Nandini finished ahead of Chloe.\n\nWho finished in 2nd place?",
-    "Answer": "Nandini",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: 4x = 52\nStatement II: x > 10",
-    "Answer": "Statement I alone is sufficient",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "At Horizon Freight, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 30% while Division B changes by 10%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "14%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "A vessel holds 50 L of pure milk.\n12 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
-    "Answer": "28.88 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "Finding in Singapore: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
-    "Answer": "No certain conclusion about wait times follows",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "A vessel holds 40 L of pure milk.\n8 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
-    "Answer": "25.6 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "Four competitors (Layla, Neha, Noah, Rohan) finished a race in distinct positions:\n• Noah did NOT finish in 1st or 2nd place.\n• Layla finished ahead of Neha.\n• Neha finished ahead of Rohan.\n• Rohan finished ahead of Noah.\n\nWho finished in 4th place?",
-    "Answer": "Noah",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "Urn A has 6 red and 2 blue balls. Urn B has 6 red and 6 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "3/5",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Kavya (4 m/s) and Ethan (8 m/s) start together on a 600 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
-    "Answer": "50 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "What is the units digit of 62^143?",
-    "Answer": "8",
-    "Type": "Number System"
-  },
-  {
-    "Question": "What is the units digit of 33^156?",
-    "Answer": "1",
-    "Type": "Number System"
-  },
-  {
-    "Question": "Hannah (4 m/s) and Rishi (6 m/s) start simultaneously from point S on a 400 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
-    "Answer": "200 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Layla and Varun are hired to assemble a coffee mug. Layla alone can finish it in 9 days, Varun alone in 13 days. They work on alternate days starting with Layla. In how many days will the assembly be completed?",
-    "Answer": "11",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "In a survey of 86 people:\n• 35 like Coffee, 36 like Tea, 29 like Juice\n• 10 like Coffee & Tea, 9 like Tea & Juice, 11 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "12",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "Identify the next term:\n\n14, 25, 40, 59, 82,  ___",
-    "Answer": "109",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "At Meridian Solar, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 20% while Division B changes by -5%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "5%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "What is the remainder when 6^177 is divided by 11?",
-    "Answer": "8",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 14\nStatement II: x − y = -8",
-    "Answer": "Both I and II together are required",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "In a survey of 80 people:\n• 37 like Coffee, 32 like Tea, 39 like Juice\n• 12 like Coffee & Tea, 11 like Tea & Juice, 15 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "5",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "What is the units digit of 38^63?",
-    "Answer": "2",
-    "Type": "Number System"
-  },
-  {
-    "Question": "A solid 9×9×9 cube is painted black on all outer faces and cut into 729 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
-    "Answer": "343",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "A solid 8×8×8 cube is painted black on all outer faces and cut into 512 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
-    "Answer": "72",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "A vessel holds 100 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-    "Answer": "72.9 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "Tanvi (8 m/s) and Samuel (4 m/s) start together on a 240 m circular track running in the SAME direction.\nAfter how many seconds does Tanvi first lap Samuel?",
-    "Answer": "60 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Shreya (8 m/s) and Siddharth (3 m/s) start together on a 400 m circular track running in the SAME direction.\nAfter how many seconds does Shreya first lap Siddharth?",
-    "Answer": "80 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "At Horizon Freight, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 10% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "13%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Rohan can finish a job in 15 days and Rahul in 20 days.\nThey work on alternating days, with Rohan starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "17 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "In a survey of 85 people:\n• 35 like Coffee, 38 like Tea, 36 like Juice\n• 10 like Coffee & Tea, 14 like Tea & Juice, 16 like Coffee & Juice\n• 6 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "10",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 6:10?",
-    "Answer": "125°",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "Karan can finish a job in 8 days and Kavya in 12 days.\nThey work on alternating days, with Karan starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "9.5 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Four competitors (Amara, Nadia, Nandini, Neha) finished a race in distinct positions:\n• Amara finished ahead of Nandini.\n• Neha finished ahead of Amara.\n• Nandini did NOT finish in 1st or 2nd place.\n• Nadia finished ahead of Neha.\n\nWho finished in 3rd place?",
-    "Answer": "Amara",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "How many integer solutions exist for\nx₁ + ... + x_4 = 6 where each variable is non-negative?",
-    "Answer": "84",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "In a survey of 93 people:\n• 37 like Coffee, 36 like Tea, 33 like Juice\n• 11 like Coffee & Tea, 10 like Tea & Juice, 8 like Coffee & Juice\n• 3 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "13",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "What is the remainder when 19^88 is divided by 7?",
-    "Answer": "2",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "Report from Kolkata: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
-    "Answer": "That applicant scored above 75 in screening",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "At Bluepeak Analytics, Division A generates 25% of total revenue and Division B generates 75%.\nNext year, Division A grows by 30% while Division B changes by 5%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "11.2%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Report from Madrid: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
-    "Answer": "That applicant scored above 75 in screening",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "Identify the next term:\n\n15, 31, 55, 87, 127,  ___",
-    "Answer": "175",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "Urn A has 4 red and 2 blue balls. Urn B has 5 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "16/31",
-    "Type": "Probability"
-  },
-  {
-    "Question": "In Sydney, there are two urns: the Red urn contains 5 white and 1 black balls; the Blue urn contains 2 white and 3 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
-    "Answer": "25/37",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Four competitors (Kavya, Lucas, Marco, Omar) finished a race in distinct positions:\n• Omar finished ahead of Marco.\n• Lucas did NOT finish in 1st or 2nd place.\n• Kavya finished ahead of Lucas.\n• Marco finished ahead of Kavya.\n\nWho finished in 2nd place?",
-    "Answer": "Marco",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "Identify the next term:\n\n14, 22, 34, 50, 70,  ___",
-    "Answer": "94",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "At Evergreen Mills, Division A generates 60% of total revenue and Division B generates 40%.\nNext year, Division A grows by 20% while Division B changes by -10%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "8%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "What is the units digit of 28^79?",
-    "Answer": "2",
-    "Type": "Number System"
-  },
-  {
-    "Question": "What is the units digit of 52^46?",
-    "Answer": "4",
-    "Type": "Number System"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: 4x = 24\nStatement II: x > 3",
-    "Answer": "Statement I alone is sufficient",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "Priya (6 m/s) and Tanvi (2 m/s) start together on a 400 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
-    "Answer": "50 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Report from Delhi: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
-    "Answer": "That applicant scored above 75 in screening",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "Diego (6 m/s) and Nadia (8 m/s) start simultaneously from point S on a 240 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
-    "Answer": "120 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "What day of the week falls on November 07, 2035?",
-    "Answer": "Wednesday",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "A vessel holds 50 L of pure milk.\n20 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
-    "Answer": "18 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "Urn A has 5 red and 2 blue balls. Urn B has 6 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "15/29",
-    "Type": "Probability"
-  },
-  {
-    "Question": "A vessel holds 100 L of pure milk.\n16 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-    "Answer": "59.27 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 8:30?",
-    "Answer": "75°",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "Four competitors (Grace, Liam, Rahul, Tessa) finished a race in distinct positions:\n• Grace did NOT finish in 1st or 2nd place.\n• Rahul finished ahead of Liam.\n• Tessa finished ahead of Grace.\n• Liam finished ahead of Tessa.\n\nWho finished in 4th place?",
-    "Answer": "Grace",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "How many integer solutions exist for\nx₁ + ... + x_4 = 12 where each variable is ≥ 1?",
-    "Answer": "165",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "A solid 8×8×8 cube is painted green on all outer faces and cut into 512 identical 1×1×1 unit cubes.\nHow many unit cubes have NO face (0 faces) painted?",
-    "Answer": "216",
-    "Type": "Spatial Reasoning"
   },
   {
     "Question": "How many integer solutions exist for\nx₁ + ... + x_3 = 7 where each variable is ≥ 1?",
@@ -860,393 +1225,28 @@
     "Type": "Combinatorics"
   },
   {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 16\nStatement II: x − y = -4",
+    "Question": "In a survey of 78 people:\n• 31 like Coffee, 29 like Tea, 34 like Juice\n• 11 like Coffee & Tea, 11 like Tea & Juice, 12 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "14",
+    "Type": "Set Theory"
+  },
+  {
+    "Question": "What is the exact value of x?\n\nStatement I: x + y = 11\nStatement II: x − y = -5",
     "Answer": "Both I and II together are required",
     "Type": "Data Sufficiency"
   },
   {
-    "Question": "What day of the week falls on July 26, 2011?",
-    "Answer": "Tuesday",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "A solid 6×6×6 cube is painted yellow on all outer faces and cut into 216 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
-    "Answer": "48",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "A manager wishes to distribute 19 chargers among 5 departments (Engineering, Finance, Marketing, Quality Assurance, Product), ensuring each department gets at least 3. In how many ways can this be done?",
-    "Answer": "70",
+    "Question": "How many integer solutions exist for\nx₁ + ... + x_4 = 9 where each variable is ≥ 1?",
+    "Answer": "56",
     "Type": "Combinatorics"
   },
   {
-    "Question": "Finding in Dubai: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
-    "Answer": "No certain conclusion about wait times follows",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 5:25?",
-    "Answer": "12.5°",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "At Vanguard Pharma, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 25% while Division B changes by 15%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "17%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "At Crestline Foods, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 10% while Division B changes by -10%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "-2%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Lucas can finish a job in 10 days and Mei in 20 days.\nThey work on alternating days, with Lucas starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "13 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "In Warsaw, there are two urns: the Red urn contains 4 white and 2 black balls; the Blue urn contains 5 white and 1 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
-    "Answer": "4/9",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Identify the next term:\n\n16, 31, 54, 85, 124,  ___",
-    "Answer": "171",
+    "Question": "Identify the next term:\n\n13, 30, 55, 88, 129,  ___",
+    "Answer": "178",
     "Type": "Number Series"
   },
   {
-    "Question": "Wei (4 m/s) and Liam (6 m/s) start simultaneously from point S on a 400 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
-    "Answer": "200 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "Four competitors (Chloe, Emma, Rahul, Suresh) finished a race in distinct positions:\n• Chloe finished ahead of Suresh.\n• Suresh finished ahead of Emma.\n• Rahul finished ahead of Chloe.\n• Emma did NOT finish in 1st or 2nd place.\n\nWho finished in 2nd place?",
-    "Answer": "Chloe",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "A solid 10×10×10 cube is painted black on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
-    "Answer": "384",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "In a survey of 77 people:\n• 34 like Coffee, 29 like Tea, 30 like Juice\n• 13 like Coffee & Tea, 9 like Tea & Juice, 12 like Coffee & Juice\n• 5 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "13",
+    "Question": "In a survey of 94 people:\n• 35 like Coffee, 37 like Tea, 46 like Juice\n• 14 like Coffee & Tea, 15 like Tea & Juice, 17 like Coffee & Juice\n• 8 like all three.\n\nHow many like NONE of the three?",
+    "Answer": "14",
     "Type": "Set Theory"
-  },
-  {
-    "Question": "Identify the next term:\n\n9, 24, 47, 78, 117,  ___",
-    "Answer": "164",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 12:10?",
-    "Answer": "55°",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "What day of the week falls on February 20, 2004?",
-    "Answer": "Friday",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "Ethan can finish a job in 14 days and Grace in 21 days.\nThey work on alternating days, with Ethan starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "16.67 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 13\nStatement II: x − y = -7",
-    "Answer": "Both I and II together are required",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "Rule in Stockholm: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
-    "Answer": "Project Helios did not receive a green-belt grant",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "In a survey of 78 people:\n• 34 like Coffee, 31 like Tea, 33 like Juice\n• 10 like Coffee & Tea, 11 like Tea & Juice, 9 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "6",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "Identify the next term:\n\n11, 22, 37, 56, 79,  ___",
-    "Answer": "106",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "How many integer solutions exist for\nx₁ + ... + x_4 = 12 where each variable is ≥ 2?",
-    "Answer": "35",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "What is the units digit of 32^149?",
-    "Answer": "2",
-    "Type": "Number System"
-  },
-  {
-    "Question": "Urn A has 4 red and 3 blue balls. Urn B has 5 red and 2 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "4/9",
-    "Type": "Probability"
-  },
-  {
-    "Question": "A vessel holds 50 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-    "Answer": "25.6 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "At Meridian Solar, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 20% while Division B changes by 20%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "20%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Policy in Cape Town: If a transit corridor is electrified, its particulate emissions fall by at least 20%.\nFact: Corridor B's particulate emissions did NOT fall by 20%.\n\nWhich conclusion strictly follows?",
-    "Answer": "Corridor B has not been electrified",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "At Oakridge Retail, Division A generates 30% of total revenue and Division B generates 70%.\nNext year, Division A grows by 20% while Division B changes by 5%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "9.5%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "What day of the week falls on October 11, 2008?",
-    "Answer": "Saturday",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "Ishita (6 m/s) and Manish (4 m/s) start together on a 240 m circular track running in OPPOSITE directions.\nAfter how many seconds do they first meet?",
-    "Answer": "24 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "A vessel holds 40 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
-    "Answer": "22.5 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "A manager wishes to distribute 10 pillows among 4 departments (Design, Quality Assurance, Product, Logistics), ensuring each department gets at least 2. In how many ways can this be done?",
-    "Answer": "10",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Finding in Amsterdam: Whenever hospital wait times drop below 20 min, patient satisfaction exceeds 85%.\nFact: Patient satisfaction reached 90% in District West.\n\nWhich conclusion strictly follows?",
-    "Answer": "No certain conclusion about wait times follows",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "At Silverline Motors, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 15% while Division B changes by 5%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "9%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "What is the remainder when 9^161 is divided by 7?",
-    "Answer": "4",
-    "Type": "Number Theory"
-  },
-  {
-    "Question": "In Hyderabad, there are two urns: the Red urn contains 2 white and 2 black balls; the Blue urn contains 1 white and 5 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
-    "Answer": "3/4",
-    "Type": "Probability"
-  },
-  {
-    "Question": "What is the units digit of 22^83?",
-    "Answer": "8",
-    "Type": "Number System"
-  },
-  {
-    "Question": "A manager wishes to distribute 10 cheese wheels among 4 departments (Product, Engineering, Design, Marketing), ensuring each department gets at least 2. In how many ways can this be done?",
-    "Answer": "10",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Report from Amsterdam: Only applicants scoring above 75 in screening advance to the panel interview.\nFact: One applicant advanced to the panel interview.\n\nWhich conclusion strictly follows?",
-    "Answer": "That applicant scored above 75 in screening",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "Four competitors (Noah, Sneha, Suresh, Vikram) finished a race in distinct positions:\n• Suresh finished ahead of Sneha.\n• Vikram did NOT finish in 1st or 2nd place.\n• Sneha finished ahead of Vikram.\n• Noah finished ahead of Suresh.\n\nWho finished in 4th place?",
-    "Answer": "Vikram",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "Identify the next term:\n\n13, 29, 53, 85, 125,  ___",
-    "Answer": "173",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "Four competitors (Kofi, Nikhil, Riya, Sofia) finished a race in distinct positions:\n• Riya did NOT finish in 1st or 2nd place.\n• Sofia finished ahead of Riya.\n• Nikhil finished ahead of Kofi.\n• Kofi finished ahead of Sofia.\n\nWho finished in 3rd place?",
-    "Answer": "Sofia",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "A vessel holds 50 L of pure milk.\n10 L is drawn out and replaced with water. This entire operation is done 2 times in total.\nHow much milk remains?",
-    "Answer": "32 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "Urn A has 3 red and 2 blue balls. Urn B has 5 red and 6 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "33/58",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Rishi can finish a job in 10 days and Hana in 15 days.\nThey work on alternating days, with Rishi starting on Day 1.\nIn how many days is the job completed?",
-    "Answer": "12 days",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "Four competitors (Kabir, Karan, Nandini, Wei) finished a race in distinct positions:\n• Nandini did NOT finish in 1st or 2nd place.\n• Karan finished ahead of Wei.\n• Kabir finished ahead of Karan.\n• Wei finished ahead of Nandini.\n\nWho finished in 4th place?",
-    "Answer": "Nandini",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "A solid 3×3×3 cube is painted black on all outer faces and cut into 27 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
-    "Answer": "6",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "Find the smallest positive integer greater than 18 that leaves a remainder of 5 when divided by 12, 15, and 18.",
-    "Answer": "185",
-    "Type": "Number System"
-  },
-  {
-    "Question": "Arjun (4 m/s) and Noah (6 m/s) start simultaneously from point S on a 480 m circular track.\nAfter how many seconds will they FIRST meet again back at point S?",
-    "Answer": "240 sec",
-    "Type": "Motion"
-  },
-  {
-    "Question": "In a survey of 76 people:\n• 38 like Coffee, 32 like Tea, 35 like Juice\n• 17 like Coffee & Tea, 14 like Tea & Juice, 13 like Coffee & Juice\n• 7 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "8",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "How many integer solutions exist for\nx₁ + ... + x_3 = 10 where each variable is ≥ 1?",
-    "Answer": "36",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "How many integer solutions exist for\nx₁ + ... + x_4 = 4 where each variable is non-negative?",
-    "Answer": "35",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "What is the smaller angle between the hour and minute hands of an analog clock at 10:20?",
-    "Answer": "170°",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "At Summit Textiles, Division A generates 60% of total revenue and Division B generates 40%.\nNext year, Division A grows by 30% while Division B changes by -5%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "16%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Karan and Nandini are hired to assemble a umbrella. Karan alone can finish it in 11 days, Nandini alone in 12 days. They work on alternate days starting with Karan. In how many days will the assembly be completed?",
-    "Answer": "12",
-    "Type": "Time & Work"
-  },
-  {
-    "Question": "At Northstar Logistics, Division A generates 20% of total revenue and Division B generates 80%.\nNext year, Division A grows by 15% while Division B changes by 5%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "7%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "Find the smallest positive integer greater than 15 that leaves a remainder of 7 when divided by 8, 12, and 15.",
-    "Answer": "127",
-    "Type": "Number System"
-  },
-  {
-    "Question": "What is the exact value of x?\n\nStatement I: x + y = 19\nStatement II: x − y = 1",
-    "Answer": "Both I and II together are required",
-    "Type": "Data Sufficiency"
-  },
-  {
-    "Question": "At Redwood Publishing, Division A generates 40% of total revenue and Division B generates 60%.\nNext year, Division A grows by 25% while Division B changes by -5%.\nWhat is the net percentage change in total company revenue?",
-    "Answer": "7%",
-    "Type": "Data Interpretation"
-  },
-  {
-    "Question": "A solid 10×10×10 cube is painted blue on all outer faces and cut into 1000 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 2 faces painted?",
-    "Answer": "96",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "A vessel holds 80 L of pure milk.\n25 L is drawn out and replaced with water. This entire operation is done 3 times in total.\nHow much milk remains?",
-    "Answer": "26 L",
-    "Type": "Quantitative Finance"
-  },
-  {
-    "Question": "A manager wishes to distribute 14 coffee mugs among 5 departments (Finance, Product, Quality Assurance, Operations, Logistics), ensuring each department gets at least 2. In how many ways can this be done?",
-    "Answer": "70",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "How many integer solutions exist for\nx₁ + ... + x_3 = 3 where each variable is non-negative?",
-    "Answer": "10",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "A manager wishes to distribute 9 blenders among 3 departments (Product, Finance, Research), ensuring each department gets at least 1. In how many ways can this be done?",
-    "Answer": "28",
-    "Type": "Combinatorics"
-  },
-  {
-    "Question": "Four competitors (Amara, Omar, Priya, Sophia) finished a race in distinct positions:\n• Sophia finished ahead of Priya.\n• Amara finished ahead of Omar.\n• Omar did NOT finish in 1st or 2nd place.\n• Priya finished ahead of Amara.\n\nWho finished in 3rd place?",
-    "Answer": "Amara",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "Four competitors (Hannah, Ji-Hoon, Meera, Sneha) finished a race in distinct positions:\n• Sneha finished ahead of Hannah.\n• Hannah finished ahead of Ji-Hoon.\n• Meera finished ahead of Sneha.\n• Ji-Hoon did NOT finish in 1st or 2nd place.\n\nWho finished in 1st place?",
-    "Answer": "Meera",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "Urn A has 5 red and 4 blue balls. Urn B has 3 red and 3 blue balls.\nAn urn is picked uniformly at random and one ball drawn is RED.\nWhat is the probability it came from Urn A?",
-    "Answer": "10/19",
-    "Type": "Probability"
-  },
-  {
-    "Question": "Four competitors (Mateo, Sophia, Tanvi, Tariq) finished a race in distinct positions:\n• Tariq finished ahead of Mateo.\n• Sophia did NOT finish in 1st or 2nd place.\n• Mateo finished ahead of Tanvi.\n• Tanvi finished ahead of Sophia.\n\nWho finished in 3rd place?",
-    "Answer": "Tanvi",
-    "Type": "Logic Puzzles"
-  },
-  {
-    "Question": "Identify the next term:\n\n9, 18, 31, 48, 69,  ___",
-    "Answer": "94",
-    "Type": "Number Series"
-  },
-  {
-    "Question": "What day of the week falls on July 03, 2007?",
-    "Answer": "Tuesday",
-    "Type": "Clocks & Calendars"
-  },
-  {
-    "Question": "In Amsterdam, there are two urns: the Red urn contains 1 white and 4 black balls; the Blue urn contains 2 white and 3 black balls. An urn is chosen at random, and a ball drawn is white. What is the exact probability (fraction) that it came from the Red urn?",
-    "Answer": "1/3",
-    "Type": "Probability"
-  },
-  {
-    "Question": "A solid 7×7×7 cube is painted red on all outer faces and cut into 343 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 1 face painted?",
-    "Answer": "150",
-    "Type": "Spatial Reasoning"
-  },
-  {
-    "Question": "Rule in Cairo: Every project receiving a green-belt grant must submit an annual water audit.\nFact: Project Helios did NOT submit an annual water audit.\n\nWhich conclusion strictly follows?",
-    "Answer": "Project Helios did not receive a green-belt grant",
-    "Type": "Critical Reasoning"
-  },
-  {
-    "Question": "In a survey of 84 people:\n• 33 like Coffee, 35 like Tea, 34 like Juice\n• 12 like Coffee & Tea, 11 like Tea & Juice, 10 like Coffee & Juice\n• 4 like all three.\n\nHow many like NONE of the three?",
-    "Answer": "11",
-    "Type": "Set Theory"
-  },
-  {
-    "Question": "Find the smallest positive integer greater than 18 that leaves a remainder of 10 when divided by 12, 15, and 18.",
-    "Answer": "190",
-    "Type": "Number System"
-  },
-  {
-    "Question": "A solid 9×9×9 cube is painted yellow on all outer faces and cut into 729 identical 1×1×1 unit cubes.\nHow many unit cubes have EXACTLY 3 faces painted?",
-    "Answer": "8",
-    "Type": "Spatial Reasoning"
   }
 ]
