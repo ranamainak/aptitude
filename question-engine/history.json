@@ -425,6 +425,40 @@
         ],
         "fresh_count": 125
       }
+    },
+    "2027-01-01": {
+      "kindergarten": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_shape_recognition_sides_corners' diversity too low: 6/40 (15%, minimum 60%).",
+          "Generator 'gen_logic_visual_association_pair' diversity too low: 22/40 (55%, minimum 60%)."
+        ]
+      },
+      "easy": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_shape_sides_count' diversity too low: 6/40 (15%, minimum 60%)."
+        ]
+      },
+      "medium": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_odd_one_out_semantic' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen_nfy4h8w6/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen_nfy4h8w6/candidate.py\", line 203, in gen_odd_one_out_semantic\n    return build_question(\n           ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aptitude/aptitude/question-engine/engine/corpus.py\", line 507, in build_question\n    raise ValueError(f\"Expected 4 distinct options, got {len(options)}: {options!r}\")\nValueError: Expected 4 distinct options, got 3: ['4, 9, 16, 25, 36, 49, 64, 81', 'e', 'c']\n"
+        ]
+      },
+      "hard": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Forbidden identifier used: 'getattr'.",
+          "Forbidden identifier used: '__import__'."
+        ]
+      },
+      "expert": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Execution timed out after 12s (possible infinite loop)."
+        ]
+      }
     }
   }
 }
