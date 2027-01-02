@@ -459,6 +459,67 @@
           "Execution timed out after 12s (possible infinite loop)."
         ]
       }
+    },
+    "2027-01-02": {
+      "kindergarten": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_shape_sides_recognition' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen_91xbaln6/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen_91xbaln6/candidate.py\", line 146, in gen_shape_sides_recognition\n    shape_entry = rng.choice(shape_options)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/random.py\", line 373, in choice\n    raise IndexError('Cannot choose from an empty sequence')\nIndexError: Cannot choose from an empty sequence\n"
+        ]
+      },
+      "easy": {
+        "status": "judge_rejected",
+        "errors": [
+          "Question 3 and 4 are ambiguous: 'Leo, Layla and others' and 'Yusuf, Chloe and others' do not specify the total number of friends. The explanation assumes 3 friends, but the question does not clearly state this.",
+          "Question 3 and 4: The phrase 'puzzle box costing €10 each' and 'sunglasses costing $18 each' could be interpreted as each friend buying one, or all sharing one. The explanation assumes all friends together buy one for €10/$18 each, but this is not explicit.",
+          "All other questions are clear, unambiguous, and correct."
+        ]
+      },
+      "medium": {
+        "status": "sandbox_rejected",
+        "errors": [
+          "Generator 'gen_opposite_letter_pairs' raised:\nTraceback (most recent call last):\n  File \"/tmp/apt_gen_nz3wdxgg/runner.py\", line 42, in <module>\n    entry[\"items\"].append(fn(rng))\n                          ^^^^^^^\n  File \"/tmp/apt_gen_nz3wdxgg/candidate.py\", line 241, in gen_opposite_letter_pairs\n    distractors = engine.corpus.sample_distinct(distractor_pool, 3, rng)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aptitude/aptitude/question-engine/engine/corpus.py\", line 271, in sample_distinct\n    raise ValueError(f\"Cannot sample {k} distinct items from sequence of length {len(seq)}\")\nValueError: Cannot sample 3 distinct items from sequence of length 0\n"
+        ]
+      },
+      "hard": {
+        "status": "judge_rejected",
+        "errors": [
+          "Some explanations contain calculation errors or ambiguous wording.",
+          "Question 1: The calculation for Aanya's solo days is 146/9 = 16.22, which should be added as is (3 + 16.22 = 19.22 days), not rounded up to 17 and then summed to 20. The correct answer should be 19.22 days, not 20 days.",
+          "Question 2: Similarly, 115/5 = 23, so total days = 7 + 23 = 30 days. This is correct."
+        ]
+      },
+      "expert": {
+        "status": "accepted",
+        "generators": [
+          {
+            "name": "gen_alternating_work_shifted_start",
+            "unique_ratio": 1.0,
+            "topic": "Time & Work / Alternating Rates"
+          },
+          {
+            "name": "gen_bayes_prob_two_departments",
+            "unique_ratio": 1.0,
+            "topic": "Probability / Conditional & Bayes"
+          },
+          {
+            "name": "gen_stars_bars_distribution_minimums",
+            "unique_ratio": 1.0,
+            "topic": "Combinatorics / Stars & Bars"
+          },
+          {
+            "name": "gen_second_order_series_missing_term",
+            "unique_ratio": 1.0,
+            "topic": "Number Series / Second-Order Differences"
+          },
+          {
+            "name": "gen_modular_arithmetic_lcm_remainder",
+            "unique_ratio": 1.0,
+            "topic": "Number Theory / Modular Arithmetic"
+          }
+        ],
+        "fresh_count": 125
+      }
     }
   }
 }

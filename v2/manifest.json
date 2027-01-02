@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "batch_id": "2027-01-01-2749d1",
-  "generated_date": "2027-01-01",
+  "batch_id": "2027-01-02-1259ef",
+  "generated_date": "2027-01-02",
   "generator": "bhajjoray-daily-engine",
   "levels": {
     "kindergarten": {
       "path": "v2/kindergarten_questions.json",
       "count": 250,
-      "llm_questions": 19,
-      "evergreen_questions": 231,
+      "llm_questions": 22,
+      "evergreen_questions": 228,
       "topics": [
         "Classification",
         "Comparison",
@@ -19,13 +19,13 @@
         "Shapes",
         "Visual Patterns"
       ],
-      "sha256": "7bd799135b7e4f606a95ef1810ef0314ed841192c4035413e18e8d67ef1c12e5"
+      "sha256": "62f100b11b8cf66279584b0cd40d58c240b05d497969209458015c3a5fac5c96"
     },
     "easy": {
       "path": "v2/easy_questions.json",
       "count": 250,
-      "llm_questions": 18,
-      "evergreen_questions": 232,
+      "llm_questions": 12,
+      "evergreen_questions": 238,
       "topics": [
         "Alphabet Series",
         "Arithmetic",
@@ -39,13 +39,13 @@
         "Visual Logic",
         "Visual Patterns"
       ],
-      "sha256": "de28f5c4611e7bfff1c4205a946f6a723114171358e290cea06c52750404b30f"
+      "sha256": "77117f1e4c52d27509c848ecb6c6974ad4e4edd4628cecb6f4bdf47d30b32068"
     },
     "medium": {
       "path": "v2/medium_questions.json",
       "count": 250,
-      "llm_questions": 14,
-      "evergreen_questions": 236,
+      "llm_questions": 16,
+      "evergreen_questions": 234,
       "topics": [
         "Algebra",
         "Alphanumeric Series",
@@ -63,13 +63,13 @@
         "Ratios",
         "Statistics"
       ],
-      "sha256": "5a77125f810f32469b0a716598adffbc02016cfd543a347fb265e5bb4169c07e"
+      "sha256": "3e8771cb510cd906126552fc9b81a14bf568a66ffe9ad3f385d0c16e8c2c92ea"
     },
     "hard": {
       "path": "v2/hard_questions.json",
       "count": 250,
-      "llm_questions": 25,
-      "evergreen_questions": 225,
+      "llm_questions": 22,
+      "evergreen_questions": 228,
       "topics": [
         "Assertion & Reason",
         "Blood Relations",
@@ -86,13 +86,13 @@
         "Time & Work",
         "Verbal Reasoning"
       ],
-      "sha256": "72d5fb7f230d83311f25bf3ee57969a0b66f966f70ad4bb963f2f77975abc4d8"
+      "sha256": "405fe09a981ef14e49a4c5a863e8b61688f4dd387961bee4521d07f09ab1d8ad"
     },
     "expert": {
       "path": "v2/expert_questions.json",
       "count": 250,
-      "llm_questions": 50,
-      "evergreen_questions": 200,
+      "llm_questions": 71,
+      "evergreen_questions": 179,
       "topics": [
         "Clocks & Calendars",
         "Combinatorics",
@@ -115,7 +115,7 @@
         "Time & Work",
         "Time & Work / Alternating Rates"
       ],
-      "sha256": "7634b12d215a0474f449d932c5bc3483a0bb6b69a3e51c1c3e6073489e9a872c"
+      "sha256": "7472b8592c328cd53988b9f4dcc935a75a714fe9b95d3903c846776c94d1e683"
     }
   }
 }
